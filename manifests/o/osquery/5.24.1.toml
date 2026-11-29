@@ -1,0 +1,21 @@
+name = "osquery"
+version = "5.24.1"
+description = "SQL powered operating system instrumentation, monitoring, and analytics"
+homepage = "https://osquery.io/"
+license = "Apache-2.0,GPL-2.0-only"
+kind = "app"
+bin = ["osqueryi.exe", "osqueryd\\osqueryd.exe"]
+
+[source.x64]
+url = "https://github.com/osquery/osquery/releases/download/5.24.1/osquery-5.24.1.windows_x86_64.zip"
+sha256 = "a71d6d3f57b9fb051988c341fd5186c548fcf83bc94f73cc2cc0a83d702391e9"
+extract_dir = "osquery-5.24.1.windows_x86_64\\Program Files\\osquery"
+
+[source.arm64]
+url = "https://github.com/osquery/osquery/releases/download/5.24.1/osquery-5.24.1.windows_arm64.zip"
+sha256 = "a14a5d605298eb1eee90c9df59da341114d8b1b2014b3cfe557fa66940a83c6f"
+extract_dir = "osquery-5.24.1.windows_arm64\\Program Files\\osquery"
+
+[autoupdate]
+checkver = { github = "osquery/osquery" }
+url_template = { x64 = "https://github.com/osquery/osquery/releases/download/$version/osquery-$version.windows_x86_64.zip", arm64 = "https://github.com/osquery/osquery/releases/download/$version/osquery-$version.windows_arm64.zip" }

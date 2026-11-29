@@ -1,0 +1,18 @@
+name = "opentabletdriver"
+version = "0.6.8.1"
+description = "Open source, cross-platform, user-mode tablet driver"
+homepage = "https://opentabletdriver.net"
+license = "LGPL-3.0"
+kind = "app"
+extract_dir = "OpenTabletDriver-0.6.8.1_win-x64"
+bin = ["OpenTabletDriver.Console.exe", "OpenTabletDriver.Daemon.exe"]
+shortcuts = [{ target = "OpenTabletDriver.UX.Wpf.exe", name = "OpenTabletDriver" }, { target = "OpenTabletDriver.Daemon.exe", name = "OpenTabletDriver Daemon" }]
+persist = ["userdata"]
+
+[source.x64]
+url = "https://github.com/OpenTabletDriver/OpenTabletDriver/releases/download/v0.6.8.1/OpenTabletDriver-0.6.8.1_win-x64.zip"
+sha256 = "a41d719621cc05f5987c251a5d35099a5d751f1ba2f454652b1aa2b87376f8bd"
+
+[autoupdate]
+checkver = { github = "OpenTabletDriver/OpenTabletDriver" }
+url_template = { x64 = "https://github.com/OpenTabletDriver/OpenTabletDriver/releases/download/v$version/OpenTabletDriver-$version_win-x64.zip" }

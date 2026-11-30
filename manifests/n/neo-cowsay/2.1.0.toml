@@ -1,0 +1,19 @@
+name = "neo-cowsay"
+version = "2.1.0"
+description = "Cowsay written in Go, with more fun options"
+homepage = "https://github.com/Code-Hex/Neo-cowsay"
+license = "Artistic-2.0"
+kind = "app"
+bin = ["cowsay.exe", "cowthink.exe"]
+
+[source.x64]
+url = "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.0/cowsay_2.1.0_Windows_x86_64.zip"
+sha256 = "883216084736fccedc6eeaea16b65865e6ac6df6b6c828b5b07823c44313b7a0"
+
+[source.arm64]
+url = "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.0/cowsay_2.1.0_Windows_arm64.zip"
+sha256 = "81e8c93377b61e9d319ce18679d3ff31c7ce3af3fa299d63559fd3b5bbb810d1"
+
+[autoupdate]
+checkver = { github = "Code-Hex/Neo-cowsay" }
+url_template = { x64 = "https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_x86_64.zip", arm64 = "https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_arm64.zip" }

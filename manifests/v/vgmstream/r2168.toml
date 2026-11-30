@@ -1,0 +1,15 @@
+name = "vgmstream"
+version = "r2168"
+description = "vgmstream command line interface"
+homepage = "https://vgmstream.org"
+license = "VGMStream Team"
+kind = "app"
+bin = ["vgmstream-cli.exe"]
+
+[source.x64]
+url = "https://github.com/vgmstream/vgmstream/releases/download/r2168/vgmstream-win64.zip"
+sha256 = "692d45070852a35c1fa42726aa3c9de528e44eec925d37d99b1074256b99a229"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/vgmstream/vgmstream/releases/latest\",\"jsonpath\":\"$..browser_download_url\",\"regex\":\"download/(r\\\\d+)/vgmstream-win\"}"
+url_template = { x64 = "https://github.com/vgmstream/vgmstream/releases/download/$version/vgmstream-win64.zip" }

@@ -1,0 +1,16 @@
+name = "zstd"
+version = "1.6.0"
+description = "High compression ratios compression algorithm"
+homepage = "https://facebook.github.io/zstd/"
+license = "BSD-3-Clause"
+kind = "app"
+extract_dir = "zstd-v1.6.0-win64"
+bin = ["zstd.exe"]
+
+[source.x64]
+url = "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip"
+sha256 = "d1b4337932739f4dca65c9e98517d1dc6724d6f378dfff2ebb0ead81b9e6d4f2"
+
+[autoupdate]
+checkver = { github = "meta/zstd" }
+url_template = { x64 = "https://github.com/meta/zstd/releases/download/v$version/zstd-v$version-win64.zip" }

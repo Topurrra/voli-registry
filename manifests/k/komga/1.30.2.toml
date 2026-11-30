@@ -1,0 +1,16 @@
+name = "komga"
+version = "1.30.2"
+description = "Media server for comics/mangas/BDs with API and OPDS support"
+homepage = "https://komga.org/"
+license = "MIT"
+kind = "app"
+bin = [{ name = "komga", path = "komga.jar", args = "--komga.config-dir=\"$dir\\config\"" }]
+persist = ["config"]
+
+[source.x64]
+url = "https://github.com/gotson/komga/releases/download/1.30.2/komga-1.30.2.jar#/komga.jar"
+sha256 = "a5736468b0847eb319bf8628760f7853cecb8e52dd23e23855fabebf3e04a43b"
+
+[autoupdate]
+checkver = { github = "gotson/komga" }
+url_template = "https://github.com/gotson/komga/releases/download/$version/komga-$version.jar#/komga.jar"

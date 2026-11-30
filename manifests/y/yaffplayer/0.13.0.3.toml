@@ -1,0 +1,17 @@
+name = "yaffplayer"
+version = "0.13.0.3"
+description = "A simple video player based on FFmpeg libraries."
+homepage = "https://www.geeks3d.com/yaffplayer/"
+license = "Freeware"
+kind = "app"
+extract_dir = "YAFFplayer_win64"
+shortcuts = [{ target = "YAFFplayer.exe", name = "YAFFplayer" }]
+persist = ["_geexlab_log.txt", "_scene_init_log.txt", "imgui.ini"]
+
+[source.x64]
+url = "https://geeks3d.com/dl/get/822#YAFFplayer_0.13.0.3_win64.7z"
+sha256 = "ee334aef436143d031794af151673bd611ca8fe27817fba34ccdf1d93a6752b8"
+
+[autoupdate]
+checkver = { url = "https://www.geeks3d.com/yaffplayer/downloads/", regex = "dl/show/(?<page>\\d+).*?YAFFplayer\\s+(?<version>[\\d.]+).*?win64" }
+url_template = { x64 = "https://geeks3d.com/dl/get/$matchPage#YAFFplayer_$version_win64.7z" }

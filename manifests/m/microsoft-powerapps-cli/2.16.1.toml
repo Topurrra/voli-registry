@@ -1,0 +1,16 @@
+name = "microsoft-powerapps-cli"
+version = "2.16.1"
+description = "Simple, single-stop tool for developing customizations and extensions for Microsoft PowerApps."
+homepage = "https://docs.microsoft.com/en-us/powerapps/developer/component-framework/overview"
+license = "Proprietary"
+kind = "app"
+extract_dir = "tools"
+bin = ["pac.exe"]
+
+[source.x64]
+url = "https://www.nuget.org/api/v2/package/Microsoft.PowerApps.CLI/2.16.1#/dl.zip"
+sha256 = "9b82df4760a86a7f03b51d2e4e7d3314025bc2ea3872b59bfa846d262e33431f"
+
+[autoupdate]
+checkver = { url = "https://www.nuget.org/packages/Microsoft.PowerApps.CLI", regex = ">\\s*([\\d.]+)\\s*</" }
+url_template = "https://www.nuget.org/api/v2/package/Microsoft.PowerApps.CLI/$version#/dl.zip"

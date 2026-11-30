@@ -1,0 +1,15 @@
+name = "glary-utilities"
+version = "6.51"
+description = "All-in-one utility for cleaning your PC"
+homepage = "https://www.glarysoft.com/"
+license = "Freeware"
+kind = "app"
+shortcuts = [{ target = "Integrator_Portable.exe", name = "Glary Utilities" }]
+persist = ["Portable\\data", "Portable\\skins"]
+
+[source.x64]
+url = "https://download.glarysoft.com/guportable.zip"
+sha256 = "5e28daadfac3dc0efc3b5923cc7980057867819b56c8bd6df51abac2b08149c5"
+
+[autoupdate]
+checkver = "([\\d.-]+)</span> for Windows"

@@ -1,0 +1,15 @@
+name = "syncbackpro"
+version = "12.1.34.0"
+description = "Backup up and synchronize files to several resources, including an internal or external drive, to different media (USB thumb drive, CD, DVD), to a remote server (NAS, FTP, Windows server) and to a cloud storage provider."
+homepage = "https://www.2brightsparks.com/syncback/sbpro.html"
+license = "Shareware"
+kind = "app"
+shortcuts = [{ target = "SyncBackPro.exe", name = "SyncBackPro" }]
+persist = ["settings"]
+
+[source.x64]
+url = "https://www.2brightsparks.com/assets/software/SyncBackPro64_Setup_NI.zip"
+sha256 = "5531f1015568bdd1c853ace9b326df15d4224f4e0bb5e7520c765df9e31537dc"
+
+[autoupdate]
+checkver = { url = "https://www.2brightsparks.com/download-syncbackpro.html", regex = "(?sm)SyncBackPro.*?Version.*?([\\d.]+)" }

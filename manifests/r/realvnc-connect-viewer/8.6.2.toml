@@ -1,0 +1,18 @@
+name = "realvnc-connect-viewer"
+version = "8.6.2"
+description = "Remote desktop viewer application focusing on security (formerly VNC Viewer)."
+homepage = "https://www.realvnc.com/en/connect/download/viewer/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "RealVNC\\RealVNC Connect"
+bin = ["rvncconnect.exe"]
+shortcuts = [{ target = "rvncconnect.exe", name = "RealVNC Connect Viewer" }]
+
+[source.x64]
+url = "https://downloads.realvnc.com/download/file/realvnc-connect-viewer/RealVNC-Connect-Viewer-8.6.2-Windows.msi"
+sha256 = "d1eef0092b01ea7549d4c73b6d18b0e530733ce0ba5a54b8be35a9aa83c4c0a7"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://help.realvnc.com/api/v2/help_center/en-us/sections/35761686621853/articles.json?sort_by=created_at&sort_order=desc", regex = "(?i)RealVNC\\s+(?:Connect\\s+)?Viewer\\s+v?(\\d+(?:\\.\\d+)+)" }
+url_template = { x64 = "https://downloads.realvnc.com/download/file/realvnc-connect-viewer/RealVNC-Connect-Viewer-$version-Windows.msi" }

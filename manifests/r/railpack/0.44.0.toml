@@ -1,0 +1,19 @@
+name = "railpack"
+version = "0.44.0"
+description = "Zero-config application builder that automatically analyzes and turns your code into an image."
+homepage = "https://railpack.com"
+license = "MIT"
+kind = "app"
+bin = ["railpack.exe"]
+
+[source.x64]
+url = "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-x86_64-pc-windows-msvc.zip"
+sha256 = "248eaec41051d6090772ecf1c460548b1c9a3ec67ddb0ad717f50d42a7a3de02"
+
+[source.arm64]
+url = "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-arm64-pc-windows-msvc.zip"
+sha256 = "78819ef473ba7684e7f7bbe1fbbc56c5600213ca69a0cf1fef109b86922632cd"
+
+[autoupdate]
+checkver = { github = "railwayapp/railpack" }
+url_template = { x64 = "https://github.com/railwayapp/railpack/releases/download/v$version/railpack-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/railwayapp/railpack/releases/download/v$version/railpack-v$version-arm64-pc-windows-msvc.zip" }

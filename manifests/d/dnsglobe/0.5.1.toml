@@ -1,0 +1,15 @@
+name = "dnsglobe"
+version = "0.5.1"
+description = "Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in terminal."
+homepage = "https://github.com/514-labs/dnsglobe"
+license = "MIT"
+kind = "app"
+bin = ["dnsglobe.exe"]
+
+[source.x64]
+url = "https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-x86_64-pc-windows-msvc.zip"
+sha256 = "692b7aac269a62f95ea914507058e738c8c631c31d3047345c3dea9d8c59d7c4"
+
+[autoupdate]
+checkver = { github = "514-labs/dnsglobe" }
+url_template = { x64 = "https://github.com/514-labs/dnsglobe/releases/download/v$version/dnsglobe-x86_64-pc-windows-msvc.zip" }

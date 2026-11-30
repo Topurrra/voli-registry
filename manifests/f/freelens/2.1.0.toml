@@ -1,0 +1,22 @@
+name = "freelens"
+version = "2.1.0"
+description = "A free and open-source user interface designed for managing Kubernetes clusters"
+homepage = "https://github.com/freelensapp/freelens"
+license = "MIT"
+kind = "app"
+extract_dir = "freelens"
+shortcuts = [{ target = "Freelens.exe", name = "Freelens" }]
+
+[source.x64]
+url = "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-amd64.msi"
+sha256 = "f054f361a6b125eedc1780140af3b4456536b1ceef4d3f8888e1ffa23d0cefdd"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-arm64.msi"
+sha256 = "48414d699e09fb22d56b9b6740c5282bdfc3941e3f3b8c0514564a2388ab8215"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "freelensapp/freelens" }
+url_template = { x64 = "https://github.com/freelensapp/freelens/releases/download/v$version/Freelens-$version-windows-amd64.msi", arm64 = "https://github.com/freelensapp/freelens/releases/download/v$version/Freelens-$version-windows-arm64.msi" }

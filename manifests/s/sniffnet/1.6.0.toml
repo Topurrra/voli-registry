@@ -1,0 +1,23 @@
+name = "sniffnet"
+version = "1.6.0"
+description = "An application that allows you to comfortably monitor your network traffic."
+homepage = "https://www.sniffnet.net"
+license = "Apache-2.0|MIT"
+kind = "app"
+extract_dir = "PFiles\\Sniffnet"
+bin = ["sniffnet.exe"]
+shortcuts = [{ target = "sniffnet.exe", name = "Sniffnet" }]
+
+[source.x64]
+url = "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi"
+sha256 = "37da7e813f75a9881a3a7133d60b7e634ac0c97edf7df66e9fc94022ad4f2f00"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_arm64.msi"
+sha256 = "e9deec7d7bf0013bd51cfd4493ef63fc1fe8adbf3a507c6caa7a7c8e997c29e0"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "GyulyVGC/sniffnet" }
+url_template = { x64 = "https://github.com/GyulyVGC/sniffnet/releases/download/v$version/Sniffnet_Windows_x64.msi", arm64 = "https://github.com/GyulyVGC/sniffnet/releases/download/v$version/Sniffnet_Windows_arm64.msi" }

@@ -1,0 +1,21 @@
+name = "slack"
+version = "4.53.287"
+description = "Collaboration software"
+homepage = "https://slack.com"
+license = "Freeware"
+kind = "app"
+extract_dir = "app"
+bin = ["slack.exe"]
+shortcuts = [{ target = "slack.exe", name = "Slack" }]
+
+[source.x64]
+url = "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.287/Slack.msix#/dl.zip"
+sha256 = "eb9e757665012204b9cbadf5bf29492b3f0313c801258541994dbbcbda2e38d6"
+
+[source.arm64]
+url = "https://downloads.slack-edge.com/desktop-releases/windows/arm64/4.53.287/Slack.msix#/dl.zip"
+sha256 = "4c920a98f3dd18e6d06a8ea8a5c11904fa501de4001bf786e88f339a6a8dd779"
+
+[autoupdate]
+checkver = { url = "https://slack.com/release-notes/windows", regex = "<h2 .+?>Slack ([\\d.]+)" }
+url_template = { x64 = "https://downloads.slack-edge.com/desktop-releases/windows/x64/$version/Slack.msix#/dl.zip", arm64 = "https://downloads.slack-edge.com/desktop-releases/windows/arm64/$version/Slack.msix#/dl.zip" }

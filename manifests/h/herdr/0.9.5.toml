@@ -1,0 +1,15 @@
+name = "herdr"
+version = "0.9.5"
+description = "agent multiplexer that lives in your terminal."
+homepage = "https://herdr.dev/tui/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["herdr.exe"]
+
+[source.x64]
+url = "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip"
+sha256 = "d2c6c9c971c43a0bfdde8c692a9a1a7a45c3e4807cd01ae45662b4734fac1cbf"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://herdr.dev/latest.json\"}"
+url_template = { x64 = "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-windows-x86_64.zip" }

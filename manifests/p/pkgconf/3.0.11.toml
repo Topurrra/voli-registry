@@ -1,0 +1,22 @@
+name = "pkgconf"
+version = "3.0.11"
+description = "Package compiler and linker metadata toolkit."
+homepage = "https://github.com/pkgconf/pkgconf"
+license = "ISC"
+kind = "app"
+extract_dir = "PFiles64\\pkgconf-3.0.11"
+bin = ["bomtool.exe", "pccritic.exe", "pkgconf.exe", "pkg-config.exe", "spdxtool.exe"]
+
+[source.x64]
+url = "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-x64-3.0.11.msi"
+sha256 = "ea99c87ab4a3dd8799d47ef196f66ca57d274ec4f49b25d2f48b7c9d9df0eb96"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-arm64-3.0.11.msi"
+sha256 = "dfcad622e15fe712ddc39110117a5dc7ba8e3a681c326e2ae04a484766054c45"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "pkgconf/pkgconf" }
+url_template = { x64 = "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-$version/pkgconf-x64-$version.msi", arm64 = "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-$version/pkgconf-arm64-$version.msi" }

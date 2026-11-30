@@ -1,0 +1,21 @@
+name = "osslsigncode"
+version = "2.16"
+description = "OpenSSL based Authenticode signing for PE/MSI/Java CAB files"
+homepage = "https://github.com/mtrojnar/osslsigncode"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["osslsigncode.exe"]
+
+[source.x64]
+url = "https://github.com/mtrojnar/osslsigncode/releases/download/2.16/osslsigncode-2.16-windows-amd64.zip"
+sha256 = "125903750deb7b633c57a81fe3c6ae945a271c30e382b9413a2af4e4d6248ee3"
+extract_dir = "osslsigncode-2.16-windows-amd64"
+
+[source.arm64]
+url = "https://github.com/mtrojnar/osslsigncode/releases/download/2.16/osslsigncode-2.16-windows-arm64.zip"
+sha256 = "effc51f7f637937198c9abd3c02ba49433a79d30274b4a77c4830c0efc8470f4"
+extract_dir = "osslsigncode-2.16-windows-arm64"
+
+[autoupdate]
+checkver = { github = "mtrojnar/osslsigncode" }
+url_template = { x64 = "https://github.com/mtrojnar/osslsigncode/releases/download/$version/osslsigncode-$version-windows-amd64.zip", arm64 = "https://github.com/mtrojnar/osslsigncode/releases/download/$version/osslsigncode-$version-windows-arm64.zip" }

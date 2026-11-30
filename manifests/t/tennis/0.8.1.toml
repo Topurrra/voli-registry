@@ -1,0 +1,16 @@
+name = "tennis"
+version = "0.8.1"
+description = "Render CSV files as stylish tables in the terminal."
+homepage = "https://github.com/gurgeous/tennis"
+license = "MIT"
+kind = "app"
+extract_dir = "tennis_0.8.1_windows_amd64"
+bin = ["tennis.exe"]
+
+[source.x64]
+url = "https://github.com/gurgeous/tennis/releases/download/v0.8.1/tennis_0.8.1_windows_amd64.zip"
+sha256 = "098d6bf320726b626fcff1527a24cf0958e3f41bd3ca23e84fba387b2b1793de"
+
+[autoupdate]
+checkver = { github = "gurgeous/tennis" }
+url_template = { x64 = "https://github.com/gurgeous/tennis/releases/download/v$version/tennis_$version_windows_amd64.zip" }

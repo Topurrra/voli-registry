@@ -1,0 +1,15 @@
+name = "mill"
+version = "1.4.0"
+description = "Build tool aiming for Java and Scala."
+homepage = "https://mill-build.org"
+license = "MIT"
+kind = "app"
+bin = ["mill.bat"]
+
+[source.x64]
+url = "https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/1.4.0/mill-dist-1.4.0-mill.bat#/mill.bat"
+sha256 = "4b07f4f2019991838600b8f9be37fecd8085c3af5d5e228780148070fd5c9110"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/com-lihaoyi/mill/releases/latest\",\"jsonpath\":\"$.tag_name\",\"regex\":\"^(\\\\d+(?:\\\\.\\\\d+)+(?:-M\\\\d+)?)$\"}"
+url_template = "https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/$version/mill-dist-$version-mill.bat#/mill.bat"

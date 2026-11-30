@@ -1,0 +1,17 @@
+name = "keyviz"
+version = "2.1.2"
+description = "A free and open-source tool to visualize your keystrokes in real-time."
+homepage = "https://keyviz.org"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "PFiles\\keyviz"
+shortcuts = [{ target = "keyviz.exe", name = "Keyviz" }]
+
+[source.x64]
+url = "https://github.com/mulaRahul/keyviz/releases/download/v2.1.2/keyviz_2.1.2_windows.msi"
+sha256 = "b7f811e7b354d5be6830eba2130d95207ff2638fa4848b7606afd308a6144973"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "mulaRahul/keyviz" }
+url_template = { x64 = "https://github.com/mulaRahul/keyviz/releases/download/v$version/keyviz_$version_windows.msi" }

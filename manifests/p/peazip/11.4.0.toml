@@ -1,0 +1,18 @@
+name = "peazip"
+version = "11.4.0"
+description = "A free file archiver utility, based on Open Source technologies"
+homepage = "https://peazip.github.io"
+license = "LGPL-3.0-only"
+kind = "app"
+extract_dir = "peazip_portable-11.4.0.WIN64"
+bin = ["peazip.exe"]
+shortcuts = [{ target = "peazip.exe", name = "PeaZip" }]
+persist = ["res\\conf"]
+
+[source.x64]
+url = "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip_portable-11.4.0.WIN64.zip"
+sha256 = "892426473d70e88738c869b336dd06534f84b7eeec3374494514e7ee32b3b833"
+
+[autoupdate]
+checkver = { github = "peazip/PeaZip" }
+url_template = { x64 = "https://github.com/peazip/PeaZip/releases/download/$version/peazip_portable-$version.WIN64.zip" }

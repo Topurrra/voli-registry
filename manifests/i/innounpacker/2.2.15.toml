@@ -1,0 +1,15 @@
+name = "innounpacker"
+version = "2.2.15"
+description = "GUI for Inno Setup Unpacker (innounp)"
+homepage = "https://www.rathlev-home.de/tools/prog-e.html#unpack"
+license = "Freeware"
+kind = "app"
+bin = ["innounp.exe", "InnoUnpack.exe"]
+shortcuts = [{ target = "InnoUnpack.exe", name = "InnoUnpacker" }]
+
+[source.x64]
+url = "https://www.rathlev-home.de/tools/download/innounpacker.zip"
+sha256 = "536bbbfec62e255ce9b93f0471b36a9b56b00449c35ae732896da29cc2c5d4c5"
+
+[autoupdate]
+checkver = "Windows InnoUnpacker (\\d+(?:\\.\\d+)+)"

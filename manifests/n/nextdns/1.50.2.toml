@@ -1,0 +1,15 @@
+name = "nextdns"
+version = "1.50.2"
+description = "DNS53 to DNS-over-HTTPS (DoH) proxy with advanced capabilities to get the most out of the NextDNS service."
+homepage = "https://nextdns.io/cli"
+license = "MIT"
+kind = "app"
+bin = ["nextdns.exe"]
+
+[source.x64]
+url = "https://github.com/nextdns/nextdns/releases/download/v1.50.2/nextdns_1.50.2_windows_amd64.zip"
+sha256 = "d61256a76783489a63e6e575cd1a34776878f8b4c2a601178dc09a6e49aea490"
+
+[autoupdate]
+checkver = { github = "nextdns/nextdns" }
+url_template = { x64 = "https://github.com/nextdns/nextdns/releases/download/v$version/nextdns_$version_windows_amd64.zip" }

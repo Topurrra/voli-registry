@@ -1,0 +1,15 @@
+name = "rapidee"
+version = "10.0.5"
+description = "Environment variables editor."
+homepage = "https://www.rapidee.com/en/about"
+license = "Freeware"
+kind = "app"
+shortcuts = [{ target = "rapidee.exe", name = "RapidEE" }]
+
+[source.x64]
+url = "https://gitlab.com/olegd/rapidee/-/releases/v10.0.5/downloads/RapidEE.zip"
+sha256 = "063ba3f73dbe5d149d64d04841b0ac296e30bd854da96578b9baf9353fe5dc7d"
+
+[autoupdate]
+checkver = { url = "https://gitlab.com/api/v4/projects/olegd%2Frapidee/releases", regex = "(?i)^v?([\\d.]+)$" }
+url_template = { x64 = "https://gitlab.com/olegd/rapidee/-/releases/v$version/downloads/RapidEE.zip" }

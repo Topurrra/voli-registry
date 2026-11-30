@@ -1,0 +1,16 @@
+name = "signal-cli"
+version = "0.14.10"
+description = "A cross-platform encrypted messaging service (command line/dbus version)."
+homepage = "https://github.com/AsamK/signal-cli"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "signal-cli-0.14.10"
+bin = ["bin\\signal-cli.bat"]
+
+[source.x64]
+url = "https://github.com/AsamK/signal-cli/releases/download/v0.14.10/signal-cli-0.14.10.tar.gz"
+sha256 = "706a57d9faae7525cf732936efdabf210146e3c83f9e8ae7e4e62f5946121c33"
+
+[autoupdate]
+checkver = { github = "AsamK/signal-cli" }
+url_template = "https://github.com/AsamK/signal-cli/releases/download/v$version/signal-cli-$version.tar.gz"

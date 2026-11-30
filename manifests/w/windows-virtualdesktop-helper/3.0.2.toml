@@ -1,0 +1,15 @@
+name = "windows-virtualdesktop-helper"
+version = "3.0.2"
+description = "Simple and lightweight app to help with Virtual Desktops for Windows 10 and Windows 11."
+homepage = "https://github.com/dankrusi/WindowsVirtualDesktopHelper"
+license = "AGPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "WindowsVirtualDesktopHelper.exe", name = "Windows Virtual Desktop Helper" }]
+
+[source.x64]
+url = "https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v3.0.2/WindowsVirtualDesktopHelper.Executable.v3.0.2.zip"
+sha256 = "9dbf562ce26af772394cc1e29ddffe9c338bfb1867d3122225e50221d3078071"
+
+[autoupdate]
+checkver = { github = "dankrusi/WindowsVirtualDesktopHelper" }
+url_template = "https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v$version/WindowsVirtualDesktopHelper.Executable.v$version.zip"

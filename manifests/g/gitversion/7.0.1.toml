@@ -1,0 +1,19 @@
+name = "gitversion"
+version = "7.0.1"
+description = "Easy Semantic Versioning for projects using Git."
+homepage = "https://gitversion.net/docs/"
+license = "MIT"
+kind = "app"
+bin = ["gitversion.exe"]
+
+[source.x64]
+url = "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-x64-7.0.1.zip"
+sha256 = "cd36b85f02a47a96fe3399091dfb3e042e3a31b6db1a74adacd9372735278d51"
+
+[source.arm64]
+url = "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-arm64-7.0.1.zip"
+sha256 = "47da643e283a556c816f9f9a90bf7de8c7b348140a951ff887797214d970475f"
+
+[autoupdate]
+checkver = { github = "GitTools/GitVersion" }
+url_template = { x64 = "https://github.com/GitTools/GitVersion/releases/download/$version/gitversion-win-x64-$version.zip", arm64 = "https://github.com/GitTools/GitVersion/releases/download/$version/gitversion-win-arm64-$version.zip" }

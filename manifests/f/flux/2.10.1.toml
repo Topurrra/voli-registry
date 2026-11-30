@@ -1,0 +1,19 @@
+name = "flux"
+version = "2.10.1"
+description = "Open and extensible continuous delivery solution for Kubernetes."
+homepage = "https://fluxcd.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["flux.exe"]
+
+[source.x64]
+url = "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip"
+sha256 = "acb91b95222166bf0f2f62f81ea0bbbe7f271732700f5db164de306dd4efbdf3"
+
+[source.arm64]
+url = "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip"
+sha256 = "95bfc91322caa740cac418880252d2d889e527cd6a506d3de7d065f3be73ba4f"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/fluxcd/flux2/releases\",\"jsonpath\":\"$..browser_download_url\",\"regex\":\"flux_([\\\\d.]+)_windows_amd64.zip\"}"
+url_template = { x64 = "https://github.com/fluxcd/flux2/releases/download/v$version/flux_$version_windows_amd64.zip", arm64 = "https://github.com/fluxcd/flux2/releases/download/v$version/flux_$version_windows_arm64.zip" }

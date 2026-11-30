@@ -1,0 +1,15 @@
+name = "synology-surveillance-station"
+version = "2.2.4-2639"
+description = "Desktop client for Synology Surveillance Station"
+homepage = "https://www.synology.com/en-global/surveillance"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "bin\\Synology Surveillance Station Client.exe", name = "Synology Surveillance Station Client" }]
+
+[source.x64]
+url = "https://global.download.synology.com/download/Utility/SurveillanceStationClient/2.2.4-2639/Windows/x86_64/Synology%20Surveillance%20Station%20Client-2.2.4-2639_x64.zip"
+sha256 = "fc3956cf939cbcdd4a37bf8a3748b123f10239138fd9a4322754a4d5e7442d7d"
+
+[autoupdate]
+checkver = { url = "https://archive.synology.com/download/Utility/SurveillanceStationClient", regex = "/download/Utility/SurveillanceStationClient/([\\d.-]+)" }
+url_template = { x64 = "https://global.download.synology.com/download/Utility/SurveillanceStationClient/$version/Windows/x86_64/Synology%20Surveillance%20Station%20Client-$version_x64.zip" }

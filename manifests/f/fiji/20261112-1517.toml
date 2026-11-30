@@ -1,0 +1,15 @@
+name = "fiji"
+version = "20261112-1517"
+description = "ImageJ distribution with many plugins which facilitating scientific image analysis."
+homepage = "https://fiji.sc/"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "Fiji.app"
+
+[source.x64]
+url = "https://downloads.imagej.net/fiji/archive/stable/20261112-1517/fiji-stable-win64-jdk.zip"
+sha512 = "1bd2c8fecd58820be95282aa6c931c84119f17fda74065011828a5ca0dfdda8b952bf715e14fdaa3feef5264b531c658a64ea9c96fafbabe1f23052d1aac8a76"
+
+[autoupdate]
+checkver = { url = "https://downloads.imagej.net/fiji/archive/stable/", regex = "href=\"(\\d{8}-\\d{4})" }
+url_template = { x64 = "https://downloads.imagej.net/fiji/archive/stable/$version/fiji-stable-win64-jdk.zip" }

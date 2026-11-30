@@ -1,0 +1,22 @@
+name = "libvips"
+version = "8.18.8"
+description = "A demand-driven, horizontally threaded image processing library"
+homepage = "https://www.libvips.org/"
+license = "LGPL-2.1-only"
+kind = "app"
+extract_dir = "vips-dev-8.18"
+
+[source.x64]
+url = "https://github.com/libvips/build-win64-mxe/releases/download/v8.18.8/vips-dev-x64-all-8.18.8.zip"
+sha256 = "c80b24bda79039d17407d2fd8235044e99b9534995e8bffa7488e1c25dd07c30"
+
+[source.arm64]
+url = "https://github.com/libvips/build-win64-mxe/releases/download/v8.18.8/vips-dev-arm64-all-8.18.8.zip"
+sha256 = "19de43ce4b7909567a2bdf39bea5e29a5e4ad2e3f88d7772525a35cc947c6e48"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "libvips/build-win64-mxe" }
+url_template = { x64 = "https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-x64-all-$version.zip", arm64 = "https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-arm64-all-$version.zip" }

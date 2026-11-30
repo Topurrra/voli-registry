@@ -1,0 +1,16 @@
+name = "android-performance-analyzer"
+version = "1.0.0-stable-spin2"
+description = "Optimize your app or game with Android's new profiler and performance analysis tool for the Android ecosystem."
+homepage = "https://developer.android.com/android-performance-analyzer"
+license = "Freeware"
+kind = "app"
+extract_dir = "apa-windows"
+bin = ["bin\\apa.bat"]
+
+[source.x64]
+url = "https://dl.google.com/android/apa/ide-zips/v1.0.0-stable-spin2/android-performance-analyzer-windows.zip"
+sha256 = "7a7b338ee9fb561e18a84cf3c38e51fdf7d7e1542282d19adcae42af32b73d0b"
+
+[autoupdate]
+checkver = "/ide-zips/v(?<version>[\\w.-]+)/android-performance-analyzer-windows\\.zip"
+url_template = { x64 = "https://dl.google.com/android/apa/ide-zips/v$version/android-performance-analyzer-windows.zip" }

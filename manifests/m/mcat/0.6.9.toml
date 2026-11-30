@@ -1,0 +1,16 @@
+name = "mcat"
+version = "0.6.9"
+description = "Terminal image, video, and Markdown viewer."
+homepage = "https://github.com/Skardyy/mcat"
+license = "MIT"
+kind = "app"
+extract_dir = "mcat-v0.6.9-x86_64-pc-windows-msvc"
+bin = ["mcat.exe"]
+
+[source.x64]
+url = "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-pc-windows-msvc.zip"
+sha256 = "9cac5cb871d1940f98dbc93c8d6ee7c2519bb230e7f416f961d8fba7b40db412"
+
+[autoupdate]
+checkver = { github = "Skardyy/mcat" }
+url_template = { x64 = "https://github.com/Skardyy/mcat/releases/download/v$version/mcat-v$version-x86_64-pc-windows-msvc.zip" }

@@ -1,0 +1,15 @@
+name = "stripe-cli"
+version = "1.55.15"
+description = "Officially command-line tool for Stripe."
+homepage = "https://stripe.com/docs/stripe-cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["stripe.exe"]
+
+[source.x64]
+url = "https://github.com/stripe/stripe-cli/releases/download/v1.55.15/stripe_1.55.15_windows_x86_64.zip"
+sha256 = "ddfd4733b4d9ee8e822b4db2785623d2236c6426fcaa601320d7e9cbc7e877ff"
+
+[autoupdate]
+checkver = { github = "stripe/stripe-cli" }
+url_template = { x64 = "https://github.com/stripe/stripe-cli/releases/download/v$version/stripe_$version_windows_x86_64.zip" }

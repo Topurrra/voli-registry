@@ -1,0 +1,16 @@
+name = "proxypin"
+version = "1.4.1"
+description = "Open-source, free HTTP(S) traffic capture tool."
+homepage = "https://github.com/wanghongenpin/proxypin"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "ProxyPin"
+shortcuts = [{ target = "ProxyPin.exe", name = "ProxyPin" }]
+
+[source.x64]
+url = "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/proxypin-windows-1.4.1.zip"
+sha256 = "9f16e457c319e94e54f54aad4487e23c3226129b2402c716671583ec7d7fcf64"
+
+[autoupdate]
+checkver = { github = "wanghongenpin/proxypin" }
+url_template = { x64 = "https://github.com/wanghongenpin/proxypin/releases/download/v$version/proxypin-windows-$version.zip" }

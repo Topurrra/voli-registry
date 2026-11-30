@@ -1,0 +1,15 @@
+name = "caldir"
+version = "0.14.12"
+description = "Tool for storing your calendar as a directory of ICS files and sync with cloud providers"
+homepage = "https://caldir.org/"
+license = "MIT"
+kind = "app"
+bin = ["caldir.exe", "caldir-provider-caldav.exe", "caldir-provider-google.exe", "caldir-provider-icloud.exe", "caldir-provider-outlook.exe", "caldir-provider-webcal.exe"]
+
+[source.x64]
+url = "https://github.com/t4t5/caldir/releases/download/v0.14.12/caldir-x86_64-pc-windows-msvc.zip"
+sha256 = "4dd6b81f306f8df682f5eec18037cc2d5b3365ee3d038b44ab71686fc3cc4319"
+
+[autoupdate]
+checkver = { github = "t4t5/caldir" }
+url_template = { x64 = "https://github.com/t4t5/caldir/releases/download/v$version/caldir-x86_64-pc-windows-msvc.zip" }

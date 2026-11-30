@@ -1,0 +1,21 @@
+name = "clamav"
+version = "1.5.5"
+description = " Open source (GPLv2) anti-virus toolkit"
+homepage = "https://www.clamav.net"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["clambc.exe", "clamconf.exe", "clamd.exe", "clamdscan.exe", "clamdtop.exe", "clamscan.exe", "clamsubmit.exe", "freshclam.exe", "sigtool.exe"]
+
+[source.x64]
+url = "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.x64.zip"
+sha256 = "90169f5e551010bfbd0208b50d9b2fa8988ef396cccbd46b0cc8cae03e22a4a4"
+extract_dir = "clamav-1.5.5.win.x64"
+
+[source.arm64]
+url = "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.arm64.zip"
+sha256 = "e930d55a682128f44d0330b847503323c2174bebee1a18caf394a163d86c9003"
+extract_dir = "clamav-1.5.5.win.arm64"
+
+[autoupdate]
+checkver = { github = "Cisco-Talos/clamav" }
+url_template = { x64 = "https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.x64.zip", arm64 = "https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.arm64.zip" }

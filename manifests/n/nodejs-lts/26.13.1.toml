@@ -1,0 +1,24 @@
+name = "nodejs-lts"
+version = "26.13.1"
+description = "As an asynchronous event driven JavaScript runtime, Node is designed to build scalable network applications. (Long Term Support)"
+homepage = "https://nodejs.org"
+license = "MIT"
+kind = "app"
+persist = ["bin", "cache"]
+
+[source.x64]
+url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.7z"
+sha256 = "472fddfebb740170c2ae7cd4faed5ee86c543c3a70ad2ebf8a9f01399d208472"
+extract_dir = "node-v26.13.1-win-x64"
+
+[source.arm64]
+url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-arm64.7z"
+sha256 = "db5ee0348e945b2e6d7721bcc5f3c1138eb15e5f484d74a8f4b3d37f7506b00a"
+extract_dir = "node-v26.13.1-win-arm64"
+
+[env]
+PATH = "{dir}\\bin;{dir}"
+
+[autoupdate]
+checkver = { url = "https://nodejs.org/dist/index.json", regex = "v([\\d.]+)" }
+url_template = { x64 = "https://nodejs.org/dist/v$version/node-v$version-win-x64.7z", arm64 = "https://nodejs.org/dist/v$version/node-v$version-win-arm64.7z" }

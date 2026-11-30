@@ -1,0 +1,22 @@
+name = "rabbitmq"
+version = "4.4.1"
+description = "Message-broker"
+homepage = "https://www.rabbitmq.com"
+license = "MPL-2.0"
+kind = "app"
+extract_dir = "rabbitmq_server-4.4.1"
+bin = ["sbin\\rabbitmqctl.bat", "sbin\\rabbitmq-defaults.bat", "sbin\\rabbitmq-diagnostics.bat", "sbin\\rabbitmq-env.bat", "sbin\\rabbitmq-plugins.bat", "sbin\\rabbitmq-queues.bat", "sbin\\rabbitmq-server.bat", "sbin\\rabbitmq-service.bat", "sbin\\rabbitmq-upgrade.bat"]
+
+[source.x64]
+url = "https://github.com/rabbitmq/rabbitmq-server/releases/download/v4.4.1/rabbitmq-server-windows-4.4.1.zip"
+sha256 = "510769c9e0c82e8a86eeb3979d4fcebc3668f332e5dc0cca955b301a2e84fab4"
+
+[env]
+RABBITMQ_SERVER = "{dir}"
+
+[depends]
+erlang = "*"
+
+[autoupdate]
+checkver = { url = "https://www.rabbitmq.com/download.html", regex = "> of RabbitMQ is <strong>([\\d.]+)</" }
+url_template = "https://github.com/rabbitmq/rabbitmq-server/releases/download/v$version/rabbitmq-server-windows-$version.zip"

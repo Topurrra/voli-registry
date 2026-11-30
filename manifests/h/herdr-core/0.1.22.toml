@@ -1,0 +1,15 @@
+name = "herdr-core"
+version = "0.1.22"
+description = "Persistent terminal runtime for coding agents that powers the Herdr App."
+homepage = "https://herdr.dev/core/"
+license = "Apache-2.0"
+kind = "app"
+bin = [{ name = "hc", path = "herdr-core.exe" }]
+
+[source.x64]
+url = "https://releases.herdr.dev/core/0.1.22/herdr-core-windows-x86_64.zip"
+sha256 = "37cae9d6c522e205efcdb55a42d354285f41b8cbb4c6e60fb505b73b151966c9"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://releases.herdr.dev/core/latest.json\"}"
+url_template = { x64 = "https://releases.herdr.dev/core/$version/herdr-core-windows-x86_64.zip" }

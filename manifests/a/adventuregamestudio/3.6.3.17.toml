@@ -1,0 +1,16 @@
+name = "adventuregamestudio"
+version = "3.6.3.17"
+description = "An IDE and the engine meant for creating and running videogames of adventure (aka “quest”) genre."
+homepage = "https://www.adventuregamestudio.co.uk/"
+license = "Artistic-2.0"
+kind = "app"
+shortcuts = [{ target = "ags-help.chm", name = "Adventure Game Studio\\AGS Help" }, { target = "AGSEditor.exe", name = "Adventure Game Studio\\AGS Editor" }]
+
+[source.x64]
+url = "https://github.com/adventuregamestudio/ags/releases/download/v3.6.3.17/AGS-3.6.3.17.exe"
+sha256 = "679d0469cc84dd50b199f53751a325c5f73e15ac7afabaf08668ed87ba3e783e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/adventuregamestudio/ags/releases/latest\",\"jsonpath\":\"$.assets[?(@.name =~ /AGS.+exe/i)].browser_download_url\",\"regex\":\"download/v([\\\\d.]+)/(?<name>.+)\"}"
+url_template = "https://github.com/adventuregamestudio/ags/releases/download/v$version/$matchName"

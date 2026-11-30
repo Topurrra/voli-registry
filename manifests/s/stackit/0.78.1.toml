@@ -1,0 +1,19 @@
+name = "stackit"
+version = "0.78.1"
+description = "STACKIT Command Line Interface (CLI) to manage STACKIT resources."
+homepage = "https://stackit.com/en"
+license = "Apache-2.0"
+kind = "app"
+bin = ["stackit.exe"]
+
+[source.x64]
+url = "https://github.com/stackitcloud/stackit-cli/releases/download/v0.78.1/stackit-cli_0.78.1_windows_amd64.zip"
+sha256 = "9150bf6b07ebba2dffc81f754e8635600d6526b311dc3b04261e5bc3217c8f51"
+
+[source.arm64]
+url = "https://github.com/stackitcloud/stackit-cli/releases/download/v0.78.1/stackit-cli_0.78.1_windows_arm64.zip"
+sha256 = "428cdbab3c8bcad1973935ea8b97e6a99b6315cd0652775618761fb810c4c058"
+
+[autoupdate]
+checkver = { github = "stackitcloud/stackit-cli" }
+url_template = { x64 = "https://github.com/stackitcloud/stackit-cli/releases/download/v$version/stackit-cli_$version_windows_amd64.zip", arm64 = "https://github.com/stackitcloud/stackit-cli/releases/download/v$version/stackit-cli_$version_windows_arm64.zip" }

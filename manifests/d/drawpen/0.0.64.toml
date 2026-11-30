@@ -1,0 +1,15 @@
+name = "drawpen"
+version = "0.0.64"
+description = "A simple screen annotation."
+homepage = "https://github.com/DmytroVasin/DrawPen"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "DrawPen.exe", name = "DrawPen" }]
+
+[source.x64]
+url = "https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-win32-x64-0.0.64.zip"
+sha256 = "173355a613d3db86be62be6f28776a5888e58463390abfa76abc9d63a989ba57"
+
+[autoupdate]
+checkver = { github = "DmytroVasin/DrawPen" }
+url_template = { x64 = "https://github.com/DmytroVasin/DrawPen/releases/download/v$version/DrawPen-win32-x64-$version.zip" }

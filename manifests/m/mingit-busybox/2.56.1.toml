@@ -1,0 +1,21 @@
+name = "mingit-busybox"
+version = "2.56.1"
+description = "Minimal Git for Windows (MinGit) is a reduced sized package designed to support application integration (like integrated development environments, graph visualizers, etc.) where full console support (colorization, pagniation, etc.) is not needed.(BusyBox-backed MinGit, experimental, smaller version of MinGit)"
+homepage = "https://git-for-windows.github.io/"
+license = "GPL-2.0-only"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-busybox-64-bit.zip"
+sha256 = "baa40c1b8d5897826f47c2b819156553b89833bc52cb42cdfca7d1f0faeed34a"
+
+[source.arm64]
+url = "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-busybox-arm64.zip"
+sha256 = "42396e389d1b38861fea05edc716b2389e071008c44dd62a53ba05bb85f65494"
+
+[env]
+GIT_INSTALL_ROOT = "{dir}"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/git-for-windows/git/releases/latest\",\"jsonpath\":\"$..browser_download_url\",\"regex\":\"download/v(?<tag>[\\\\d.]+windows\\\\.\\\\d)/MinGit-([\\\\d.]+)-busybox-64\"}"
+url_template = { x64 = "https://github.com/git-for-windows/git/releases/download/v$matchTag/MinGit-$version-busybox-64-bit.zip", arm64 = "https://github.com/git-for-windows/git/releases/download/v$matchTag/MinGit-$version-busybox-arm64.zip" }

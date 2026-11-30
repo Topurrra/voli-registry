@@ -1,0 +1,17 @@
+name = "nightingale"
+version = "1.4.1"
+description = "Machine learning powered Karaoke app (with scores!)."
+homepage = "https://nightingale.cafe"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "PFiles\\Nightingale"
+shortcuts = [{ target = "Nightingale.exe", name = "Nightingale" }]
+
+[source.x64]
+url = "https://github.com/rzru/nightingale/releases/download/v1.4.1/Nightingale_1.4.1_x64_en-US.msi"
+sha256 = "d986f6fa06799c605a14f2cb005e464ac79cf950ab31885467fa549b6a677885"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "rzru/nightingale" }
+url_template = { x64 = "https://github.com/rzru/nightingale/releases/download/v$version/Nightingale_$version_x64_en-US.msi" }

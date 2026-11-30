@@ -1,10 +1,10 @@
 name = "mold"
 version = "3.0.0"
-description = "mold: A Modern Linker 🦠"
+description = "A high-performance drop-in replacement for existing Unix linkers, designed to speed up builds."
 homepage = "https://github.com/rui314/mold"
 license = "MIT"
 kind = "app"
-bin = ["bin/mold.exe"]
+bin = ["bin\\mold.exe"]
 
 [source.x64]
 url = "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-x86_64-windows.zip"

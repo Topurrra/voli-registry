@@ -1,0 +1,16 @@
+name = "jreleaser"
+version = "1.27.0"
+description = "Release projects quickly and easily with JReleaser"
+homepage = "https://jreleaser.org"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "jreleaser-1.27.0"
+bin = ["bin\\jreleaser.bat"]
+
+[source.x64]
+url = "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-1.27.0.zip"
+sha256 = "3e9b9131ad4e8445b007c234d219ea09482f59aaeb891b12bfec4e16c7cdfa44"
+
+[autoupdate]
+checkver = { github = "jreleaser/jreleaser" }
+url_template = "https://github.com/jreleaser/jreleaser/releases/download/v$version/jreleaser-$version.zip"

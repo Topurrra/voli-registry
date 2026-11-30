@@ -1,0 +1,18 @@
+name = "wget-arm64"
+version = "1.21.4"
+description = "A command-line utility for retrieving files using HTTP, HTTPS, FTP, and FTPS protocols."
+homepage = "https://eternallybored.org/misc/wget/"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["wget.exe"]
+
+[source.arm64]
+url = "https://eternallybored.org/misc/wget/releases/old/wget-1.21.4-winarm64.zip"
+sha256 = "351139852fd719ba1d660c67e82442c4344a53ab210a629c6d6b1fba9446b1c5"
+
+[depends]
+cacert = "*"
+
+[autoupdate]
+checkver = { url = "https://eternallybored.org/misc/wget/releases/old/?C=M;O=D", regex = ">wget-([\\d.-]+)-winarm64" }
+url_template = { arm64 = "https://eternallybored.org/misc/wget/releases/old/wget-$version-winarm64.zip" }

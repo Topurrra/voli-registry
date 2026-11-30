@@ -1,0 +1,15 @@
+name = "kubelogin"
+version = "1.36.5"
+description = "kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login)"
+homepage = "https://github.com/int128/kubelogin"
+license = "Apache-2.0"
+kind = "app"
+bin = ["kubelogin.exe", { name = "kubectl-oidc_login", path = "kubelogin.exe" }]
+
+[source.x64]
+url = "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_windows_amd64.zip"
+sha256 = "6ea99307bafa4353655bfacae7557e3307c031fa8f5d7815c2ffe93a088fdaba"
+
+[autoupdate]
+checkver = { github = "int128/kubelogin" }
+url_template = { x64 = "https://github.com/int128/kubelogin/releases/download/v$version/kubelogin_windows_amd64.zip" }

@@ -1,0 +1,16 @@
+name = "godothub"
+version = "1.6.4"
+description = "The Ultimate Project Manager for Godot Engine."
+homepage = "https://ryko.is-a.dev/godothub"
+license = "MIT"
+kind = "app"
+bin = ["godothub.exe"]
+shortcuts = [{ target = "godothub.exe", name = "GodotHub" }]
+
+[source.x64]
+url = "https://github.com/Rykode/GodotHub/releases/download/v1.6.4/GodotHub-1.6.4-windows-x64-portable.zip"
+sha256 = "8516c5ff46771a13479d3f957444d3223ff853319bb3ab1b8e9a7df900340632"
+
+[autoupdate]
+checkver = { github = "Rykode/GodotHub" }
+url_template = { x64 = "https://github.com/Rykode/GodotHub/releases/download/v$version/GodotHub-$version-windows-x64-portable.zip" }

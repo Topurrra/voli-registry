@@ -1,0 +1,17 @@
+name = "questdb"
+version = "10.2.0"
+description = "An open source SQL database designed to process time series data, faster."
+homepage = "https://questdb.io"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "questdb-10.2.0-no-jre-bin"
+bin = ["questdb.exe"]
+persist = ["conf", "db", "log"]
+
+[source.x64]
+url = "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-no-jre-bin.tar.gz"
+sha256 = "04998781fbdf3fb96f1112e3fbe8fd22843f490bca46ab6ce2b351c482235498"
+
+[autoupdate]
+checkver = { github = "questdb/questdb" }
+url_template = { x64 = "https://github.com/questdb/questdb/releases/download/$version/questdb-$version-no-jre-bin.tar.gz" }

@@ -1,0 +1,18 @@
+name = "dcmtk"
+version = "3.7.1"
+description = "DCMTK is a collection of libraries and applications implementing large parts the DICOM standard."
+homepage = "https://dcmtk.org/en/dcmtk/"
+license = "BSD-3-Clause"
+kind = "app"
+extract_dir = "dcmtk-3.7.1-win64-dynamic"
+
+[source.x64]
+url = "https://dicom.offis.de/download/dcmtk/dcmtk371/bin/dcmtk-3.7.1-win64-dynamic.zip"
+sha256 = "a94ebcf1bff8bf62b29da867df8a9c903f8ec2fb7284aebb976b68c1369a192c"
+
+[env]
+PATH = "{dir}\\.\\bin\\"
+
+[autoupdate]
+checkver = { url = "https://dicom.offis.de/download/dcmtk/current/", regex = "dcmtk-([\\d\\.]+)\\.zip" }
+url_template = { x64 = "https://dicom.offis.de/download/dcmtk/dcmtk$cleanVersion/bin/dcmtk-$version-win64-dynamic.zip" }

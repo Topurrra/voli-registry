@@ -1,0 +1,22 @@
+name = "reshiki"
+version = "0.17.1"
+description = "Molecular drawing workspace for chemical structures, reaction schemes, and figures."
+homepage = "https://reshiki.com/"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["reshiki.exe"]
+shortcuts = [{ target = "reshiki.exe", name = "ReShiki" }]
+
+[source.x64]
+url = "https://github.com/Ameyanagi/ReShiki/releases/download/v0.17.1/reshiki-0.17.1-windows-x64.zip"
+sha256 = "ee26eaf987ef78e341b751ad89e9e6767167787c9739eb238e9fd4f96ed7f661"
+extract_dir = "reshiki-0.17.1-windows-x64"
+
+[source.arm64]
+url = "https://github.com/Ameyanagi/ReShiki/releases/download/v0.17.1/reshiki-0.17.1-windows-arm64.zip"
+sha256 = "e6525d038f100586ced3452c1c6dd2f87b991c8838b836617346fdd80d86d734"
+extract_dir = "reshiki-0.17.1-windows-arm64"
+
+[autoupdate]
+checkver = { github = "Ameyanagi/ReShiki" }
+url_template = { x64 = "https://github.com/Ameyanagi/ReShiki/releases/download/v$version/reshiki-$version-windows-x64.zip", arm64 = "https://github.com/Ameyanagi/ReShiki/releases/download/v$version/reshiki-$version-windows-arm64.zip" }

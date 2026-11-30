@@ -1,0 +1,19 @@
+name = "passbolt-cli"
+version = "0.5.3"
+description = "CLI for the open source password manager for teams"
+homepage = "https://www.passbolt.com/"
+license = "MIT License"
+kind = "app"
+bin = ["passbolt.exe"]
+
+[source.x64]
+url = "https://github.com/passbolt/go-passbolt-cli/releases/download/v0.5.3/go-passbolt-cli_0.5.3_windows_amd64.zip"
+sha256 = "ec6cae4ac23ec71d8b0404a8887f751a57229b2d743b425099bde3ded6fe36eb"
+
+[source.arm64]
+url = "https://github.com/passbolt/go-passbolt-cli/releases/download/v0.5.3/go-passbolt-cli_0.5.3_windows_arm64.zip"
+sha256 = "93457e4234508c400196ab642ff163b4a833f0c234658f9ad8ac2f5cb9e86cdf"
+
+[autoupdate]
+checkver = { github = "passbolt/go-passbolt-cli" }
+url_template = { x64 = "https://github.com/passbolt/go-passbolt-cli/releases/download/v$version/go-passbolt-cli_$version_windows_amd64.zip", arm64 = "https://github.com/passbolt/go-passbolt-cli/releases/download/v$version/go-passbolt-cli_$version_windows_arm64.zip" }

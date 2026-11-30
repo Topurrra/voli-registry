@@ -1,0 +1,19 @@
+name = "imagemagick-lean"
+version = "7.1.2-36"
+description = "Create, edit, compose, and convert 200+ of bitmap images formats."
+homepage = "https://imagemagick.org/"
+license = "ImageMagick"
+kind = "app"
+bin = ["magick.exe"]
+
+[source.x64]
+url = "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-portable-Q16-HDRI-x64.7z"
+sha256 = "e7c705840e2d989eb9fdbd5c2ac87c5b7a9f95b97daee1a1e6e66aa152548ae5"
+
+[source.arm64]
+url = "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-portable-Q16-HDRI-arm64.7z"
+sha256 = "736182aefac4924b327c049885d93c8a971d43205a470e98610fd8a1ff96b3f2"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/ImageMagick/ImageMagick/releases/latest\",\"jsonpath\":\"$.tag_name\"}"
+url_template = { x64 = "https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-x64.7z", arm64 = "https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-arm64.7z" }

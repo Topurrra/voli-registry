@@ -1,0 +1,19 @@
+name = "slumber"
+version = "5.4.4"
+description = "Terminal-based HTTP/REST client."
+homepage = "https://slumber.lucaspickering.me"
+license = "MIT"
+kind = "app"
+bin = ["slumber.exe"]
+
+[source.x64]
+url = "https://github.com/LucasPickering/slumber/releases/download/v5.4.4/slumber-x86_64-pc-windows-msvc.zip"
+sha256 = "554516f5b666a5fe9d79ebfee1f4d00518c78f7f3ae8a15c4f1050d54c238e17"
+
+[source.arm64]
+url = "https://github.com/LucasPickering/slumber/releases/download/v5.4.4/slumber-aarch64-pc-windows-msvc.zip"
+sha256 = "3c3006cd91e8ddcf0ea9b027995daca8855fb0d54700d088994b243d98e33d10"
+
+[autoupdate]
+checkver = { github = "LucasPickering/slumber" }
+url_template = { x64 = "https://github.com/LucasPickering/slumber/releases/download/v$version/slumber-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/LucasPickering/slumber/releases/download/v$version/slumber-aarch64-pc-windows-msvc.zip" }

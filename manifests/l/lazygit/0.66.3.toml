@@ -1,0 +1,35 @@
+name = "lazygit"
+version = "0.66.3"
+description = "A simple terminal UI for git commands"
+homepage = "https://github.com/jesseduffield/lazygit"
+license = "MIT"
+kind = "app"
+bin = ["lazygit.exe"]
+
+[source.x64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_Windows_x86_64.zip"
+sha256 = "a76fe17339fd387c20addc09060f07c240e4b20a9f55fee4ad7c86a251c0741e"
+
+[source.arm64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_Windows_arm64.zip"
+sha256 = "c8b3b7141387f9c317b098147cf674166154a98dcad3fcd322b07c882ba1eed4"
+
+[source.linux-x64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_x86_64.tar.gz"
+sha256 = "0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b"
+
+[source.linux-arm64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_arm64.tar.gz"
+sha256 = "ac0b48237f3d0283813e7154ec063237e519532feb0470c0881a1793ee78fd42"
+
+[source.macos-x64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_x86_64.tar.gz"
+sha256 = "f6c116c09b960842351e3e142cc8be1784de611f19d09920421bd7639cccd30b"
+
+[source.macos-arm64]
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_arm64.tar.gz"
+sha256 = "6873e6b7a538b521c4d7ff3f76ec49e6dcafa41e6053a6aae33c12f62663e163"
+
+[autoupdate]
+checkver = { github = "jesseduffield/lazygit" }
+url_template = { x64 = "https://github.com/jesseduffield/lazygit/releases/download/v$version/lazygit_$version_Windows_x86_64.zip", arm64 = "https://github.com/jesseduffield/lazygit/releases/download/v$version/lazygit_$version_Windows_arm64.zip" }

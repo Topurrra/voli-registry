@@ -1,0 +1,17 @@
+name = "poedit"
+version = "3.10"
+description = "Gettext translations editor."
+homepage = "https://poedit.net"
+license = "MIT"
+kind = "app"
+bin = ["Poedit.exe"]
+shortcuts = [{ target = "Poedit.exe", name = "Poedit" }]
+
+[source.x64]
+url = "https://download.poedit.net/Poedit-3.10-setup.exe"
+sha256 = "bc14cbb57eecaedd358fb61efc6464ab9f54b9e63a745c4b6cddce605e2b4e5a"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://poedit.net/download", regex = "Poedit-([\\d.]+)-setup" }
+url_template = "https://download.poedit.net/Poedit-$version-setup.exe"

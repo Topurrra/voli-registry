@@ -1,0 +1,21 @@
+name = "networkmanager"
+version = "2026.11.15.0"
+description = "Tool for managing networks and network troubleshooting"
+homepage = "https://borntoberoot.net/NETworkManager/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["NETworkManager.exe"]
+shortcuts = [{ target = "NETworkManager.exe", name = "NETworkManager" }]
+persist = ["Settings", "Profiles"]
+
+[source.x64]
+url = "https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.11.15.0/NETworkManager_2026.11.15.0_Portable_win-x64.zip"
+sha256 = "4c568f4f286e1271151cfea6a6e94ed21e09ff39af20f144db6501541dbb0166"
+
+[source.arm64]
+url = "https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.11.15.0/NETworkManager_2026.11.15.0_Portable_win-arm64.zip"
+sha256 = "d86b95dc3dd2ac8330471bab0c4656eb4c4b70b52df538873cc1c47206289069"
+
+[autoupdate]
+checkver = { github = "BornToBeRoot/NETworkManager" }
+url_template = { x64 = "https://github.com/BornToBeRoot/NETworkManager/releases/download/$version/NETworkManager_$version_Portable_win-x64.zip", arm64 = "https://github.com/BornToBeRoot/NETworkManager/releases/download/$version/NETworkManager_$version_Portable_win-arm64.zip" }

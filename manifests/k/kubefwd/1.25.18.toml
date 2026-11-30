@@ -1,0 +1,15 @@
+name = "kubefwd"
+version = "1.25.18"
+description = "Bulk port forwarding Kubernetes services for local development"
+homepage = "https://kubefwd.com/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["kubefwd.exe"]
+
+[source.x64]
+url = "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd_Windows_x86_64.zip"
+sha256 = "fa156f4d46c8a4672b2ad862b89d40e02afa4c0d08e3cc193524fb9b05aefe60"
+
+[autoupdate]
+checkver = { github = "txn2/kubefwd" }
+url_template = { x64 = "https://github.com/txn2/kubefwd/releases/download/v$version/kubefwd_Windows_x86_64.zip" }

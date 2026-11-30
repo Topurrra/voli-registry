@@ -1,0 +1,16 @@
+name = "sayit"
+version = "1.8"
+description = "A text-to-speech command line tool"
+homepage = "https://github.com/pviotti/sayit"
+license = "MIT"
+kind = "app"
+extract_dir = "sayit-v1.8-win-sc"
+bin = ["SayIt.exe"]
+
+[source.x64]
+url = "https://github.com/pviotti/sayit/releases/download/v1.8/sayit-v1.8-win-sc.zip"
+sha256 = "a56543c12b256036f096ee88641917be5796af441464151bfdc846da4202d456"
+
+[autoupdate]
+checkver = { github = "pviotti/sayit" }
+url_template = { x64 = "https://github.com/pviotti/sayit/releases/download/v$version/sayit-v$version-win-sc.zip" }

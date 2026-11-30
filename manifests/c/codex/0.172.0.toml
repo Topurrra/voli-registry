@@ -1,0 +1,19 @@
+name = "codex"
+version = "0.172.0"
+description = "OpenAI's Codex AI coding assistant"
+homepage = "https://github.com/openai/codex"
+license = "Apache-2.0"
+kind = "app"
+bin = [{ name = "codex", path = "bin\\codex.exe" }]
+
+[source.x64]
+url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-x86_64-pc-windows-msvc.tar.gz"
+sha256 = "b723674d7caf26a3f55121a02d6cad8f3ac8ddf5860747a6edde1c904cf593af"
+
+[source.arm64]
+url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-aarch64-pc-windows-msvc.tar.gz"
+sha256 = "6aa686d9ac16cc171b8207273ac20eb9321bf3963f2801722045e906c00ea804"
+
+[autoupdate]
+checkver = { github = "openai/codex" }
+url_template = { x64 = "https://github.com/openai/codex/releases/download/rust-v$version/codex-package-x86_64-pc-windows-msvc.tar.gz", arm64 = "https://github.com/openai/codex/releases/download/rust-v$version/codex-package-aarch64-pc-windows-msvc.tar.gz" }

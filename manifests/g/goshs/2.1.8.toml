@@ -1,0 +1,19 @@
+name = "goshs"
+version = "2.1.8"
+description = "A single-binary file server built for pentesters and CTF players. HTTP/S, WebDAV, SFTP, SMB, LDAP/S, NTLM hash capture, DNS/SMTP callbacks."
+homepage = "https://goshs.de"
+license = "MIT"
+kind = "app"
+bin = [{ name = "goshs", path = "goshs.exe" }]
+
+[source.x64]
+url = "https://github.com/goshs-labs/goshs/releases/download/v2.1.8/goshs_v2.1.8_windows_x86_64.zip"
+sha256 = "75601f5419e04aadb8cd6f0b88673b4532da978575d18792f1f30506ab5e62b3"
+
+[source.arm64]
+url = "https://github.com/goshs-labs/goshs/releases/download/v2.1.8/goshs_v2.1.8_windows_arm64.zip"
+sha256 = "b33fbe018a3bb4554aa0a5b79b5a697d20f8d35a72ce1a96daae3ded8774bffc"
+
+[autoupdate]
+checkver = { github = "goshs-labs/goshs" }
+url_template = { x64 = "https://github.com/goshs-labs/goshs/releases/download/v$version/goshs_v$version_windows_x86_64.zip", arm64 = "https://github.com/goshs-labs/goshs/releases/download/v$version/goshs_v$version_windows_arm64.zip" }

@@ -1,0 +1,16 @@
+name = "ijhttp"
+version = "263.7307.353"
+description = "Allows to run HTTP requests from a terminal, without the IDE, or include HTTP request testing in a CI workflow."
+homepage = "https://www.jetbrains.com/help/idea/http-client-cli.html"
+license = "Freeware"
+kind = "app"
+extract_dir = "ijhttp"
+bin = ["ijhttp.bat"]
+
+[source.x64]
+url = "https://download.jetbrains.com/resources/intellij/http-client/263.7307.353/intellij-http-client.zip"
+sha256 = "7194c0409cd1b748eaabaaa46f11dcef0f366d03fb9175fe8556a86a91fd22a4"
+
+[autoupdate]
+checkver = "{\"regex\":\"/http-client/([\\\\d.]+)/\",\"script\":[\"$resp = [System.Net.WebRequest]::Create('https://jb.gg/ijhttp/latest').GetResponse()\",\"Write-Output = $resp.ResponseUri.LocalPath\"]}"
+url_template = "https://download.jetbrains.com/resources/intellij/http-client/$version/intellij-http-client.zip"

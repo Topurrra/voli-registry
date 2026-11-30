@@ -1,0 +1,21 @@
+name = "vesktop"
+version = "1.7.2"
+description = "A cross platform electron-based desktop app aiming to give you a snappier Discord experience with Vencord pre-installed"
+homepage = "https://github.com/Vencord/Vesktop"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["Vesktop.exe"]
+shortcuts = [{ target = "Vesktop.exe", name = "Vencord Desktop" }]
+persist = ["Data"]
+
+[source.x64]
+url = "https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-win.zip"
+sha256 = "31056427e964074a345a989411564f27481ae3090059e60ee5129b1ec0a996d0"
+
+[source.arm64]
+url = "https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-arm64-win.zip"
+sha256 = "3e6c07b462840cec2da2b17847e3890253c7c879ea4428650113ccc79c4174a5"
+
+[autoupdate]
+checkver = { github = "Vencord/Vesktop" }
+url_template = { x64 = "https://github.com/Vencord/Vesktop/releases/download/v$version/Vesktop-$version-win.zip", arm64 = "https://github.com/Vencord/Vesktop/releases/download/v$version/Vesktop-$version-arm64-win.zip" }

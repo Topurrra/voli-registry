@@ -1,0 +1,19 @@
+name = "gopass"
+version = "1.17.5"
+description = "The slightly more awesome standard unix password manager for teams"
+homepage = "https://www.gopass.pw/"
+license = "MIT"
+kind = "app"
+bin = ["gopass.exe"]
+
+[source.x64]
+url = "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-1.17.5-windows-amd64.zip"
+sha256 = "17b4cc64a0b1626a7bf311156005c46f3632dd2b18f703c244f12eec47234c99"
+
+[source.arm64]
+url = "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-1.17.5-windows-arm64.zip"
+sha256 = "0a48d5eb759c3fabb38545d4afb5130e03424ba7a21dd77ce52cceee34b22592"
+
+[autoupdate]
+checkver = { github = "gopasspw/gopass" }
+url_template = { x64 = "https://github.com/gopasspw/gopass/releases/download/v$version/gopass-$version-windows-amd64.zip", arm64 = "https://github.com/gopasspw/gopass/releases/download/v$version/gopass-$version-windows-arm64.zip" }

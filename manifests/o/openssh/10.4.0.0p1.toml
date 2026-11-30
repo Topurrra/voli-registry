@@ -1,0 +1,21 @@
+name = "openssh"
+version = "10.4.0.0p1"
+description = "The premier connectivity tool for remote login with the SSH protocol. (Microsoft build)"
+homepage = "https://www.openssh.com"
+license = "SSH-OpenSSH"
+kind = "app"
+bin = ["scp.exe", "sftp.exe", "sftp-server.exe", "ssh.exe", "ssh-add.exe", "ssh-agent.exe", "ssh-keygen.exe", "ssh-keyscan.exe", "ssh-shellhost.exe", "sshd.exe"]
+
+[source.x64]
+url = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-Win64.zip"
+sha256 = "b67ff8becd203502190ec42ac7787c24c2cd3325ed7700485fe7a1c83d2a7957"
+extract_dir = "OpenSSH-Win64"
+
+[source.arm64]
+url = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-ARM64.zip"
+sha256 = "d2b1928225479fec9e0c938f527fdb5ed676446cca1bbcc5af84aca1f272842e"
+extract_dir = "OpenSSH-ARM64"
+
+[autoupdate]
+checkver = { github = "PowerShell/Win32-OpenSSH" }
+url_template = { x64 = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$version-Preview/OpenSSH-Win64.zip", arm64 = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$version-Preview/OpenSSH-ARM64.zip" }

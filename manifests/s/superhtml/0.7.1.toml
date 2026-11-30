@@ -1,0 +1,19 @@
+name = "superhtml"
+version = "0.7.1"
+description = "HTML Language Server & Templating Language Library"
+homepage = "https://github.com/kristoff-it/superhtml"
+license = "MIT"
+kind = "app"
+bin = ["superhtml.exe"]
+
+[source.x64]
+url = "https://github.com/kristoff-it/superhtml/releases/download/v0.7.1/x86_64-windows.zip"
+sha256 = "c4b7aa3540a6000deed2659abeda6ce32142f150d33cbf229978d7faf3a130a1"
+
+[source.arm64]
+url = "https://github.com/kristoff-it/superhtml/releases/download/v0.7.1/aarch64-windows.zip"
+sha256 = "1ee0d8cf85643d48c6f6d3c301d6b06b2cc2e582b2d83c448a1d90ef2052f90c"
+
+[autoupdate]
+checkver = { github = "kristoff-it/superhtml" }
+url_template = { x64 = "https://github.com/kristoff-it/superhtml/releases/download/v$version/x86_64-windows.zip", arm64 = "https://github.com/kristoff-it/superhtml/releases/download/v$version/aarch64-windows.zip" }

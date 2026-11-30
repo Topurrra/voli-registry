@@ -1,0 +1,16 @@
+name = "twilio-cli"
+version = "7.3.0"
+description = "Twilio CLI. Unleash the power of Twilio from your command prompt."
+homepage = "https://github.com/twilio/twilio-cli"
+license = "MIT"
+kind = "app"
+extract_dir = "twilio"
+bin = ["bin\\twilio.cmd"]
+
+[source.x64]
+url = "https://twilio-cli-prod.s3.amazonaws.com/twilio-v7.3.0/twilio-v7.3.0-win32-x64.tar.xz"
+sha256 = "45d193ca0a81a0b5e0bde382600e1df2e2af6ab5923b7d11aced3398c4a7ab0f"
+
+[autoupdate]
+checkver = { github = "twilio/twilio-cli" }
+url_template = { x64 = "https://twilio-cli-prod.s3.amazonaws.com/twilio-v$version/twilio-v$version-win32-x64.tar.xz" }

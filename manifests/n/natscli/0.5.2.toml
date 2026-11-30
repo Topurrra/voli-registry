@@ -1,0 +1,21 @@
+name = "natscli"
+version = "0.5.2"
+description = "The NATS Command Line Interface."
+homepage = "https://github.com/nats-io/natscli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["nats.exe"]
+
+[source.x64]
+url = "https://github.com/nats-io/natscli/releases/download/v0.5.2/nats-0.5.2-windows-amd64.zip"
+sha256 = "ac16f6e4ce9a2c48c0a8a18d0053c4e4acf5cfafc1dd35ed41587f20a07e92e4"
+extract_dir = "nats-0.5.2-windows-amd64"
+
+[source.arm64]
+url = "https://github.com/nats-io/natscli/releases/download/v0.5.2/nats-0.5.2-windows-arm64.zip"
+sha256 = "db3490f046f58c4b9ff8f1064f38ccc70ef97b9b4e840f3c78b670e46a385457"
+extract_dir = "nats-0.5.2-windows-arm64"
+
+[autoupdate]
+checkver = { github = "nats-io/natscli" }
+url_template = { x64 = "https://github.com/nats-io/natscli/releases/download/v$version/nats-$version-windows-amd64.zip", arm64 = "https://github.com/nats-io/natscli/releases/download/v$version/nats-$version-windows-arm64.zip" }

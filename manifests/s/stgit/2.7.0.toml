@@ -1,0 +1,17 @@
+name = "stgit"
+version = "2.7.0"
+description = "Manage Git commits as a stack of patches"
+homepage = "https://stacked-git.github.io/"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "PFiles64/StGit"
+bin = ["bin\\stg.exe"]
+
+[source.x64]
+url = "https://github.com/stacked-git/stgit/releases/download/v2.7.0/stgit-2.7.0.msi"
+sha256 = "deebf4db69c6c135babd8e692577b962de3c52ebaa93d3b9be4178fecd0e1bae"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "stacked-git/stgit" }
+url_template = { x64 = "https://github.com/stacked-git/stgit/releases/download/v$version/stgit-$version.msi" }

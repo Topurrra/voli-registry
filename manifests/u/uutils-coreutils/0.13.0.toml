@@ -1,0 +1,20 @@
+name = "uutils-coreutils"
+version = "0.13.0"
+description = "A cross-platform Rust reimplementation of GNU coreutils (binaries compiled with MSVC), with some options or behaviors potentially differing from GNU coreutils."
+homepage = "https://uutils.org/coreutils/"
+license = "MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-x86_64-pc-windows-msvc.zip"
+sha256 = "a91c36e1abc911d47a835877f58bac9ac5ad00f01a1fb076d1012a2f39b4c8d0"
+extract_dir = "coreutils-0.13.0-x86_64-pc-windows-msvc"
+
+[source.arm64]
+url = "https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-aarch64-pc-windows-msvc.zip"
+sha256 = "ce8827a11efc8d05f0060b49b4c50a9a59cfa57d1a9a3ed0724b5ab0cb62a2f0"
+extract_dir = "coreutils-0.13.0-aarch64-pc-windows-msvc"
+
+[autoupdate]
+checkver = { github = "uutils/coreutils" }
+url_template = { x64 = "https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-aarch64-pc-windows-msvc.zip" }

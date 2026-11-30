@@ -1,0 +1,16 @@
+name = "lxc"
+version = "6.10.0"
+description = "LXD client"
+homepage = "https://linuxcontainers.org/lxd"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "tools"
+bin = ["lxc.exe"]
+
+[source.x64]
+url = "https://packages.chocolatey.org/lxc.6.10.0.nupkg"
+sha256 = "9e1cf11dee035e7cd1190bf5005605390972504b34910be5a6ea1ead4f933b41"
+
+[autoupdate]
+checkver = { url = "https://community.chocolatey.org/packages/lxc", regex = "LXD client ([\\d.]+)</title>" }
+url_template = { x64 = "https://packages.chocolatey.org/lxc.$version.nupkg" }

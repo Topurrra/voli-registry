@@ -1,0 +1,20 @@
+name = "opencode"
+version = "2.4.3"
+description = "The open source AI coding agent"
+homepage = "https://opencode.ai"
+license = "MIT"
+kind = "app"
+extract_dir = "package\\bin"
+bin = ["opencode.exe", { name = "opencode2", path = "opencode.exe" }]
+
+[source.x64]
+url = "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.4.3.tgz"
+sha512 = "d7c7fac7e72daa7ff50dce8a66e82acdb4ea2263d7e2c175a5f2463d932ff0a37b37f21f0ec51ae25b9e7ef24fcdd2f429b07004ab0b970e3c4f80fb8022d079"
+
+[source.arm64]
+url = "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.4.3.tgz"
+sha512 = "9f586608511a1ed64bc2a4824b1e1325d219914d557f725c6d4226c5b2aacfa5f30762c4ce1a400b1841cd60b2dc41e8b5cf4984df79844ddcd555044e56f291"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://registry.npmjs.org/@opencode/cli/latest\"}"
+url_template = { x64 = "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-$version.tgz", arm64 = "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-$version.tgz" }

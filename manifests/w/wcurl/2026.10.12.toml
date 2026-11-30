@@ -1,0 +1,19 @@
+name = "wcurl"
+version = "2026.10.12"
+description = "A simple wrapper around curl to easily download files"
+homepage = "https://curl.se/wcurl/"
+license = "MIT"
+kind = "app"
+bin = [{ name = "wcurl", path = "sh.exe", args = "$dir\\wcurl" }]
+
+[source.x64]
+url = "https://github.com/curl/wcurl/releases/download/v2026.10.12/wcurl"
+sha256 = "7aa2b82925e314578fff272bf6775a6e56f891182b42e11a3ecfd2cac5ea3927"
+
+[depends]
+busybox = "*"
+curl = "*"
+
+[autoupdate]
+checkver = { github = "curl/wcurl" }
+url_template = "https://github.com/curl/wcurl/releases/download/v$version/wcurl"

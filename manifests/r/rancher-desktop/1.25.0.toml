@@ -1,0 +1,19 @@
+name = "rancher-desktop"
+version = "1.25.0"
+description = "Kubernates container management tool that can build, push, and pull images and run containers."
+homepage = "https://rancherdesktop.io/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "Rancher Desktop"
+
+[source.x64]
+url = "https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.25.0/Rancher.Desktop.Setup.1.25.0.msi"
+sha512 = "4d75ded96424bcf0429fa310cbf61fb057fbd7860f6376eecbc20ed2623372a393f5fb242efd6767ccb4b0091b096ee77e62c07097011864cc4be30014275ff0"
+kind = "installer-archive"
+
+[env]
+PATH = "{dir}\\resources\\resources\\win32\\bin;{dir}\\resources\\resources\\linux\\bin"
+
+[autoupdate]
+checkver = { github = "rancher-sandbox/rancher-desktop" }
+url_template = { x64 = "https://github.com/rancher-sandbox/rancher-desktop/releases/download/v$version/Rancher.Desktop.Setup.$version.msi" }

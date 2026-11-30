@@ -1,0 +1,17 @@
+name = "uwamp"
+version = "4.0.0"
+description = "Wamp Server with Apache MySQL PHP and SQLite."
+homepage = "https://www.uwamp.com/en/"
+license = "Unknown"
+kind = "app"
+extract_dir = "UwAmp"
+bin = ["UwAmp.exe"]
+shortcuts = [{ target = "UwAmp.exe", name = "UwAmp" }]
+
+[source.x64]
+url = "https://www.uwamp.com/file/UwAmp-4.0.0.zip"
+sha256 = "a2b7d825d107e0437d6c784c8218a76349e813526c3168ea5c2ed5f74fd86e06"
+
+[autoupdate]
+checkver = { url = "https://www.uwamp.com/en/?page=download", regex = ">Download UwAmp ([\\d.]+)<" }
+url_template = "https://www.uwamp.com/file/UwAmp-$version.zip"

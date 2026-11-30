@@ -1,0 +1,19 @@
+name = "tinymist"
+version = "0.15.12"
+description = "A brand-new language server for Typst"
+homepage = "https://myriad-dreamin.github.io/tinymist"
+license = "Apache-2.0"
+kind = "app"
+bin = ["tinymist.exe"]
+
+[source.x64]
+url = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-x86_64-pc-windows-msvc.zip"
+sha256 = "7dfa68a764363bf825871c7d0ea302b6590a33b5b3ae43585e34d04296e987b1"
+
+[source.arm64]
+url = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-aarch64-pc-windows-msvc.zip"
+sha256 = "c97b019b99be096000352975fff5ac5e7d6c58c31b63af3712091768f9dec455"
+
+[autoupdate]
+checkver = { github = "Myriad-Dreamin/tinymist" }
+url_template = { x64 = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v$version/tinymist-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v$version/tinymist-aarch64-pc-windows-msvc.zip" }

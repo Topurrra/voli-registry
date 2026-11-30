@@ -1,0 +1,20 @@
+name = "sbt"
+version = "2.1.2"
+description = "A build tool for Scala, Java, and more"
+homepage = "https://www.scala-sbt.org"
+license = "BSD-3-Clause"
+kind = "app"
+extract_dir = "sbt"
+bin = ["bin\\sbt.bat"]
+persist = ["conf"]
+
+[source.x64]
+url = "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip"
+sha256 = "ad8d44e40964bffe16712cc46c9c05abbddf7b4f2603a59da2a90ecb8bf93f60"
+
+[env]
+SBT_HOME = "{dir}"
+
+[autoupdate]
+checkver = { github = "sbt/sbt" }
+url_template = { x64 = "https://github.com/sbt/sbt/releases/download/v$version/sbt-$version.zip" }

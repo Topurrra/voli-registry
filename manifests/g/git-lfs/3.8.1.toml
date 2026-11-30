@@ -1,0 +1,20 @@
+name = "git-lfs"
+version = "3.8.1"
+description = "Git extension for versioning large files."
+homepage = "https://git-lfs.com"
+license = "MIT"
+kind = "app"
+extract_dir = "git-lfs-3.8.1"
+bin = ["git-lfs.exe"]
+
+[source.x64]
+url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-windows-amd64-v3.8.1.zip"
+sha256 = "5bb771c12b3dacc535e912d0270a010c209d4da2e63819c5918e3547c2defed9"
+
+[source.arm64]
+url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-windows-arm64-v3.8.1.zip"
+sha256 = "7e70990e339efab3e793affb919355b548c9a41c5b6bb52d90267bcb84ba4784"
+
+[autoupdate]
+checkver = { github = "git-lfs/git-lfs" }
+url_template = { x64 = "https://github.com/git-lfs/git-lfs/releases/download/v$version/git-lfs-windows-amd64-v$version.zip", arm64 = "https://github.com/git-lfs/git-lfs/releases/download/v$version/git-lfs-windows-arm64-v$version.zip" }

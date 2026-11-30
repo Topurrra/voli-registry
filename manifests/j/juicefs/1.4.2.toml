@@ -1,0 +1,15 @@
+name = "juicefs"
+version = "1.4.2"
+description = "A distributed POSIX file system built on top of Redis and S3."
+homepage = "https://juicefs.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["juicefs.exe"]
+
+[source.x64]
+url = "https://github.com/juicedata/juicefs/releases/download/v1.4.2/juicefs-1.4.2-windows-amd64.tar.gz"
+sha256 = "94be30bb51b93685b0129e7209d1432532339718e6abd035f16ec77a18a0f64e"
+
+[autoupdate]
+checkver = { github = "juicedata/juicefs" }
+url_template = { x64 = "https://github.com/juicedata/juicefs/releases/download/v$version/juicefs-$version-windows-amd64.tar.gz" }

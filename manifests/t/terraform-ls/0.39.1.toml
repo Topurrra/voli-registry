@@ -1,0 +1,19 @@
+name = "terraform-ls"
+version = "0.39.1"
+description = "Terraform Language Server"
+homepage = "https://github.com/hashicorp/terraform-ls"
+license = "MPL-2.0"
+kind = "app"
+bin = ["terraform-ls.exe"]
+
+[source.x64]
+url = "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_amd64.zip"
+sha256 = "bb8523b2e109c2ad719dbf6245c4be035386e322cb44e8f01c74b1caa4680efb"
+
+[source.arm64]
+url = "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_arm64.zip"
+sha256 = "0b6fe711414f29eeaaa09509fcb073e1f3269705e2de87a8b8ce7e77bc43fb6c"
+
+[autoupdate]
+checkver = { github = "hashicorp/terraform-ls" }
+url_template = { x64 = "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_amd64.zip", arm64 = "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_arm64.zip" }

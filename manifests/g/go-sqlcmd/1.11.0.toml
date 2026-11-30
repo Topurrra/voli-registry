@@ -1,0 +1,19 @@
+name = "go-sqlcmd"
+version = "1.11.0"
+description = "sqlcmd is a multi-platform command line experience for Microsoft SQL Server and Azure SQL"
+homepage = "https://learn.microsoft.com/sql/tools/sqlcmd/go-sqlcmd-utility"
+license = "MIT"
+kind = "app"
+bin = ["sqlcmd.exe"]
+
+[source.x64]
+url = "https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-amd64.zip"
+sha256 = "61eb3ac8953ee3d9fffdfa9e554642a404822dacbb9195e46fd683e3910b5558"
+
+[source.arm64]
+url = "https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-arm64.zip"
+sha256 = "6d6c7cb3987fae6ad28c9b280e87a9d3b1664efd76b9b637e93fb833e1e1c515"
+
+[autoupdate]
+checkver = { github = "microsoft/go-sqlcmd" }
+url_template = { x64 = "https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-amd64.zip", arm64 = "https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-arm64.zip" }

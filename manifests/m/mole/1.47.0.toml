@@ -1,0 +1,15 @@
+name = "mole"
+version = "1.47.0"
+description = "Deep clean, uninstall apps, optimize, analyze disk, and monitor Windows from the terminal."
+homepage = "https://github.com/tw93/Mole/tree/windows"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["mo.exe", { name = "mole", path = "mo.exe" }]
+
+[source.x64]
+url = "https://github.com/tw93/Mole/releases/download/V1.47.0-windows/mole-1.47.0-x64.zip"
+sha256 = "fdb3914ed3fa3592367bad8e68164f897032d66a0a69b26a8e1662f8efa1a149"
+
+[autoupdate]
+checkver = { github = "tw93/Mole" }
+url_template = { x64 = "https://github.com/tw93/Mole/releases/download/V$version-windows/mole-$version-x64.zip" }

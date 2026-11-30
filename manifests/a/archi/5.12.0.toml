@@ -1,0 +1,17 @@
+name = "archi"
+version = "5.12.0"
+description = "A tool and editor to create ArchiMate models"
+homepage = "https://www.archimatetool.com"
+license = "MIT"
+kind = "app"
+extract_dir = "Archi"
+bin = ["archi.exe"]
+shortcuts = [{ target = "archi.exe", name = "Archi" }]
+
+[source.x64]
+url = "https://github.com/archimatetool/archi.io/releases/download/5_12/Archi-Win64-5.12.0.zip"
+sha256 = "e79fd25afbde568c102c6b929d2329c8035cf1890f52b307e0cb9f4db863a0ca"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/archimatetool/archi.io/releases\",\"jsonpath\":\"$[*].assets[*].browser_download_url\",\"regex\":\"download/(?<tag>[^/]+)/Archi-Win64-(?<version>[\\\\d.]+)\\\\.zip\"}"
+url_template = { x64 = "https://github.com/archimatetool/archi.io/releases/download/$matchTag/Archi-Win64-$version.zip" }

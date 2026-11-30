@@ -1,0 +1,21 @@
+name = "dpanel-desktop-ce"
+version = "1.11.3-120"
+description = "DPanel Community Edition desktop app for managing Docker and Podman containers."
+homepage = "https://dpanel.cc/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "dpanel-desktop"
+shortcuts = [{ target = "dpanel-desktop.exe", name = "DPanel (Community Edition)" }]
+persist = ["setting.json", "data"]
+
+[source.x64]
+url = "https://github.com/DPanel-dev/gui/releases/download/v1.11.3-120/dpanel-desktop-ce-amd64-portable.zip"
+sha256 = "b64db03c96b697e79f030ebce5c4de4d92ef71254f9ae141abeb9b3ad18cdf9d"
+
+[source.arm64]
+url = "https://github.com/DPanel-dev/gui/releases/download/v1.11.3-120/dpanel-desktop-ce-arm64-portable.zip"
+sha256 = "6e2fedf7e9a08b8e8f27fbe525dd2d54ba915d0c69c9e5f81c18f7d5c54f092b"
+
+[autoupdate]
+checkver = { github = "DPanel-dev/gui" }
+url_template = { x64 = "https://github.com/DPanel-dev/gui/releases/download/v$version/dpanel-desktop-ce-amd64-portable.zip", arm64 = "https://github.com/DPanel-dev/gui/releases/download/v$version/dpanel-desktop-ce-arm64-portable.zip" }

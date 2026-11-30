@@ -1,0 +1,16 @@
+name = "gitnuro"
+version = "2.1.0"
+description = "A FOSS Git multiplatform client for newbies and pros"
+homepage = "https://gitnuro.com/"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["Gitnuro.exe"]
+shortcuts = [{ target = "Gitnuro.exe", name = "Gitnuro" }]
+
+[source.x64]
+url = "https://github.com/JetpackDuba/Gitnuro/releases/download/2.1.0/Gitnuro_Windows_Portable_2.1.0.zip"
+sha256 = "93e4289c9c43bdfaae906755523b67b676cb4706c44f3dcb19402bd9a33b4a3e"
+
+[autoupdate]
+checkver = { github = "JetpackDuba/Gitnuro" }
+url_template = { x64 = "https://github.com/JetpackDuba/Gitnuro/releases/download/$version/Gitnuro_Windows_Portable_$version.zip" }

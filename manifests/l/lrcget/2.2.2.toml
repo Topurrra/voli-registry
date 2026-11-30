@@ -1,0 +1,17 @@
+name = "lrcget"
+version = "2.2.2"
+description = "Utility for mass-downloading LRC synced lyrics for your offline music library."
+homepage = "https://github.com/tranxuanthang/lrcget"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles\\LRCGET"
+shortcuts = [{ target = "LRCGET.exe", name = "LRCGET" }]
+
+[source.x64]
+url = "https://github.com/tranxuanthang/lrcget/releases/download/2.2.2/LRCGET_2.2.2_x64_en-US.msi"
+sha256 = "67dcea83ea0cecf20172839d4a1a95cab00867ad53c017870e3c95fec6292f77"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "tranxuanthang/lrcget" }
+url_template = { x64 = "https://github.com/tranxuanthang/lrcget/releases/download/$version/LRCGET_$version_x64_en-US.msi" }

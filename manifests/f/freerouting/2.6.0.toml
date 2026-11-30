@@ -1,0 +1,18 @@
+name = "freerouting"
+version = "2.6.0"
+description = "An advanced autorouter for all PCB programs that support the standard Specctra or Electra DSN interface."
+homepage = "https://www.freerouting.app"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "freerouting"
+bin = ["freerouting.exe"]
+shortcuts = [{ target = "freerouting.exe", name = "Freerouting" }]
+
+[source.x64]
+url = "https://github.com/freerouting/freerouting/releases/download/v2.6.0/freerouting-2.6.0-windows-x64.msi"
+sha256 = "90c17bd4fc961a286a9c05b6af5b67e6e44380c09fa959d7e90416540ec7f2e4"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "freerouting/freerouting" }
+url_template = { x64 = "https://github.com/freerouting/freerouting/releases/download/v$version/freerouting-$version-windows-x64.msi" }

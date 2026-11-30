@@ -1,0 +1,19 @@
+name = "github-mcp-server"
+version = "2.3.0"
+description = "GitHub's official MCP Server"
+homepage = "https://github.com/github/github-mcp-server"
+license = "MIT"
+kind = "app"
+bin = ["github-mcp-server.exe"]
+
+[source.x64]
+url = "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip"
+sha256 = "15b658171f82622975f9d72037c7ad1ce8a5124cd1d516925c19c908a5b646d8"
+
+[source.arm64]
+url = "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_arm64.zip"
+sha256 = "0476af53024a9d9256737592b1e4b70cfb7bd815fd9d43cec4213b6b74856abf"
+
+[autoupdate]
+checkver = { github = "github/github-mcp-server" }
+url_template = { x64 = "https://github.com/github/github-mcp-server/releases/download/v$version/github-mcp-server_Windows_x86_64.zip", arm64 = "https://github.com/github/github-mcp-server/releases/download/v$version/github-mcp-server_Windows_arm64.zip" }

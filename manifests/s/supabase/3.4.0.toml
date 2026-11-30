@@ -1,0 +1,19 @@
+name = "supabase"
+version = "3.4.0"
+description = "Supabase CLI."
+homepage = "https://supabase.com"
+license = "MIT"
+kind = "app"
+bin = ["supabase.exe"]
+
+[source.x64]
+url = "https://github.com/supabase/cli/releases/download/v3.4.0/supabase_3.4.0_windows_amd64.zip"
+sha256 = "9f5dff7fd4aa42f88846e16c57bc4987eff6f04f47d07b1dc39b2f868b59aa7e"
+
+[source.arm64]
+url = "https://github.com/supabase/cli/releases/download/v3.4.0/supabase_3.4.0_windows_arm64.zip"
+sha256 = "3ac5a565ba1645510c5e810223398cf78b52c06bc2e7072a0198b6526c76b198"
+
+[autoupdate]
+checkver = { github = "supabase/cli" }
+url_template = { x64 = "https://github.com/supabase/cli/releases/download/v$version/supabase_$version_windows_amd64.zip", arm64 = "https://github.com/supabase/cli/releases/download/v$version/supabase_$version_windows_arm64.zip" }

@@ -1,0 +1,16 @@
+name = "kando"
+version = "3.0.1"
+description = "The Cross-Platform Pie Menu."
+homepage = "https://github.com/kando-menu/kando"
+license = "MIT"
+kind = "app"
+bin = ["kando.exe"]
+shortcuts = [{ target = "kando.exe", name = "Kando" }]
+
+[source.x64]
+url = "https://github.com/kando-menu/kando/releases/download/v3.0.1/Kando-win32-x64-3.0.1.zip"
+sha256 = "395b46c1a06453df754041197e8fd03a8fe926d9fcfad85dcaf0b738571bea23"
+
+[autoupdate]
+checkver = { github = "kando-menu/kando" }
+url_template = { x64 = "https://github.com/kando-menu/kando/releases/download/v$version/Kando-win32-x64-$version.zip" }

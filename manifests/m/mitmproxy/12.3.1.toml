@@ -1,0 +1,16 @@
+name = "mitmproxy"
+version = "12.3.1"
+description = "A free and open source interactive HTTPS proxy"
+homepage = "https://mitmproxy.org/"
+license = "MIT"
+kind = "app"
+bin = ["mitmproxy.exe", "mitmweb.exe", "mitmdump.exe"]
+shortcuts = [{ target = "mitmproxy.exe", name = "mitmproxy" }, { target = "mitmweb.exe", name = "mitmweb" }, { target = "mitmdump.exe", name = "mitmdump" }]
+
+[source.x64]
+url = "https://snapshots.mitmproxy.org/12.3.1/mitmproxy-12.3.1-windows-x86_64.zip"
+sha256 = "336c03e7215876af329f57c44b1b738cfb22cd29dc7cd4c0714f15c7648af829"
+
+[autoupdate]
+checkver = { github = "mitmproxy/mitmproxy" }
+url_template = "https://snapshots.mitmproxy.org/$version/mitmproxy-$version-windows-x86_64.zip"

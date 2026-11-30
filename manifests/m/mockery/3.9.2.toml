@@ -1,0 +1,19 @@
+name = "mockery"
+version = "3.9.2"
+description = "A mock code autogenerator for Golang"
+homepage = "https://vektra.github.io/mockery/"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["mockery.exe"]
+
+[source.x64]
+url = "https://github.com/vektra/mockery/releases/download/v3.9.2/mockery_3.9.2_Windows_x86_64.tar.gz"
+sha256 = "901a1cab85b9d435f51c054bfb86328b45115b8b8cd2dfd8a5b26fbcd2b4a355"
+
+[source.arm64]
+url = "https://github.com/vektra/mockery/releases/download/v3.9.2/mockery_3.9.2_Windows_arm64.tar.gz"
+sha256 = "11d1a34f3d680de963c9f4b02a00de96a85afa9d6ad88e0f217da625f6a51d67"
+
+[autoupdate]
+checkver = { github = "vektra/mockery" }
+url_template = { x64 = "https://github.com/vektra/mockery/releases/download/v$version/mockery_$version_Windows_x86_64.tar.gz", arm64 = "https://github.com/vektra/mockery/releases/download/v$version/mockery_$version_Windows_arm64.tar.gz" }

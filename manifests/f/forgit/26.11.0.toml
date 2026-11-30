@@ -1,0 +1,16 @@
+name = "forgit"
+version = "26.11.0"
+description = "A utility tool powered by fzf for using git interactively."
+homepage = "https://github.com/wfxr/forgit"
+license = "MIT"
+kind = "app"
+extract_dir = "forgit-26.11.0\\bin"
+bin = [{ name = "forgit", path = "git-forgit" }]
+
+[source.x64]
+url = "https://github.com/wfxr/forgit/archive/refs/tags/26.11.0.zip"
+sha256 = "37ceeed5753b0267674417f97850215b7c06a4385f963fb08bc1c7b329c02bf6"
+
+[autoupdate]
+checkver = { github = "wfxr/forgit" }
+url_template = "https://github.com/wfxr/forgit/archive/refs/tags/$version.zip"

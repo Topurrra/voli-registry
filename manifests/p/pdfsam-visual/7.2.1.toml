@@ -1,0 +1,15 @@
+name = "pdfsam-visual"
+version = "7.2.1"
+description = "A visual PDF tool to compose, combine, delete pages, crop and much more"
+homepage = "https://pdfsam.org/pdfsam-visual/"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "PDFsam Visual.exe", name = "PDFsam Visual" }]
+
+[source.x64]
+url = "https://github.com/torakiki/pdfsam-visual-public/releases/download/v7.2.1/pdfsam-visual-7.2.1-windows-x64.zip"
+sha256 = "381b4ad6865ed030284d2e5a9a0b19e5f64e3001429ac53942391802121f56ce"
+
+[autoupdate]
+checkver = { github = "torakiki/pdfsam-visual-public" }
+url_template = { x64 = "https://github.com/torakiki/pdfsam-visual-public/releases/download/v$version/pdfsam-visual-$version-windows-x64.zip" }

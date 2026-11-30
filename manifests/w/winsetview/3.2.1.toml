@@ -1,0 +1,16 @@
+name = "winsetview"
+version = "3.2.1"
+description = "Tool that will let you easily set File Explorer default folder views."
+homepage = "https://github.com/LesFerch/WinSetView"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "WinSetView.exe", name = "WinSetView" }]
+persist = ["AppData"]
+
+[source.x64]
+url = "https://github.com/LesFerch/WinSetView/releases/download/3.2.1/WinSetView.zip"
+sha256 = "b8129551f1620ca6244eb5781c2232298cf81cc976fc0dfca1175a636cdf1bf5"
+
+[autoupdate]
+checkver = { github = "LesFerch/WinSetView" }
+url_template = "https://github.com/LesFerch/WinSetView/releases/download/$version/WinSetView.zip"

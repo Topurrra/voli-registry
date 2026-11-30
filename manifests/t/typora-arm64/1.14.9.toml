@@ -1,0 +1,17 @@
+name = "typora-arm64"
+version = "1.14.9"
+description = "A minimal Markdown editor and reader (ARM64 version)"
+homepage = "https://typora.io"
+license = "Proprietary"
+kind = "app"
+bin = ["Typora.exe"]
+shortcuts = [{ target = "Typora.exe", name = "Typora" }]
+
+[source.arm64]
+url = "https://download.typora.io/windows/typora-setup-arm64-1.14.9.exe"
+sha256 = "ef72ba3c23430259587600d5eb711a0df7e4db788a22be7b7c7e97a9f4afd2f7"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://typora.io/releases/windows_arm.json\"}"
+url_template = { arm64 = "https://download.typora.io/windows/typora-setup-arm64-$version.exe" }

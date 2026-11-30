@@ -1,0 +1,19 @@
+name = "sonar"
+version = "0.10.1"
+description = "A CLI tool for inspecting and managing services listening on localhost ports."
+homepage = "https://github.com/raskrebs/sonar"
+license = "MIT"
+kind = "app"
+bin = ["sonar.exe"]
+
+[source.x64]
+url = "https://github.com/raskrebs/sonar/releases/download/v0.10.1/sonar_windows_amd64.zip"
+sha256 = "6a7fb703db967122f463281ae45368da2e71e1cfc5764b7764130c2ec9ec18db"
+
+[source.arm64]
+url = "https://github.com/raskrebs/sonar/releases/download/v0.10.1/sonar_windows_arm64.zip"
+sha256 = "2ca1bb86be70d5533033bc7df09d8382ed0b78e5b19266998be1af9e448444fb"
+
+[autoupdate]
+checkver = { github = "raskrebs/sonar" }
+url_template = { x64 = "https://github.com/raskrebs/sonar/releases/download/v$version/sonar_windows_amd64.zip", arm64 = "https://github.com/raskrebs/sonar/releases/download/v$version/sonar_windows_arm64.zip" }

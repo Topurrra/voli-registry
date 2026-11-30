@@ -1,0 +1,19 @@
+name = "kubecolor"
+version = "0.9.0"
+description = "Wraps kubectl with colorful output"
+homepage = "https://kubecolor.github.io"
+license = "MIT"
+kind = "app"
+bin = ["kubecolor.exe"]
+
+[source.x64]
+url = "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_windows_amd64.zip"
+sha256 = "0a357d019d8cd070617bea75a678baa16063a7c0f646d0a436f11bcdda6fa0e4"
+
+[source.arm64]
+url = "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_windows_arm64.zip"
+sha256 = "cb6a2b5107987bac5abe6bd7e9fdce2d5e4a52325fddee05f87dcd54ee7b3576"
+
+[autoupdate]
+checkver = { github = "kubecolor/kubecolor" }
+url_template = { x64 = "https://github.com/kubecolor/kubecolor/releases/download/v$version/kubecolor_$version_windows_amd64.zip", arm64 = "https://github.com/kubecolor/kubecolor/releases/download/v$version/kubecolor_$version_windows_arm64.zip" }

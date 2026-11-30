@@ -1,0 +1,19 @@
+name = "fresh"
+version = "0.5.9"
+description = "Easy, powerful and fast text editor for your terminal."
+homepage = "https://getfresh.dev"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["fresh.exe"]
+
+[source.x64]
+url = "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-x86_64-pc-windows-msvc.zip"
+sha256 = "dbc6b71e493e187694b527245361e3e1b56e2d2459f7354b758b49199688c685"
+
+[source.arm64]
+url = "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-aarch64-pc-windows-msvc.zip"
+sha256 = "5f463993f1d106886df23eed52689626da4b91f6ba25d915e0d2ee6cffc301bb"
+
+[autoupdate]
+checkver = { github = "sinelaw/fresh" }
+url_template = { x64 = "https://github.com/sinelaw/fresh/releases/download/v$version/fresh-editor-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/sinelaw/fresh/releases/download/v$version/fresh-editor-aarch64-pc-windows-msvc.zip" }

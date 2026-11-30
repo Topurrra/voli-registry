@@ -1,0 +1,17 @@
+name = "juce"
+version = "9.0.6"
+description = "C++ audio application framework"
+homepage = "https://juce.com"
+license = "Proprietary"
+kind = "app"
+extract_dir = "JUCE"
+bin = ["Projucer.exe"]
+shortcuts = [{ target = "Projucer.exe", name = "Projucer" }]
+
+[source.x64]
+url = "https://github.com/juce-framework/JUCE/releases/download/9.0.6/juce-9.0.6-windows.zip"
+sha256 = "4b41434aef04cfd0c7a45b14142cf390121c6fb81fbb871bf35dbd6ed45c15e8"
+
+[autoupdate]
+checkver = { github = "juce-framework/JUCE" }
+url_template = { x64 = "https://github.com/juce-framework/JUCE/releases/download/$version/juce-$version-windows.zip" }

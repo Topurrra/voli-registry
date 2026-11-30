@@ -1,0 +1,19 @@
+name = "vmr"
+version = "0.8.6"
+description = "A general version manager for thousands of SDKs with TUI inspired by lazygit."
+homepage = "https://vdocs.vmr.dpdns.org"
+license = "MIT"
+kind = "app"
+bin = ["vmr.exe"]
+
+[source.x64]
+url = "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-x86_64-pc-windows-msvc.zip"
+sha256 = "a9f5b80c5687ef1519f7ad38762b7f45f858e223573dc4c14af8ac818bae2b20"
+
+[source.arm64]
+url = "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-aarch64-pc-windows-msvc.zip"
+sha256 = "c11da2f90051624a33f71c67690495d7b81e3cbf44aa03ce3a958eb01f04383d"
+
+[autoupdate]
+checkver = { github = "gvcgo/version-manager" }
+url_template = { x64 = "https://github.com/gvcgo/version-manager/releases/download/v$version/vmr-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/gvcgo/version-manager/releases/download/v$version/vmr-aarch64-pc-windows-msvc.zip" }

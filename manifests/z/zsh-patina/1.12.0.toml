@@ -1,0 +1,18 @@
+name = "zsh-patina"
+version = "1.12.0"
+description = "A blazingly fast Zsh plugin performing syntax highlighting of your command line while you type."
+homepage = "https://github.com/michel-kraemer/zsh-patina"
+license = "MIT"
+kind = "app"
+extract_dir = "zsh-patina-v1.12.0-x86_64-pc-cygwin"
+
+[source.x64]
+url = "https://github.com/michel-kraemer/zsh-patina/releases/download/1.12.0/zsh-patina-v1.12.0-x86_64-pc-cygwin.zip"
+sha256 = "6a25ca3acf820dbbf1e201ec3667f4c0bceb0be282a2b33b192bf5ba08892088"
+
+[env]
+PATH = "{dir}"
+
+[autoupdate]
+checkver = { github = "michel-kraemer/zsh-patina" }
+url_template = { x64 = "https://github.com/michel-kraemer/zsh-patina/releases/download/$version/zsh-patina-v$version-x86_64-pc-cygwin.zip" }

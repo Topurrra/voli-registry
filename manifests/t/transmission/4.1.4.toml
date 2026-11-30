@@ -1,0 +1,18 @@
+name = "transmission"
+version = "4.1.4"
+description = "A fast, easy, and free BitTorrent client."
+homepage = "https://transmissionbt.com/"
+license = "GPL-2.0-only|GPL-3.0-only"
+kind = "app"
+extract_dir = "PFiles\\Transmission"
+bin = [{ name = "transmission", path = "transmission-qt.exe" }, "transmission-create.exe", "transmission-daemon.exe", "transmission-edit.exe", "transmission-remote.exe", "transmission-show.exe"]
+shortcuts = [{ target = "transmission-qt.exe", name = "Transmission" }]
+
+[source.x64]
+url = "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi"
+sha256 = "cf51e5772f39a3ead3c8f763b689399b9b4b8b016a4c0ca68ab5d6c634be2e1c"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "transmission/transmission" }
+url_template = { x64 = "https://github.com/transmission/transmission/releases/download/$version/transmission-$version-x64.msi" }

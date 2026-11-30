@@ -1,0 +1,13 @@
+name = "dont-sleep"
+version = "10.44"
+description = "A small program to prevent system Shutdown, Stand By, Turn Off, Restart, Hibernate."
+homepage = "https://www.softwareok.com/?Download=DontSleep"
+license = "Freeware"
+kind = "app"
+
+[source.x64]
+url = "https://www.softwareok.com/Download/DontSleep_x64.zip"
+sha256 = "fd0434393b6734741078d5f2e77557e3c86e7b9778b3bdeed9d945c423a629c6"
+
+[autoupdate]
+checkver = { url = "https://www.softwareok.com/?seite=Microsoft/DontSleep/History", regex = "version ([\\d.]+)" }

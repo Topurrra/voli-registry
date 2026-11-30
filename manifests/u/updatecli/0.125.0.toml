@@ -1,0 +1,21 @@
+name = "updatecli"
+version = "0.125.0"
+description = "A tool used to apply file update strategies. Designed to be used from everywhere, each application 'run' detects if a value needs to be updated using a custom strategy then apply changes according to the strategy."
+homepage = "https://www.updatecli.io/"
+license = "Apache-2.0"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Windows_x86_64.zip"
+sha256 = "da603c240360ce35322544096c9e825477d06d8ba46201e4d8fd063025f50607"
+
+[source.arm64]
+url = "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Windows_arm64.zip"
+sha256 = "79dea6faf996f6f8c6de301b1af3ce21017be648a3158514d093b7e59f5b664b"
+
+[env]
+PATH = "{dir}"
+
+[autoupdate]
+checkver = { github = "updatecli/updatecli" }
+url_template = { x64 = "https://github.com/updatecli/updatecli/releases/download/v$version/updatecli_Windows_x86_64.zip", arm64 = "https://github.com/updatecli/updatecli/releases/download/v$version/updatecli_Windows_arm64.zip" }

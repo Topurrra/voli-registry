@@ -1,0 +1,16 @@
+name = "nswagstudio"
+version = "14.8.0"
+description = "The OpenAPI/Swagger API toolchain for .NET and TypeScript"
+homepage = "https://github.com/RicoSuter/NSwag"
+license = "MIT"
+kind = "app"
+bin = ["Win\\NSwag.exe"]
+shortcuts = [{ target = "NSwagStudio.exe", name = "NSwagStudio" }]
+
+[source.x64]
+url = "https://github.com/RicoSuter/NSwag/releases/download/v14.8.0/NSwag.zip"
+sha256 = "c97147807766582e7278409fd01fb4b93f9a36319eb7b3e1cff2c864a5a29c2a"
+
+[autoupdate]
+checkver = { github = "RicoSuter/NSwag" }
+url_template = { x64 = "https://github.com/RicoSuter/NSwag/releases/download/v$version/NSwag.zip" }

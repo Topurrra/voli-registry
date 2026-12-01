@@ -1,0 +1,17 @@
+name = "notepadplusplus"
+version = "8.9.9.1"
+description = "Free source code editor and Notepad replacement with syntax highlighting."
+homepage = "https://notepad-plus-plus.org/"
+license = "GPL-3.0-or-later"
+kind = "app"
+gui = true
+bin = [{ name = "notepad++", path = "notepad++.exe" }]
+shortcuts = [{ target = "notepad++.exe", name = "Notepad++" }]
+
+[source.x64]
+url = "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.x64.7z"
+sha256 = "bb3d02ffac604dda3cac890a5ac470e2844235b46498c75e1bf78c3f55bc0818"
+
+[autoupdate]
+checkver = { github = "notepad-plus-plus/notepad-plus-plus" }
+url_template = { x64 = "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.portable.x64.7z" }

@@ -1,0 +1,19 @@
+name = "gitea-importer"
+version = "0.5.0"
+description = "CLI tool for migrating repositories, organizations, or entire installations from third-party Git hosting providers into Gitea."
+homepage = "https://gitea.com/gitea/importer"
+license = "MIT"
+kind = "app"
+bin = [{ name = "gitea-importer", path = "importer.exe" }]
+
+[source.x64]
+url = "https://gitea.com/gitea/importer/releases/download/v0.5.0/importer_Windows_x86_64.zip"
+sha256 = "968efb9ac8d6f2fd94a9246bf954deba7a5b3b9e13b66a0324cfabfbc3258c9a"
+
+[source.arm64]
+url = "https://gitea.com/gitea/importer/releases/download/v0.5.0/importer_Windows_arm64.zip"
+sha256 = "bbb82095060857de929b778edba16c517b1cca41ef8f9feee7a5dc713d59522d"
+
+[autoupdate]
+checkver = { url = "https://gitea.com/gitea/importer/releases", regex = "releases/tag/v([\\d.]+)" }
+url_template = { x64 = "https://gitea.com/gitea/importer/releases/download/v$version/importer_Windows_x86_64.zip", arm64 = "https://gitea.com/gitea/importer/releases/download/v$version/importer_Windows_arm64.zip" }

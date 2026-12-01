@@ -1,0 +1,22 @@
+name = "granted"
+version = "0.40.0"
+description = "Granted is a command line interface (CLI) application which simplifies access to cloud roles and allows multiple cloud accounts to be opened in your web browser simultaneously."
+homepage = "https://granted.dev"
+license = "MIT"
+kind = "app"
+bin = ["assume.ps1", "granted.exe"]
+
+[source.x64]
+url = "https://github.com/fwdcloudsec/granted/releases/download/v0.40.0/granted_0.40.0_windows_x86_64.zip"
+sha256 = "bc156d2923ac83f15f708e89324da043a74e45d7768882ba12acc14c7209d822"
+
+[source.arm64]
+url = "https://github.com/fwdcloudsec/granted/releases/download/v0.40.0/granted_0.40.0_windows_arm64.zip"
+sha256 = "985207148d3c8edde74af7b1c4686ec089159935f49a4a0d4c32c69368ff1a23"
+
+[depends]
+aws = "*"
+
+[autoupdate]
+checkver = { github = "fwdcloudsec/granted" }
+url_template = { x64 = "https://github.com/fwdcloudsec/granted/releases/download/v$version/granted_$version_windows_x86_64.zip", arm64 = "https://github.com/fwdcloudsec/granted/releases/download/v$version/granted_$version_windows_arm64.zip" }

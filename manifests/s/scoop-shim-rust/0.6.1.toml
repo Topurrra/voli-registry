@@ -1,0 +1,18 @@
+name = "scoop-shim-rust"
+version = "0.6.1"
+description = "A Scoop helper program for shimming executables (Rust)"
+homepage = "https://github.com/ScoopInstaller/Shim/"
+license = "Unlicense|MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-x64.zip"
+sha256 = "dc86bf7dff8ebb44789d0b5d771543e912ba29f970e77e7874add4bf5b385e37"
+
+[source.arm64]
+url = "https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-arm64.zip"
+sha256 = "1a32a25f7055ab3b6c1388e0bf6a33362cf67aa428b9f95acb6885d625d6afa3"
+
+[autoupdate]
+checkver = { github = "ScoopInstaller/Shim" }
+url_template = { x64 = "https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-x64.zip", arm64 = "https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-arm64.zip" }

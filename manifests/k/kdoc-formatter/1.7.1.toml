@@ -1,0 +1,16 @@
+name = "kdoc-formatter"
+version = "1.7.1"
+description = "Reformats Kotlin KDoc comments, reflowing text and other cleanup"
+homepage = "https://github.com/tnorbye/kdoc-formatter"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "kdoc-formatter-1.7.1"
+bin = ["bin\\kdoc-formatter.bat"]
+
+[source.x64]
+url = "https://github.com/tnorbye/kdoc-formatter/releases/download/v1.7.1/kdoc-formatter-1.7.1.zip"
+sha256 = "4b874e0b0dc24ff9a1e675fb1fd9db3880ec8ca80e9fb27d93f620a25b0985a2"
+
+[autoupdate]
+checkver = { github = "tnorbye/kdoc-formatter" }
+url_template = "https://github.com/tnorbye/kdoc-formatter/releases/download/v$matchTag/kdoc-formatter-$version.zip"

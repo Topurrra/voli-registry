@@ -1,0 +1,17 @@
+name = "laragon"
+version = "8.9.0"
+description = "Universal development environment for PHP, Node.js, Python, Java, Go, Ruby"
+homepage = "https://laragon.org/"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "laragon.exe", name = "Laragon" }]
+persist = ["etc", "tmp", "usr", "www"]
+
+[source.x64]
+url = "https://github.com/leokhoa/laragon/releases/download/8.9.0/laragon-wamp.exe"
+sha256 = "d1198a75fb4487039242508c54b96af7f0ef054a7cf202442154cd078253e555"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "leokhoa/laragon" }
+url_template = "https://github.com/leokhoa/laragon/releases/download/$version/laragon-wamp.exe"

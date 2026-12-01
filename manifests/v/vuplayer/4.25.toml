@@ -1,0 +1,16 @@
+name = "vuplayer"
+version = "4.25"
+description = "An open-source multi-format audio player."
+homepage = "https://github.com/jfchapman/VUPlayer"
+license = "MIT"
+kind = "app"
+bin = ["VUPlayer.exe"]
+shortcuts = [{ target = "VUPlayer.exe", name = "VUPlayer" }]
+
+[source.x64]
+url = "https://github.com/jfchapman/VUPlayer/releases/download/v4.25/VUPlayer4_64bit.zip"
+sha256 = "2717e610f5b03880d45a5de4137c5e06979b2a714735e1bf3d8cdab0eb5d19f3"
+
+[autoupdate]
+checkver = { github = "jfchapman/VUPlayer" }
+url_template = { x64 = "https://github.com/jfchapman/VUPlayer/releases/download/v$version/VUPlayer$majorVersion_64bit.zip" }

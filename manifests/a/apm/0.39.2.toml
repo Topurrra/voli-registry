@@ -1,0 +1,16 @@
+name = "apm"
+version = "0.39.2"
+description = "The package manager for AI-Native Development."
+homepage = "https://microsoft.github.io/apm/"
+license = "MIT"
+kind = "app"
+extract_dir = "apm-windows-x86_64"
+bin = ["apm.exe"]
+
+[source.x64]
+url = "https://github.com/microsoft/apm/releases/download/v0.39.2/apm-windows-x86_64.zip"
+sha256 = "9cc6fc15bf8c3b0418bb088071f6c637b407282a8f7935c222282f709271e897"
+
+[autoupdate]
+checkver = { github = "microsoft/apm" }
+url_template = { x64 = "https://github.com/microsoft/apm/releases/download/v$version/apm-windows-x86_64.zip" }

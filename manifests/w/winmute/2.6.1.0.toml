@@ -1,0 +1,15 @@
+name = "winmute"
+version = "2.6.1.0"
+description = "A small and simple tool, that automatically mutes (and unmutes) your workstation based on triggers."
+homepage = "https://github.com/lx-s/WinMute"
+license = "BSD-3-Clause"
+kind = "app"
+shortcuts = [{ target = "WinMute.exe", name = "WinMute" }]
+
+[source.x64]
+url = "https://github.com/lx-s/WinMute/releases/download/2.6.1.0/WinMute-2.6.1.0.zip"
+sha256 = "745b5ec835104a09247bcac5636ae5bd51891f788a3af3b66d90c3801324f9dd"
+
+[autoupdate]
+checkver = { github = "lx-s/WinMute" }
+url_template = { x64 = "https://github.com/lx-s/WinMute/releases/download/$version/WinMute-$matchShort.zip" }

@@ -1,0 +1,15 @@
+name = "git-sizer"
+version = "1.6.0"
+description = "Compute various size metrics for a Git repository, flagging those that might cause problems."
+homepage = "https://github.com/github/git-sizer"
+license = "MIT"
+kind = "app"
+bin = ["git-sizer.exe"]
+
+[source.x64]
+url = "https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip"
+sha256 = "f730701270ef9a16cc9f3bd27074f80e517d10e88f50493f643abad8415352c0"
+
+[autoupdate]
+checkver = { github = "github/git-sizer" }
+url_template = { x64 = "https://github.com/github/git-sizer/releases/download/v$version/git-sizer-$version-windows-amd64.zip" }

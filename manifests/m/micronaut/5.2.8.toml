@@ -1,0 +1,19 @@
+name = "micronaut"
+version = "5.2.8"
+description = "Micronaut - A modern, JVM-based (Java, Groovy, Kotlin), full-stack framework for building modular and testable microservice and serverless applications"
+homepage = "https://micronaut.io"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "micronaut-cli-5.2.8"
+bin = ["bin\\mn.bat"]
+
+[source.x64]
+url = "https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.8/micronaut-cli-5.2.8.zip"
+sha256 = "d98643184db44ddce8a0521310f6c7a6da3a57fd3b20e2453f3b4827db92d49b"
+
+[env]
+MICRONAUT_HOME = "{dir}"
+
+[autoupdate]
+checkver = { github = "micronaut-projects/micronaut-starter" }
+url_template = "https://github.com/micronaut-projects/micronaut-starter/releases/download/v$version/micronaut-cli-$version.zip"

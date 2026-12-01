@@ -1,0 +1,15 @@
+name = "influxdb"
+version = "3.12.3"
+description = "Scalable datastore for metrics, events, and real-time analytics."
+homepage = "https://www.influxdata.com/"
+license = "MIT"
+kind = "app"
+bin = ["influxdb3.exe"]
+
+[source.x64]
+url = "https://dl.influxdata.com/influxdb/releases/influxdb3-core-3.12.3-windows_amd64.zip"
+sha256 = "878027bbdaeeca5ea76b48bd6231699bb64276a8cb58e921b5bf2c023cd827e8"
+
+[autoupdate]
+checkver = { url = "https://docs.influxdata.com/influxdb3/core/release-notes/", regex = ">v([\\d.]+)<" }
+url_template = { x64 = "https://dl.influxdata.com/influxdb/releases/influxdb3-core-$version-windows_amd64.zip" }

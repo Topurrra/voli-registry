@@ -1,0 +1,15 @@
+name = "uutils-findutils"
+version = "0.11.0"
+description = "Rust implementation of GNU findutils."
+homepage = "https://uutils.org/findutils/"
+license = "MIT"
+kind = "app"
+bin = ["find.exe", "locate.exe", "updatedb.exe", "xargs.exe"]
+
+[source.x64]
+url = "https://github.com/uutils/findutils/releases/download/0.11.0/findutils-x86_64-pc-windows-msvc.zip"
+sha256 = "b1a8b28fbcdddad43da486df32f16e9c467f2a991282890810dbc5de4b895f7a"
+
+[autoupdate]
+checkver = { github = "uutils/findutils" }
+url_template = { x64 = "https://github.com/uutils/findutils/releases/download/$version/findutils-x86_64-pc-windows-msvc.zip" }

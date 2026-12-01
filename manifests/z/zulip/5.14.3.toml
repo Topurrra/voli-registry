@@ -1,0 +1,16 @@
+name = "zulip"
+version = "5.14.3"
+description = "Desktop client for Zulip, an open source team chat application"
+homepage = "https://zulip.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["Zulip.exe"]
+shortcuts = [{ target = "Zulip.exe", name = "Zulip" }]
+
+[source.x64]
+url = "https://github.com/zulip/zulip-desktop/releases/download/v5.14.3/zulip-5.14.3-x64.nsis.7z"
+sha512 = "b23b2ae9a11b73377aac2fefc97d8a48cf6d1c55ee3f0ff47704d85bfbef4fe2186d9360e276d77bb4e476e280fcb5fe59aa4e70f00d04f24f665646ceb98fa4"
+
+[autoupdate]
+checkver = { github = "zulip/zulip-desktop" }
+url_template = { x64 = "https://github.com/zulip/zulip-desktop/releases/download/v$version/zulip-$version-x64.nsis.7z" }

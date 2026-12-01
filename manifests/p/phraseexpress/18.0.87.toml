@@ -1,0 +1,16 @@
+name = "phraseexpress"
+version = "18.0.87"
+description = "Autotext and Text Autocompletion in any application."
+homepage = "https://www.phraseexpress.com"
+license = "Freeware"
+kind = "app"
+extract_dir = "PhraseExpress"
+bin = ["PhraseExpress.exe"]
+shortcuts = [{ target = "PhraseExpress.exe", name = "PhraseExpress" }]
+
+[source.x64]
+url = "https://www.phraseexpress.com/PhraseExpress_USB.zip"
+sha256 = "14a634406faec8a18cde401965b2bba81b8a7d89f2e619880ccb520aae11d2e3"
+
+[autoupdate]
+checkver = { url = "https://www.phraseexpress.com/download/", regex = ">([\\d.]+)</" }

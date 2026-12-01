@@ -1,0 +1,15 @@
+name = "minify"
+version = "2.25.0"
+description = "Go minifiers for web formats"
+homepage = "https://go.tacodewolff.nl/minify"
+license = "MIT"
+kind = "app"
+bin = ["minify.exe"]
+
+[source.x64]
+url = "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_windows_amd64.zip"
+sha256 = "d3b396dbe32c9bd26c55c396c20c3bb49f5e070408f7a679c9309151d342a22d"
+
+[autoupdate]
+checkver = { github = "tdewolff/minify" }
+url_template = { x64 = "https://github.com/tdewolff/minify/releases/download/v$version/minify_windows_amd64.zip" }

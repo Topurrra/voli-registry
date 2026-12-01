@@ -1,0 +1,18 @@
+name = "chatterino"
+version = "2.5.6"
+description = "Twitch chat client"
+homepage = "https://chatterino.com"
+license = "MIT"
+kind = "app"
+extract_dir = "chatterino2"
+bin = ["chatterino.exe"]
+shortcuts = [{ target = "chatterino.exe", name = "Chatterino" }]
+persist = ["Cache", "Logs", "Misc", "ProfileAvatars", "Settings", "Themes"]
+
+[source.x64]
+url = "https://github.com/Chatterino/chatterino2/releases/download/v2.5.6/Chatterino.Portable.zip"
+sha256 = "7256ef095959a1e56ffee9573260d79878d87d24dff8486025b7da241b99bc3d"
+
+[autoupdate]
+checkver = { github = "Chatterino/chatterino2" }
+url_template = { x64 = "https://github.com/Chatterino/chatterino2/releases/download/v$version/Chatterino.Portable.zip" }

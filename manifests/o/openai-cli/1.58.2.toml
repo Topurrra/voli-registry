@@ -1,0 +1,19 @@
+name = "openai-cli"
+version = "1.58.2"
+description = "Official command-line tool for the OpenAI API"
+homepage = "https://github.com/openai/openai-cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["openai.exe"]
+
+[source.x64]
+url = "https://github.com/openai/openai-cli/releases/download/v1.58.2/openai_1.58.2_windows_amd64.zip"
+sha256 = "be2f9cc0242d4e03e12cae4556c2dafee4fe8613ea969cc6faef2c0ca0fbc486"
+
+[source.arm64]
+url = "https://github.com/openai/openai-cli/releases/download/v1.58.2/openai_1.58.2_windows_arm64.zip"
+sha256 = "d27a495aeeaa86daeec7fa441eca7e6862ed641cd24ea1ec8702e8ece89ba82a"
+
+[autoupdate]
+checkver = { github = "openai/openai-cli" }
+url_template = { x64 = "https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_amd64.zip", arm64 = "https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_arm64.zip" }

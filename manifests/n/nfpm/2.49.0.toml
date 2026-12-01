@@ -1,0 +1,19 @@
+name = "nfpm"
+version = "2.49.0"
+description = "nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go"
+homepage = "https://nfpm.goreleaser.com/"
+license = "MIT"
+kind = "app"
+bin = ["nfpm.exe"]
+
+[source.x64]
+url = "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Windows_x86_64.zip"
+sha256 = "e410472f50b580c05087acc9a8e62bbe617a9e17226aff274f207c3b1bd31c5f"
+
+[source.arm64]
+url = "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Windows_arm64.zip"
+sha256 = "f4966da7364ed5ca4c0e5ba445e80c0443e1e2d3cfd787ecc77ef8adca13a78e"
+
+[autoupdate]
+checkver = { github = "goreleaser/nfpm" }
+url_template = { x64 = "https://github.com/goreleaser/nfpm/releases/download/v$version/nfpm_$version_Windows_x86_64.zip", arm64 = "https://github.com/goreleaser/nfpm/releases/download/v$version/nfpm_$version_Windows_arm64.zip" }

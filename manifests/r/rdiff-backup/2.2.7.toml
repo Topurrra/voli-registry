@@ -1,0 +1,16 @@
+name = "rdiff-backup"
+version = "2.2.7"
+description = "Reverse differential backup tool, over a network or locally"
+homepage = "https://rdiff-backup.net"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "rdiff-backup-2.2.7-64"
+bin = ["rdiff-backup.exe"]
+
+[source.x64]
+url = "https://github.com/rdiff-backup/rdiff-backup/releases/download/v2.2.7/rdiff-backup-2.2.7.win64exe.zip"
+sha256 = "0076b3b9936214fa770479eb210462a80cb6525276e10241d108527e0314dfc4"
+
+[autoupdate]
+checkver = { github = "rdiff-backup/rdiff-backup" }
+url_template = { x64 = "https://github.com/rdiff-backup/rdiff-backup/releases/download/v$version/rdiff-backup-$version.win64exe.zip" }

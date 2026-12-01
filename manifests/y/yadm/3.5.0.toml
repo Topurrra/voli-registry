@@ -1,0 +1,18 @@
+name = "yadm"
+version = "3.5.0"
+description = "Yet Another Dotfiles Manager."
+homepage = "https://yadm.io"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["yadm"]
+
+[source.x64]
+url = "https://raw.githubusercontent.com/yadm-dev/yadm/3.5.0/yadm"
+sha256 = "d8c2d661725b98e9910e4a59b58beed5cfb01f5196a825a08668ff0887f7441d"
+
+[depends]
+git = "*"
+
+[autoupdate]
+checkver = { url = "https://github.com/yadm-dev/yadm/tags", regex = "/releases/tag/([\\d.]+)" }
+url_template = "https://raw.githubusercontent.com/yadm-dev/yadm/$version/yadm"

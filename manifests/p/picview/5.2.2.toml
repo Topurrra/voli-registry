@@ -1,0 +1,23 @@
+name = "picview"
+version = "5.2.2"
+description = "A fast, free and fully customizable image viewer for Windows 10 and 11"
+homepage = "https://picview.org"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["PicView.exe"]
+shortcuts = [{ target = "PicView.exe", name = "PicView" }]
+persist = ["Config"]
+
+[source.x64]
+url = "https://github.com/Ruben2776/PicView/releases/download/5.2.2/PicView-v5.2.2-win-x64.zip"
+sha256 = "4d7c6a15705cf7ce5b3d6894245a6dc70f1ed46cd8334f452ed424f6d4dfc81d"
+extract_dir = "PicView-v5.2.2-win-x64"
+
+[source.arm64]
+url = "https://github.com/Ruben2776/PicView/releases/download/5.2.2/PicView-v5.2.2-win-arm64.zip"
+sha256 = "a50255ed40e241c84ad31a8d420b35e966a8be6cb47d0471b6e6fa8aff080e1a"
+extract_dir = "PicView-v5.2.2-win-arm64"
+
+[autoupdate]
+checkver = { github = "Ruben2776/PicView" }
+url_template = { x64 = "https://github.com/Ruben2776/PicView/releases/download/$version/PicView-v$version-win-x64.zip", arm64 = "https://github.com/Ruben2776/PicView/releases/download/$version/PicView-v$version-win-arm64.zip" }

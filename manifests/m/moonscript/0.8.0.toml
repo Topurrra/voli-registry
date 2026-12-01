@@ -1,0 +1,15 @@
+name = "moonscript"
+version = "0.8.0"
+description = "A dynamic scripting language that compiles into Lua."
+homepage = "https://moonscript.org/"
+license = "MIT"
+kind = "app"
+bin = ["moon.exe", "moonc.exe"]
+
+[source.x64]
+url = "https://github.com/leafo/moonscript/releases/download/v0.8.0/moonscript-v0.8.0-windows-x86_64.zip"
+sha256 = "987040155298fbfed67f21788d241f51bbe1f00a2616f1b96f918e68e8a85f5d"
+
+[autoupdate]
+checkver = { github = "leafo/moonscript" }
+url_template = { x64 = "https://github.com/leafo/moonscript/releases/download/v$version/moonscript-v$version-windows-x86_64.zip" }

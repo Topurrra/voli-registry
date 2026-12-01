@@ -1,0 +1,17 @@
+name = "kibana"
+version = "9.5.7"
+description = "An open source analytics and visualization platform designed to work with Elasticsearch."
+homepage = "https://www.elastic.co/products/kibana"
+license = "Freeware|Apache-2.0"
+kind = "app"
+extract_dir = "kibana-9.5.7"
+bin = ["bin\\kibana.bat", "bin\\kibana-plugin.bat"]
+persist = ["config", "data", "plugins"]
+
+[source.x64]
+url = "https://artifacts.elastic.co/downloads/kibana/kibana-9.5.7-windows-x86_64.zip"
+sha512 = "ef612c7b9face817b71058f1f7809cdd5518b2b06e5313de41978a54705490c75573c9f7786f207137ab18c902ef34b7438eb76c2f87672003b6de8b04341c57"
+
+[autoupdate]
+checkver = { url = "https://www.elastic.co/downloads/kibana", regex = "kibana-([\\d.]+)-windows-x86_64\\.zip" }
+url_template = { x64 = "https://artifacts.elastic.co/downloads/kibana/kibana-$version-windows-x86_64.zip" }

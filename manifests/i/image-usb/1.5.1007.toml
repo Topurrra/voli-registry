@@ -1,0 +1,14 @@
+name = "image-usb"
+version = "1.5.1007"
+description = "A free utility which lets you write an image concurrently to multiple USB Flash Drives."
+homepage = "https://www.osforensics.com/tools/write-usb-images.html"
+license = "Freeware"
+kind = "app"
+shortcuts = [{ target = "imageUSB.exe", name = "imageUSB" }]
+
+[source.x64]
+url = "https://www.osforensics.com/downloads/imageusb.zip"
+sha256 = "290ddf3070f7d99c492533b2daba74cbf53ad8c4bc49ee0fc0dbef392f19a748"
+
+[autoupdate]
+checkver = "{\"regex\":\"The current version of ImageUSB is v([\\\\d.]+)\"}"

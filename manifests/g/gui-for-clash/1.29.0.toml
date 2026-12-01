@@ -1,0 +1,20 @@
+name = "gui-for-clash"
+version = "1.29.0"
+description = "A GUI program for Clash developed by vue3 + wails."
+homepage = "https://github.com/GUI-for-Cores/GUI.for.Clash"
+license = "GPL-3.0"
+kind = "app"
+shortcuts = [{ target = "GUI.for.Clash.exe", name = "GUI.for.Clash" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-windows-amd64.zip"
+sha256 = "9a2db3efa2a3761d4126dce8bf4b54b806044a23fd655f9bb87605c5c58fb93e"
+
+[source.arm64]
+url = "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-windows-arm64.zip"
+sha256 = "8e9391044ca039a01c64e6587b59c3c88880e9ace30f4cf4e42d61cde59a79f5"
+
+[autoupdate]
+checkver = { github = "GUI-for-Cores/GUI.for.Clash" }
+url_template = { x64 = "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v$version/GUI.for.Clash-windows-amd64.zip", arm64 = "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v$version/GUI.for.Clash-windows-arm64.zip" }

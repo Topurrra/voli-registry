@@ -1,0 +1,18 @@
+name = "scoop-shim-cpp"
+version = "0.6.1"
+description = "A Scoop helper program for shimming executables (C++)"
+homepage = "https://github.com/ScoopInstaller/Shim/"
+license = "Unlicense|MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v0.6.1/shim-x64.zip"
+sha256 = "4e9e8c1bca6be2bf948ac197f32f2b321e197c2f729df32deca5716a4b1519cc"
+
+[source.arm64]
+url = "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v0.6.1/shim-arm64.zip"
+sha256 = "9acf861e1c0a3155334a4981ce62956185fbcf24ddb80122cb0d8c53cd4b4555"
+
+[autoupdate]
+checkver = { github = "ScoopInstaller/Shim" }
+url_template = { x64 = "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v$version/shim-x64.zip", arm64 = "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v$version/shim-arm64.zip" }

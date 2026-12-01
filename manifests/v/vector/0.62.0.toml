@@ -1,0 +1,16 @@
+name = "vector"
+version = "0.62.0"
+description = "Collect, transform, & route all observability data."
+homepage = "https://vector.dev"
+license = "Apache-2.0"
+kind = "app"
+bin = ["bin\\vector.exe"]
+persist = ["config"]
+
+[source.x64]
+url = "https://github.com/vectordotdev/vector/releases/download/v0.62.0/vector-0.62.0-x86_64-pc-windows-msvc.zip"
+sha256 = "163b4d0982e2055a4637f3ea10ce83e1c7bad0330d86827a1194cb3907dd7d6d"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/vectordotdev/vector/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v([\\\\d.]+)\\\"\"}"
+url_template = { x64 = "https://github.com/vectordotdev/vector/releases/download/v$version/vector-$version-x86_64-pc-windows-msvc.zip" }

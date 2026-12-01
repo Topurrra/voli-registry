@@ -1,0 +1,22 @@
+name = "postgresql"
+version = "19.0-2"
+description = "Object-relational database management system based on POSTGRES."
+homepage = "https://www.postgresql.org"
+license = "PostgreSQL"
+kind = "app"
+extract_dir = "pgsql"
+persist = ["data"]
+
+[source.x64]
+url = "https://get.enterprisedb.com/postgresql/postgresql-19.0-2-windows-x64-binaries.zip"
+sha256 = "a8f9cf38f72c403f31bf3ef9db0c441924fae0cada0d61850afa590d5eca55a1"
+
+[env]
+PATH = "{dir}\\bin"
+PGDATA = "{dir}\\data"
+PG_INCLUDE_DIR = "{dir}\\include"
+PG_LIB_DIR = "{dir}\\lib"
+
+[autoupdate]
+checkver = "{\"regex\":\"postgresql-(?<version>\\\\d+\\\\.\\\\d+-\\\\d+)-windows\",\"script\":[\"$url = ([xml]$page).SelectSingleNode('//table/tbody/tr[1]/td[5]/a').href\",\"$request = [System.Net.HttpWebRequest]::Create($url)\",\"$request.UserAgent = (Get-UserAgent)\",\"$response = $request.GetResponse()\",\"Write-Output $response.ResponseUri.AbsoluteUri\"],\"url\":\"https://www.enterprisedb.com/downloads/postgres-postgresql-downloads\"}"
+url_template = { x64 = "https://get.enterprisedb.com/postgresql/postgresql-$version-windows-x64-binaries.zip" }

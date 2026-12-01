@@ -1,0 +1,15 @@
+name = "istioctl"
+version = "1.32.0"
+description = "Configuration command line utility for service operators to debug and diagnose their Istio mesh."
+homepage = "https://istio.io/latest/docs/reference/commands/istioctl/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["istioctl.exe"]
+
+[source.x64]
+url = "https://github.com/istio/istio/releases/download/1.32.0/istioctl-1.32.0-win.zip"
+sha256 = "5a72899c25aa74b03a2c82b1663b393cf47c282733aab58172f30c841699edb0"
+
+[autoupdate]
+checkver = { github = "istio/istio" }
+url_template = { x64 = "https://github.com/istio/istio/releases/download/$version/istioctl-$version-win.zip" }

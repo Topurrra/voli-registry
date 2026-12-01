@@ -1,0 +1,16 @@
+name = "mosquitto"
+version = "2.1.4"
+description = "An open-source message broker that implements the MQTT protocol."
+homepage = "https://mosquitto.org/"
+license = "EPL-1.0"
+kind = "app"
+bin = ["mosquitto.exe", "mosquitto_passwd.exe", "mosquitto_pub.exe", "mosquitto_rr.exe", "mosquitto_sub.exe"]
+persist = ["mosquitto.conf"]
+
+[source.x64]
+url = "https://mosquitto.org/files/binary/win64/mosquitto-2.1.4-install-windows-x64.exe#dl.7z"
+sha256 = "034017c8f8e3b5b86bdbd971f6c5184370311058e4de7b96a0f10204bbb9e7c8"
+
+[autoupdate]
+checkver = { url = "https://mosquitto.org/download/", regex = "mosquitto-([\\d.a-z]+)-install-windows" }
+url_template = { x64 = "https://mosquitto.org/files/binary/win64/mosquitto-$version-install-windows-x64.exe#dl.7z" }

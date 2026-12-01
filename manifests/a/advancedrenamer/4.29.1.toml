@@ -1,0 +1,16 @@
+name = "advancedrenamer"
+version = "4.29.1"
+description = "Batch file renaming utility for Windows"
+homepage = "https://www.advancedrenamer.com"
+license = "Freeware"
+kind = "app"
+bin = ["arenc.exe"]
+shortcuts = [{ target = "ARen.exe", name = "Advanced Renamer" }]
+persist = ["BatchMethods", "AdvData"]
+
+[source.x64]
+url = "https://www.advancedrenamer.com/down/win/advanced_renamer_portable_4_29_1.zip"
+sha256 = "8f461cd98a52f8bfb8c24e3ba8266fba082bcc5052032fe1a403cf32dd2560d6"
+
+[autoupdate]
+checkver = { url = "https://www.advancedrenamer.com/versionlog4", regex = "Advanced Renamer\\s+([\\d.]+)\\s+-" }

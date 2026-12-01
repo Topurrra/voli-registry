@@ -1,0 +1,15 @@
+name = "fselect"
+version = "0.10.5"
+description = "Find files with SQL-like queries"
+homepage = "https://fselect.rocks"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["fselect.exe"]
+
+[source.x64]
+url = "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip"
+sha256 = "b63aa782084074a3957da195985ce2964d66326d45aab7e22875d83da745478e"
+
+[autoupdate]
+checkver = { github = "jhspetersson/fselect" }
+url_template = { x64 = "https://github.com/jhspetersson/fselect/releases/download/$version/fselect-x86_64-win.zip" }

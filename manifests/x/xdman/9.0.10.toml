@@ -1,0 +1,23 @@
+name = "xdman"
+version = "9.0.10"
+description = "Fast, resumable download accelerator and streaming video downloader."
+homepage = "https://xtremedownloadmanager.com/"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "PFiles64\\XDM"
+bin = ["xdm-app.exe"]
+shortcuts = [{ target = "xdm-app.exe", name = "Xtreme Download Manager" }]
+
+[source.x64]
+url = "https://github.com/subhra74/xdm/releases/download/v9.0.10/xdm-9.0.10-x64.msi"
+sha256 = "86072249c4678a60e73bd197c3b475b8266e4a98222e18762464217b5b4835cb"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/subhra74/xdm/releases/download/v9.0.10/xdm-9.0.10-arm64.msi"
+sha256 = "cba61d113d0131a4acdf068c92918b939de91ffed0b661a00bba4e7380575bf7"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "subhra74/xdm" }
+url_template = { x64 = "https://github.com/subhra74/xdm/releases/download/v$version/xdm-$version-x64.msi", arm64 = "https://github.com/subhra74/xdm/releases/download/v$version/xdm-$version-arm64.msi" }

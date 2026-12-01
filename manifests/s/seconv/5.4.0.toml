@@ -1,0 +1,19 @@
+name = "seconv"
+version = "5.4.0"
+description = "Subtitle Edit's headless command-line converter"
+homepage = "https://www.nikse.dk/subtitleedit/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["seconv.exe"]
+
+[source.x64]
+url = "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.4.0/SeConv-Windows-x64.zip"
+sha256 = "aea19664f460fcfb84e8ba8eca72419091818c6005d4e063d9950c41ea81062d"
+
+[source.arm64]
+url = "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.4.0/SeConv-Windows-ARM64.zip"
+sha256 = "e8d258bb0dc0395cbb586356c38891175c1a2e06dfdaa8f162817ade5600824b"
+
+[autoupdate]
+checkver = { github = "SubtitleEdit/subtitleedit" }
+url_template = { x64 = "https://github.com/SubtitleEdit/subtitleedit/releases/download/v$version/SeConv-Windows-x64.zip", arm64 = "https://github.com/SubtitleEdit/subtitleedit/releases/download/v$version/SeConv-Windows-ARM64.zip" }

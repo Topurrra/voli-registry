@@ -1,0 +1,14 @@
+name = "clever-ffmpeg"
+version = "3.6.0"
+description = "A small, but powerful GUI for FFmpeg that processes audio and video streams separately."
+homepage = "https://www.videohelp.com/software/clever-FFmpeg-GUI"
+license = "Freeware"
+kind = "app"
+shortcuts = [{ target = "clever FFmpeg GUI.exe", name = "Clever FFmpeg" }]
+
+[source.x64]
+url = "https://www.videohelp.com/download/clever_ffmpeg_gui_360.zip"
+sha256 = "81c988c1d87f674afe33ff9cd6a15954d142741c0026c7d2d8489aab5f438d11"
+
+[autoupdate]
+checkver = { url = "https://www.videohelp.com/software/clever-FFmpeg-GUI/version-history", regex = "\\s+version\\s+(\\d+(?:\\.\\d+)+)" }

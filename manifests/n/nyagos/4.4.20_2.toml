@@ -1,0 +1,15 @@
+name = "nyagos"
+version = "4.4.20_2"
+description = "The hybrid Commandline Shell betweeeeeeen UNIX & DOS."
+homepage = "https://nyaos.org/nyagos/"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["nyagos.exe"]
+
+[source.x64]
+url = "https://github.com/nyaosorg/nyagos/releases/download/4.4.20_2/nyagos-4.4.20_2-windows-amd64.zip"
+sha256 = "6a84079da4a3ae4f5afa80913d02df52eefb3109f312c260defc19f9b2904bae"
+
+[autoupdate]
+checkver = { github = "nyaosorg/nyagos" }
+url_template = { x64 = "https://github.com/nyaosorg/nyagos/releases/download/$version/nyagos-$version-windows-amd64.zip" }

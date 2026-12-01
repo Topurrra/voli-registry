@@ -1,0 +1,19 @@
+name = "qrcp"
+version = "0.12.0"
+description = "Transfers files over wifi from computer to mobile device by scanning a QR code without leaving the terminal."
+homepage = "https://qrcp.sh/"
+license = "MIT"
+kind = "app"
+bin = ["qrcp.exe"]
+
+[source.x64]
+url = "https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_amd64.tar.gz"
+sha256 = "e1ebb8c4c6aaa654fa549a796f515a6c2c0a773bf4449e62a3825f0f62ae8eb0"
+
+[source.arm64]
+url = "https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.tar.gz"
+sha256 = "027cff84256d750fed37574563b38017bcec2cfa1a5831e697ee15c177bb3d36"
+
+[autoupdate]
+checkver = { github = "claudiodangelis/qrcp" }
+url_template = { x64 = "https://github.com/claudiodangelis/qrcp/releases/download/v$version/qrcp_$version_windows_amd64.tar.gz", arm64 = "https://github.com/claudiodangelis/qrcp/releases/download/v$version/qrcp_$version_windows_arm64.tar.gz" }

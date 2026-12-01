@@ -1,0 +1,16 @@
+name = "registry-explorer"
+version = "2026.10.2"
+description = "A registry viewer with advanced search capabilities, multi-hive support, and the ability to access locked registry files."
+homepage = "https://ericzimmerman.github.io"
+license = "MIT"
+kind = "app"
+extract_dir = "RegistryExplorer"
+shortcuts = [{ target = "RegistryExplorer.exe", name = "Registry Explorer" }]
+persist = ["Settings", "Bookmarks\\User"]
+
+[source.x64]
+url = "https://download.ericzimmermanstools.com/net/RegistryExplorer.zip"
+sha256 = "444fcb97bc12fcef499347c4ee9706b1de00da6d64be8cf1120671358d0a2523"
+
+[autoupdate]
+checkver = { url = "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/HEAD/docs/index.md", regex = "Registry Explorer[^[]+\\[([\\d.]+)[^)]+/(?<path>[^/]+)/RegistryExplorer" }

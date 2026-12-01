@@ -1,0 +1,16 @@
+name = "tixl"
+version = "4.3.0.4"
+description = "An open source software to create realtime motion graphics."
+homepage = "https://tixl.app"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "TiXL.exe", name = "TiXL" }]
+
+[source.x64]
+url = "https://github.com/tixl3d/tixl/releases/download/v4.3.0.4/Tixl-v4.3.0.4.exe"
+sha256 = "bfa8b614aad1b3c52cb9b940d2b08e8e347a972ec162dd8126014141c83eba1a"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "tixl3d/tixl" }
+url_template = { x64 = "https://github.com/tixl3d/tixl/releases/download/v$version/Tixl-v$version.exe" }

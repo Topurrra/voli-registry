@@ -1,0 +1,20 @@
+name = "tinyrdm"
+version = "1.2.7"
+description = "A modern, colorful, super lightweight Redis GUI client."
+homepage = "https://www.tinyrdm.com/"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["Tiny RDM.exe"]
+shortcuts = [{ target = "Tiny RDM.exe", name = "Tiny RDM" }]
+
+[source.x64]
+url = "https://github.com/tiny-craft/tiny-rdm/releases/download/v1.2.7/TinyRDM_Portable_1.2.7_windows_x64.zip"
+sha256 = "e4ec11abe5ffccb3277d60eba3980b9b23d254b5906c4980ee39562a8ea9beb3"
+
+[source.arm64]
+url = "https://github.com/tiny-craft/tiny-rdm/releases/download/v1.2.7/TinyRDM_Portable_1.2.7_windows_arm64.zip"
+sha256 = "c16a24fb5758fcf0cf6ecccefaadcfb4c8a540563b9433b56cea2a4d868d5888"
+
+[autoupdate]
+checkver = { github = "tiny-craft/tiny-rdm" }
+url_template = { x64 = "https://github.com/tiny-craft/tiny-rdm/releases/download/v$version/TinyRDM_Portable_$version_windows_x64.zip", arm64 = "https://github.com/tiny-craft/tiny-rdm/releases/download/v$version/TinyRDM_Portable_$version_windows_arm64.zip" }

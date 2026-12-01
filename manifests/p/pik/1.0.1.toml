@@ -1,0 +1,16 @@
+name = "pik"
+version = "1.0.1"
+description = "A interactive tool that helps to find and kill process."
+homepage = "https://crates.io/crates/pik"
+license = "MIT"
+kind = "app"
+extract_dir = "pik-1.0.1-x86_64-pc-windows-msvc"
+bin = ["pik.exe"]
+
+[source.x64]
+url = "https://github.com/jacek-kurlit/pik/releases/download/1.0.1/pik-1.0.1-x86_64-pc-windows-msvc.zip"
+sha256 = "c00e381f7a57f1ea7771946386a050a082aa742e4d9b08e043904dcfd3eb8c93"
+
+[autoupdate]
+checkver = { github = "jacek-kurlit/pik" }
+url_template = { x64 = "https://github.com/jacek-kurlit/pik/releases/download/$version/pik-$version-x86_64-pc-windows-msvc.zip" }

@@ -1,0 +1,16 @@
+name = "ffdec"
+version = "26.6.0"
+description = "Open Source Flash SWF decompiler and editor."
+homepage = "https://github.com/jindrapetrik/jpexs-decompiler"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["ffdec.jar"]
+shortcuts = [{ target = "ffdec.exe", name = "FFDec" }]
+
+[source.x64]
+url = "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.6.0/ffdec_26.6.0.zip"
+sha256 = "91ca988d223ba111e0c73b70b2c4929e1d042083cae9c5be13bf605c5f5c2615"
+
+[autoupdate]
+checkver = { github = "jindrapetrik/jpexs-decompiler" }
+url_template = "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version$version/ffdec_$version.zip"

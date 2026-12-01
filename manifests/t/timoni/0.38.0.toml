@@ -1,0 +1,22 @@
+name = "timoni"
+version = "0.38.0"
+description = "The package manager for Kubernetes"
+homepage = "https://timoni.sh"
+license = "Apache-2.0"
+kind = "app"
+bin = ["timoni.exe"]
+
+[source.x64]
+url = "https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip"
+sha256 = "e664cfc7c7507a71605d5932c8a249a3151d035e416ec85ce6778387cd995ff4"
+
+[source.arm64]
+url = "https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_arm64.zip"
+sha256 = "14ecfe0ddaefc2b2ef97855b5b05f77e553e62b0d280f76cf18d8677780f6af0"
+
+[depends]
+cue = "*"
+
+[autoupdate]
+checkver = { github = "stefanprodan/timoni" }
+url_template = { x64 = "https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_amd64.zip", arm64 = "https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_arm64.zip" }

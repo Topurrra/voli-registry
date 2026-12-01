@@ -1,0 +1,19 @@
+name = "duckdb"
+version = "2.0.1"
+description = "A high-performance embeddable SQL OLAP database management system"
+homepage = "https://duckdb.org"
+license = "MIT"
+kind = "app"
+bin = ["duckdb.exe"]
+
+[source.x64]
+url = "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-amd64.tar.gz"
+sha256 = "8e40d1e9c53dfd70dd671c1f886506211bd054272e7eed35e8aa979ad7bcc9b7"
+
+[source.arm64]
+url = "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-arm64.tar.gz"
+sha256 = "7187649c2f9c17a3a555c177a65b98bfda5298bb75bd5302501899146346ea67"
+
+[autoupdate]
+checkver = { github = "duckdb/duckdb" }
+url_template = { x64 = "https://github.com/duckdb/duckdb/releases/download/v$version/duckdb-cli-windows-amd64.tar.gz", arm64 = "https://github.com/duckdb/duckdb/releases/download/v$version/duckdb-cli-windows-arm64.tar.gz" }

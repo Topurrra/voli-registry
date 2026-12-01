@@ -1,0 +1,20 @@
+name = "noctis"
+version = "1.7.4"
+description = "Lossless music player with library management, synced lyrics and streaming support"
+homepage = "https://noctisapp.cc"
+license = "MIT"
+kind = "app"
+bin = ["Noctis.exe"]
+shortcuts = [{ target = "Noctis.exe", name = "Noctis" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/heartached/Noctis/releases/download/v1.7.4/Noctis-windows-x64.zip"
+sha256 = "c604d0408e29d9b7b39267a03964f0f8d221507bf2ccde18b49523ab1f080433"
+
+[env]
+NOCTIS_DATA_DIR = "{dir}\\data"
+
+[autoupdate]
+checkver = { github = "heartached/Noctis" }
+url_template = { x64 = "https://github.com/heartached/Noctis/releases/download/v$version/Noctis-windows-x64.zip" }

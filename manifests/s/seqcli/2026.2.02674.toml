@@ -1,0 +1,21 @@
+name = "seqcli"
+version = "2026.2.02674"
+description = "Seq command-line client"
+homepage = "https://datalust.co/seq"
+license = "Apache-2.0"
+kind = "app"
+bin = ["seqcli.exe"]
+
+[source.x64]
+url = "https://github.com/datalust/seqcli/releases/download/v2026.2.02674/seqcli-2026.2.02674-win-x64.zip"
+sha256 = "ea726ef49a16616fcc05aa28be45b5bbbc067e9271838a0a593b5183ba41fadd"
+extract_dir = "seqcli-2026.2.02674-win-x64"
+
+[source.arm64]
+url = "https://github.com/datalust/seqcli/releases/download/v2026.2.02674/seqcli-2026.2.02674-win-arm64.zip"
+sha256 = "6e6978bafa6fa44674930abc0fa324a7981cc4d67da910f2df55f193b53074bf"
+extract_dir = "seqcli-2026.2.02674-win-arm64"
+
+[autoupdate]
+checkver = { github = "datalust/seqcli" }
+url_template = { x64 = "https://github.com/datalust/seqcli/releases/download/v$version/seqcli-$version-win-x64.zip", arm64 = "https://github.com/datalust/seqcli/releases/download/v$version/seqcli-$version-win-arm64.zip" }

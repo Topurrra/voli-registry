@@ -1,0 +1,23 @@
+name = "effectcraft"
+version = "0.26.0"
+description = "Motion graphics and visual effects; an open-source, clean-room reimplementation of Adobe After Effects, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/effectcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["effectcraft-cli.exe"]
+shortcuts = [{ target = "effectcraft.exe", name = "EffectCraft" }]
+persist = ["EffectCraftData"]
+
+[source.x64]
+url = "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip"
+sha256 = "f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d"
+extract_dir = "effectcraft-0.26.0-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip"
+sha256 = "16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c"
+extract_dir = "effectcraft-0.26.0-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/effectcraft" }
+url_template = { x64 = "https://github.com/storytold/effectcraft/releases/download/v$version/effectcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/effectcraft/releases/download/v$version/effectcraft-$version-windows-arm64-portable.zip" }

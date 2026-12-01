@@ -12,4 +12,4 @@ sha256 = "dd198f3df1c7f34d5694696f56b111bcff1e21c7359597a2c26a62959191352c"
 
 [autoupdate]
 checkver = { github = "EutropicAI/Final2x" }
-url_template = { x64 = "https://github.com/EutropicAI/Final2x/releases/download/v$version/Final2x-windows-x64-unpacked.7z", arm64 = "https://github.com/EutropicAI/Final2x/releases/download/v$version/Final2x-windows-arm64-unpacked.7z" }
+url_template = { x64 = "https://github.com/EutropicAI/Final2x/releases/download/v$version/Final2x-windows-x64-unpacked.7z" }

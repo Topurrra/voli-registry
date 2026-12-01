@@ -1,0 +1,17 @@
+name = "knime"
+version = "5.12.1"
+description = "KNIME Analytics Platform. Software for creating data science applications and services. Intuitive, open, and continuously integrating new developments, KNIME makes understanding data and designing data science workflows and reusable components accessible to everyone."
+homepage = "https://www.knime.com"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "knime_5.12.1"
+bin = ["knime.exe"]
+shortcuts = [{ target = "knime.exe", name = "KNIME Analytics Platform" }]
+
+[source.x64]
+url = "https://download.knime.org/analytics-platform/win/knime_5.12.1.win32.win32.x86_64.zip"
+sha256 = "f4641bb7e3bcdda93b2ae90229afc9c41278fd0ad4f71b00661bdababdcb5834"
+
+[autoupdate]
+checkver = { url = "https://raw.githubusercontent.com/Homebrew/homebrew-cask/master/Casks/k/knime.rb", regex = "version \"([\\d.]+)\"" }
+url_template = { x64 = "https://download.knime.org/analytics-platform/win/knime_$version.win32.win32.x86_64.zip" }

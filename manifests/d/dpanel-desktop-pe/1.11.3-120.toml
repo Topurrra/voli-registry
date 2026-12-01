@@ -1,0 +1,21 @@
+name = "dpanel-desktop-pe"
+version = "1.11.3-120"
+description = "DPanel Pro Edition desktop app for managing Docker and Podman containers."
+homepage = "https://dpanel.cc/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "dpanel-desktop"
+shortcuts = [{ target = "dpanel-desktop.exe", name = "DPanel (Pro Edition)" }]
+persist = ["setting.json", "data"]
+
+[source.x64]
+url = "https://github.com/DPanel-dev/gui/releases/download/v1.11.3-120/dpanel-desktop-pe-amd64-portable.zip"
+sha256 = "a935d0aff0fd3e55a915eae62fce9e73307c6d35d21119964080aa0837e97bba"
+
+[source.arm64]
+url = "https://github.com/DPanel-dev/gui/releases/download/v1.11.3-120/dpanel-desktop-pe-arm64-portable.zip"
+sha256 = "40835e9f0308838adb1627863f78f49ded773a5c7b716588af7ccdeeab53f052"
+
+[autoupdate]
+checkver = { github = "DPanel-dev/gui" }
+url_template = { x64 = "https://github.com/DPanel-dev/gui/releases/download/v$version/dpanel-desktop-pe-amd64-portable.zip", arm64 = "https://github.com/DPanel-dev/gui/releases/download/v$version/dpanel-desktop-pe-arm64-portable.zip" }

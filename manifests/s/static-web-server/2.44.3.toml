@@ -1,0 +1,21 @@
+name = "static-web-server"
+version = "2.44.3"
+description = "A cross-platform, high-performance and asynchronous web server for static files-serving"
+homepage = "https://static-web-server.net/"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["static-web-server.exe"]
+
+[source.x64]
+url = "https://github.com/static-web-server/static-web-server/releases/download/v2.44.3/static-web-server-v2.44.3-x86_64-pc-windows-msvc.zip"
+sha256 = "105429b8e86af80f2a73f14c146fc79961252265d30136de3c2b58c97f6104e0"
+extract_dir = "static-web-server-v2.44.3-x86_64-pc-windows-msvc"
+
+[source.arm64]
+url = "https://github.com/static-web-server/static-web-server/releases/download/v2.44.3/static-web-server-v2.44.3-aarch64-pc-windows-msvc.zip"
+sha256 = "651bb420c04d6e8eace74a82427f82a84a95aa9cafbfc2c268894fe7d5db945e"
+extract_dir = "static-web-server-v2.44.3-aarch64-pc-windows-msvc"
+
+[autoupdate]
+checkver = { github = "static-web-server/static-web-server" }
+url_template = { x64 = "https://github.com/static-web-server/static-web-server/releases/download/v$version/static-web-server-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/static-web-server/static-web-server/releases/download/v$version/static-web-server-v$version-aarch64-pc-windows-msvc.zip" }

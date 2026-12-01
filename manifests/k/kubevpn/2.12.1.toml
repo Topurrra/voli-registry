@@ -1,0 +1,21 @@
+name = "kubevpn"
+version = "2.12.1"
+description = "KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network."
+homepage = "https://www.kubevpn.dev/"
+license = "MIT"
+kind = "app"
+extract_dir = "bin"
+bin = ["kubevpn.exe"]
+shortcuts = [{ target = "kubevpn.exe", name = "kubevpn" }]
+
+[source.x64]
+url = "https://github.com/kubenetworks/kubevpn/releases/download/v2.12.1/kubevpn_v2.12.1_windows_amd64.zip"
+sha256 = "b7fdfcbf07c5e79d13927cbb8be73c22478d85f99cc0a91d6d776e4e78415d2b"
+
+[source.arm64]
+url = "https://github.com/kubenetworks/kubevpn/releases/download/v2.12.1/kubevpn_v2.12.1_windows_arm64.zip"
+sha256 = "61fb1a5e420698724d61f40053ab0cd45c64ee240a1ea90a6f879d39b1432be6"
+
+[autoupdate]
+checkver = { github = "kubenetworks/kubevpn" }
+url_template = { x64 = "https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_amd64.zip", arm64 = "https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_arm64.zip" }

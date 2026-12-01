@@ -1,0 +1,15 @@
+name = "ugit"
+version = "5.9"
+description = "Undo your last oopsie in git."
+homepage = "https://bhupesh.me/undo-your-last-git-mistake-with-ugit/"
+license = "MIT"
+kind = "app"
+bin = ["ugit"]
+
+[source.x64]
+url = "https://github.com/Bhupesh-V/ugit/releases/download/v5.9/ugit"
+sha256 = "bacb73e70c997a3790c6bdebcaa6253381aae6214eaceb1ffd797d989708699b"
+
+[autoupdate]
+checkver = { github = "Bhupesh-V/ugit" }
+url_template = "https://github.com/Bhupesh-V/ugit/releases/download/v$version/ugit"

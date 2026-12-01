@@ -1,0 +1,19 @@
+name = "ecspresso"
+version = "3.0.0"
+description = "Deployment tool for Amazon ECS"
+homepage = "https://github.com/kayac/ecspresso"
+license = "MIT"
+kind = "app"
+bin = ["ecspresso.exe"]
+
+[source.x64]
+url = "https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_windows_amd64.tar.gz"
+sha256 = "28bd657f562da91690530628d1c6085c09ee750e321bd7fc31a75b2d02b68fed"
+
+[source.arm64]
+url = "https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_windows_arm64.tar.gz"
+sha256 = "8e6d8d36bb7bcb279b03e8c11a33bc8541ec1f8e4be1c860dde290ed7eb3a8a2"
+
+[autoupdate]
+checkver = { github = "kayac/ecspresso" }
+url_template = { x64 = "https://github.com/kayac/ecspresso/releases/download/v$version/ecspresso_$version_windows_amd64.tar.gz", arm64 = "https://github.com/kayac/ecspresso/releases/download/v$version/ecspresso_$version_windows_arm64.tar.gz" }

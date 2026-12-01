@@ -1,0 +1,16 @@
+name = "haruna"
+version = "1.9.0"
+description = "An open source media player built with Qt/QML and libmpv."
+homepage = "https://haruna.kde.org"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["bin\\haruna.exe"]
+shortcuts = [{ target = "bin\\haruna.exe", name = "Haruna" }]
+
+[source.x64]
+url = "https://download.kde.org/stable/haruna/1.9.0/haruna-1.9.0-windows-mingw-x86_64.7z"
+sha256 = "b9f311fabe169b71d098db29bb373d8948eaaa31911a8efa61411e2bd72d4548"
+
+[autoupdate]
+checkver = { url = "https://apps.kde.org/haruna/index.xml", regex = "<title>Release (?<version>[\\d.]+)" }
+url_template = { x64 = "https://download.kde.org/stable/haruna/$version/haruna-$version-windows-mingw-x86_64.7z" }

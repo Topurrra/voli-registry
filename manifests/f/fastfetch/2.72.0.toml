@@ -1,0 +1,29 @@
+name = "fastfetch"
+version = "2.72.0"
+description = "A maintained, feature-rich and performance oriented, neofetch like system information tool"
+homepage = "https://github.com/fastfetch-cli/fastfetch"
+license = "MIT"
+kind = "app"
+bin = ["fastfetch.exe", "flashfetch.exe"]
+
+[source.x64]
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.7z"
+sha256 = "7ab04652de7b5298b295593382b0c7f24c17303623420fe299337ee99cac7b75"
+
+[source.arm64]
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.7z"
+sha256 = "13c75d128e72339418bc3a8bbb3e9a6dbf4e15ce0e0c430d64b9dab88836a9e1"
+
+[source.linux-x64]
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz"
+sha256 = "bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083"
+extract_dir = "fastfetch-linux-amd64/usr/bin"
+
+[source.linux-arm64]
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz"
+sha256 = "18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4"
+extract_dir = "fastfetch-linux-aarch64/usr/bin"
+
+[autoupdate]
+checkver = { github = "fastfetch-cli/fastfetch" }
+url_template = { x64 = "https://github.com/fastfetch-cli/fastfetch/releases/download/$version/fastfetch-windows-amd64.7z", arm64 = "https://github.com/fastfetch-cli/fastfetch/releases/download/$version/fastfetch-windows-aarch64.7z" }

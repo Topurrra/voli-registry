@@ -1,0 +1,23 @@
+name = "pdfcraft"
+version = "0.23.0"
+description = "The PDF workbench; an open-source, clean-room reimplementation of Adobe Acrobat, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/pdfcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["pdfcraft-cli.exe"]
+shortcuts = [{ target = "pdfcraft.exe", name = "PdfCraft" }]
+persist = ["PdfCraftData"]
+
+[source.x64]
+url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64-portable.zip"
+sha256 = "64941e89e951c7570a8363eafeaafab583080852c948b4f3dc3c824076da1768"
+extract_dir = "pdfcraft-0.23.0-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64-portable.zip"
+sha256 = "0641de6071030369fbfb4e594aa9e17be0697892a3548d07acd6798569982d32"
+extract_dir = "pdfcraft-0.23.0-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/pdfcraft" }
+url_template = { x64 = "https://github.com/storytold/pdfcraft/releases/download/v$version/pdfcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/pdfcraft/releases/download/v$version/pdfcraft-$version-windows-arm64-portable.zip" }

@@ -1,0 +1,21 @@
+name = "radare2"
+version = "6.2.6"
+description = "UNIX-like reverse engineering framework and command-line toolset"
+homepage = "https://www.radare.org/n/radare2.html"
+license = "LGPL-3.0-only"
+kind = "app"
+bin = [{ name = "r2", path = "bin\\radare2.exe" }, "bin\\r2agent.exe", "bin\\r2pm.exe", "bin\\rabin2.exe", "bin\\radare2.exe", "bin\\radiff2.exe", "bin\\rafind2.exe", "bin\\ragg2.exe", "bin\\rahash2.exe", "bin\\rarun2.exe", "bin\\rasign2.exe", "bin\\rasm2.exe", "bin\\ravc2.exe", "bin\\rax2.exe"]
+
+[source.x64]
+url = "https://github.com/radareorg/radare2/releases/download/6.2.6/radare2-6.2.6-w64.zip"
+sha256 = "c648e354dd584b14ba31d0244feb338c7506eb5b55b8cb4f09b06ee0507de54f"
+extract_dir = "radare2-6.2.6-w64"
+
+[source.arm64]
+url = "https://github.com/radareorg/radare2/releases/download/6.2.6/radare2-6.2.6-w64-arm64.zip"
+sha256 = "0c7946c80a82ce6afc5d622663c94ab93356876ecb3b0fd2182ed0cac6f48079"
+extract_dir = "radare2-6.2.6-w64-arm64"
+
+[autoupdate]
+checkver = { github = "radareorg/radare2" }
+url_template = { x64 = "https://github.com/radareorg/radare2/releases/download/$version/radare2-$version-w64.zip", arm64 = "https://github.com/radareorg/radare2/releases/download/$version/radare2-$version-w64-arm64.zip" }

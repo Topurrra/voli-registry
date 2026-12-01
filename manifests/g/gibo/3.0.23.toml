@@ -1,0 +1,19 @@
+name = "gibo"
+version = "3.0.23"
+description = "gibo (short for .gitignore boilerplates) is a shell script to help you easily access .gitignore boilerplates from github.com/github/gitignore"
+homepage = "https://github.com/simonwhitaker/gibo"
+license = "Unlicense"
+kind = "app"
+bin = ["gibo.exe"]
+
+[source.x64]
+url = "https://github.com/simonwhitaker/gibo/releases/download/v3.0.23/gibo_Windows_x86_64.zip"
+sha256 = "7eab8611ca792ce53af9645c6a959fe38b26b1245352804b7d3906262519be75"
+
+[source.arm64]
+url = "https://github.com/simonwhitaker/gibo/releases/download/v3.0.23/gibo_Windows_arm64.zip"
+sha256 = "99dd7c418e7e147259ab9c7d7a9f5a58219f47f186f5e5c0d71ec1c8589ce97f"
+
+[autoupdate]
+checkver = { github = "simonwhitaker/gibo" }
+url_template = { x64 = "https://github.com/simonwhitaker/gibo/releases/download/v$version/gibo_Windows_x86_64.zip", arm64 = "https://github.com/simonwhitaker/gibo/releases/download/v$version/gibo_Windows_arm64.zip" }

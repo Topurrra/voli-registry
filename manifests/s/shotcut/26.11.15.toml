@@ -1,0 +1,21 @@
+name = "shotcut"
+version = "26.11.15"
+description = "Video editor"
+homepage = "https://www.shotcut.org"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "Shotcut"
+bin = ["shotcut.exe"]
+shortcuts = [{ target = "shotcut.exe", name = "Shotcut" }]
+
+[source.x64]
+url = "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.zip"
+sha256 = "d704c12a8ce6d1fbe1a13155578ee5cf36b749a26503500cce38d8e68f900b0d"
+
+[source.arm64]
+url = "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win_ARM-26.11.15.zip"
+sha256 = "687c28e703a66bdbf7986b96acae2b988208a847ee6fe870e536451c000331b1"
+
+[autoupdate]
+checkver = { github = "mltframework/shotcut" }
+url_template = { x64 = "https://github.com/mltframework/shotcut/releases/download/v$version/shotcut-win64-$version.zip", arm64 = "https://github.com/mltframework/shotcut/releases/download/v$version/shotcut-win_ARM-$version.zip" }

@@ -1,0 +1,16 @@
+name = "txikijs"
+version = "26.11.0"
+description = "A tiny JavaScript runtime."
+homepage = "https://txikijs.org"
+license = "MIT"
+kind = "app"
+extract_dir = "txiki-windows-x86_64"
+bin = ["tjs.exe"]
+
+[source.x64]
+url = "https://github.com/saghul/txiki.js/releases/download/v26.11.0/txiki-windows-x86_64.zip"
+sha256 = "93879731c79039af97cece865442d300e1bcf2af0760b60aea70a2949ce7fbac"
+
+[autoupdate]
+checkver = { github = "saghul/txiki.js" }
+url_template = { x64 = "https://github.com/saghul/txiki.js/releases/download/v$version/txiki-windows-x86_64.zip" }

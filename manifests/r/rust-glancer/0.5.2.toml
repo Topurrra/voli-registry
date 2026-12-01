@@ -1,0 +1,15 @@
+name = "rust-glancer"
+version = "0.5.2"
+description = "Lightweight Rust language server optimized for low memory usage and fast restarts."
+homepage = "https://github.com/rust-glancer/rust-glancer"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["rust-glancer.exe"]
+
+[source.x64]
+url = "https://github.com/rust-glancer/rust-glancer/releases/download/v0.5.2/rust-glancer-x86_64-pc-windows-msvc.tar.gz"
+sha256 = "7b6859cb0bdc3f76bd905111216c9acb966afd55d7bc5ad3ac8889abf7024e5d"
+
+[autoupdate]
+checkver = { github = "rust-glancer/rust-glancer" }
+url_template = { x64 = "https://github.com/rust-glancer/rust-glancer/releases/download/v$version/rust-glancer-x86_64-pc-windows-msvc.tar.gz" }

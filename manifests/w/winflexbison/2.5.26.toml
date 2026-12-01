@@ -1,0 +1,15 @@
+name = "winflexbison"
+version = "2.5.26"
+description = "A Windows port of Flex (the fast lexical analyser) and GNU Bison (parser generator)."
+homepage = "https://github.com/lexxmark/winflexbison"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = [{ name = "bison", path = "win_bison.exe" }, { name = "flex", path = "win_flex.exe" }]
+
+[source.x64]
+url = "https://github.com/lexxmark/winflexbison/releases/download/v2.5.26/win_flex_bison-2.5.26.zip"
+sha256 = "d6b348e63ef2a1101298ace92f70db4ce917af9ac85afd4e822bea9aa7f9e18a"
+
+[autoupdate]
+checkver = { github = "lexxmark/winflexbison" }
+url_template = "https://github.com/lexxmark/winflexbison/releases/download/v$version/win_flex_bison-$version.zip"

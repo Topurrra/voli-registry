@@ -1,0 +1,16 @@
+name = "pdfcpu"
+version = "0.16.4"
+description = "A PDF processor written in Go, supporting encryption."
+homepage = "https://pdfcpu.io"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "pdfcpu_0.16.4_Windows_x86_64"
+bin = ["pdfcpu.exe"]
+
+[source.x64]
+url = "https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip"
+sha256 = "faf6c51d6f54d96a8c1ad5beee02143460b8ae97bd9630cbab1a253adaa43558"
+
+[autoupdate]
+checkver = { github = "pdfcpu/pdfcpu" }
+url_template = { x64 = "https://github.com/pdfcpu/pdfcpu/releases/download/v$version/pdfcpu_$version_Windows_x86_64.zip" }

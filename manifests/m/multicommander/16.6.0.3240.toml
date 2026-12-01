@@ -1,0 +1,17 @@
+name = "multicommander"
+version = "16.6.0.3240"
+description = "A multi-tabbed file manager and is an alternative to the standard Windows Explorer"
+homepage = "https://multicommander.com/"
+license = "Freeware"
+kind = "app"
+bin = ["MultiCommander.exe"]
+shortcuts = [{ target = "MultiCommander.exe", name = "Multi Commander" }]
+persist = ["Config", "SessionConfig", "Extensions", "UserData"]
+
+[source.x64]
+url = "https://multicommander.com/files/updates/MultiCommander_x64_Portable_(16.6.0.3240).zip"
+sha256 = "c0d1d9288a47a0414e561f40f093eee19be4ce38743a120654ac16e8d45b22b3"
+
+[autoupdate]
+checkver = "{\"url\":\"https://multicommander.com/updates/version.xml\",\"xpath\":\"/updates/multicommander/stable/@version\"}"
+url_template = { x64 = "https://multicommander.com/files/updates/MultiCommander_x64_Portable_($version).zip" }

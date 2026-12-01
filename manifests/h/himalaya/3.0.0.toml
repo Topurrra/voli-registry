@@ -1,0 +1,15 @@
+name = "himalaya"
+version = "3.0.0"
+description = "Minimalist CLI email client, written in Rust"
+homepage = "https://pimalaya.org"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["himalaya.exe"]
+
+[source.x64]
+url = "https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-windows.tgz"
+sha256 = "07c8dcd7d5b01788661d3a2cb23aa4d683b14ff737370dad230df1a98480c103"
+
+[autoupdate]
+checkver = { github = "pimalaya/himalaya" }
+url_template = { x64 = "https://github.com/pimalaya/himalaya/releases/download/v$version/himalaya.x86_64-windows.tgz" }

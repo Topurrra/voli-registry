@@ -37,5 +37,5 @@ sha256 = "1336047f5ea3a111c10492861ade03233545a26ffd4cadd4fd3ebc2f4db14b65"
 extract_dir = "dua-v3.0.3-aarch64-apple-darwin"
 
 [autoupdate]
-checkver = { github = "Byron/dua-cli" }
+checkver = "{\"github\":\"https://api.github.com/repos/Byron/dua-cli/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v(\\\\d+(?:\\\\.\\\\d+)+)\\\"\"}"
 url_template = { x64 = "https://github.com/Byron/dua-cli/releases/download/v$version/dua-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/Byron/dua-cli/releases/download/v$version/dua-v$version-aarch64-pc-windows-msvc.zip" }

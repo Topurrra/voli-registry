@@ -1,0 +1,15 @@
+name = "recmd"
+version = "2026.11.0"
+description = "Command-line Registry tool for searching, multi-hive support, plugins, and more."
+homepage = "https://ericzimmerman.github.io"
+license = "MIT"
+kind = "app"
+extract_dir = "RECmd"
+bin = ["RECmd.exe"]
+
+[source.x64]
+url = "https://download.ericzimmermanstools.com/net/RECmd.zip"
+sha256 = "415d9aa9256d57ac5fa227e4e36f9f71fc674f7fbfadc5ce42c896bbd9c2d631"
+
+[autoupdate]
+checkver = { url = "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md", regex = "RECmd \\| \\[([\\d.]+)\\]" }

@@ -1,0 +1,15 @@
+name = "openshift-okd-client"
+version = "5.1.0-okd-scos.ec.7"
+description = "OKD is the community distribution of Kubernetes optimized for continuous application development and multi-tenant deployment. OKD adds developer and operations-centric tools on top of Kubernetes to enable rapid application development, easy deployment and scaling, and long-term lifecycle maintenance for small and large teams."
+homepage = "https://okd.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["oc.exe"]
+
+[source.x64]
+url = "https://github.com/okd-project/okd/releases/download/5.1.0-okd-scos.ec.7/openshift-client-windows-5.1.0-okd-scos.ec.7.zip"
+sha256 = "18459ae0a375cbd67b8f00ce1a99d7efcd02815a516b8d4e3e59b4a8d098c57a"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/okd-project/okd/tags\",\"jsonpath\":\"$[0].name\",\"regex\":\"([\\\\w.-]+)\"}"
+url_template = { x64 = "https://github.com/okd-project/okd/releases/download/$version/openshift-client-windows-$version.zip" }

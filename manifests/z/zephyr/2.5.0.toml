@@ -1,0 +1,21 @@
+name = "zephyr"
+version = "2.5.0"
+description = "A modern, lightweight Mihomo GUI client built with Rust and Tauri v2"
+homepage = "https://github.com/Juwan-Hwang/Zephyr"
+license = "MIT"
+kind = "app"
+bin = ["Zephyr.exe"]
+shortcuts = [{ target = "Zephyr.exe", name = "Zephyr" }]
+persist = ["core", "profiles", "prism"]
+
+[source.x64]
+url = "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.5.0/Zephyr_x64-portable.zip"
+sha256 = "f623326fdd4ad803f4ef352408edd96719221ca2f531407f6134c45132e28b07"
+
+[source.arm64]
+url = "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.5.0/Zephyr_arm64-portable.zip"
+sha256 = "4ddfe7b4556a4a9bc5df0a94055317446f872010577d944cbf3052353b136213"
+
+[autoupdate]
+checkver = { github = "Juwan-Hwang/Zephyr" }
+url_template = { x64 = "https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_x64-portable.zip", arm64 = "https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_arm64-portable.zip" }

@@ -1,0 +1,17 @@
+name = "typora"
+version = "1.14.18"
+description = "A minimal Markdown editor and reader"
+homepage = "https://typora.io"
+license = "Proprietary"
+kind = "app"
+bin = ["Typora.exe"]
+shortcuts = [{ target = "Typora.exe", name = "Typora" }]
+
+[source.x64]
+url = "https://download.typora.io/windows/typora-setup-x64-1.14.18.exe"
+sha256 = "459e34a1240010fb54d05cdc830778cc118c9a685132a13f3369c191bbecdf1e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://typora.io/releases/windows_64.json\"}"
+url_template = { x64 = "https://download.typora.io/windows/typora-setup-x64-$version.exe" }

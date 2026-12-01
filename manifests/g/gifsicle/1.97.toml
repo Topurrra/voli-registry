@@ -1,0 +1,19 @@
+name = "gifsicle"
+version = "1.97"
+description = "Command-line tool for creating, editing, and getting information about GIF images and animations"
+homepage = "https://www.lcdf.org/gifsicle/"
+license = "LGPL-2.0-only"
+kind = "app"
+bin = ["gifsicle.exe", "gifdiff.exe"]
+
+[source.x64]
+url = "https://eternallybored.org/misc/gifsicle/releases/gifsicle-1.97-win64.zip"
+sha256 = "bb3ad4e1521a3953152f406eaafabda153fb5986938405860a7e7f12a3d13227"
+
+[source.arm64]
+url = "https://eternallybored.org/misc/gifsicle/releases/gifsicle-1.97-winarm64.zip"
+sha256 = "e368ba04fb4e21b9b40f20927237961ecfb37ec1ae5fb5eb28f37ab36af2d7e9"
+
+[autoupdate]
+checkver = { url = "https://eternallybored.org/misc/gifsicle/", regex = "Gifsicle ([\\d.]+)" }
+url_template = { x64 = "https://eternallybored.org/misc/gifsicle/releases/gifsicle-$version-win64.zip", arm64 = "https://eternallybored.org/misc/gifsicle/releases/gifsicle-$version-winarm64.zip" }

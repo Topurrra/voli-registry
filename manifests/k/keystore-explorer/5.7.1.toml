@@ -1,0 +1,17 @@
+name = "keystore-explorer"
+version = "5.7.1"
+description = "An open source GUI replacement for the Java command-line utilities keytool and jarsigner."
+homepage = "https://keystore-explorer.org/"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "kse-571"
+bin = ["kse.exe"]
+shortcuts = [{ target = "kse.exe", name = "Key Store Explorer" }]
+
+[source.x64]
+url = "https://github.com/kaikramer/keystore-explorer/releases/download/v5.7.1/kse-571.zip"
+sha256 = "97723d27a5c2c97184263195c683d9fd75bc84f0adb33bc134869d023208a89b"
+
+[autoupdate]
+checkver = { github = "kaikramer/keystore-explorer" }
+url_template = "https://github.com/kaikramer/keystore-explorer/releases/download/v$version/kse-$cleanVersion.zip"

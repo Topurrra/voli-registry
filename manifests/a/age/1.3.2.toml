@@ -5,11 +5,15 @@ homepage = "https://age-encryption.org/"
 license = "BSD-3-Clause"
 kind = "app"
 extract_dir = "age"
-bin = ["age.exe", "age-inspect.exe", "age-keygen.exe", "age-plugin-batchpass.exe"]
+bin = ["age.exe", "age-inspect.exe", "age-keygen.exe", "age-plugin-batchpass.exe", "age-plugin-pq.exe", "age-plugin-tag.exe", "age-plugin-tagpq.exe"]
 
 [source.x64]
 url = "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-amd64.zip"
 sha256 = "f48d8f8f9ebe903ab5027ed067652f2cc1db94bc206976430133b905dcd8e8c7"
+
+[source.arm64]
+url = "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-arm64.zip"
+sha256 = "fae351336c8d5f30f93cc3ccdec16d1ed7851d68cdd6656d41955cc31a447c9d"
 
 [source.linux-x64]
 url = "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-amd64.tar.gz"
@@ -33,4 +37,4 @@ extract_dir = "age"
 
 [autoupdate]
 checkver = "{\"github\":\"https://api.github.com/repos/FiloSottile/age/releases\",\"jsonpath\":\"$[*].assets[*].browser_download_url\",\"regex\":\"/age-v([\\\\w.-]+)-windows\"}"
-url_template = { x64 = "https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-amd64.zip" }
+url_template = { x64 = "https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-amd64.zip", arm64 = "https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-arm64.zip" }

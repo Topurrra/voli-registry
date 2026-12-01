@@ -1,0 +1,22 @@
+name = "yasb"
+version = "2.0.9"
+description = "A highly configurable Windows status bar written in Python"
+homepage = "https://github.com/amnweb/yasb"
+license = "MIT"
+kind = "app"
+bin = ["yasb.exe", "yasbc.exe", "yasb_themes.exe"]
+shortcuts = [{ target = "yasb.exe", name = "YASB" }]
+
+[source.x64]
+url = "https://github.com/amnweb/yasb/releases/download/v2.0.9/yasb-2.0.9-x64.msi"
+sha256 = "910b1162968912328fb1bb7dd2f052f0bcf27b6c24c669ef229b91b000cc85cd"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/amnweb/yasb/releases/download/v2.0.9/yasb-2.0.9-aarch64.msi"
+sha256 = "649aca03d1ea115bf96ce402266ac920806b14e2bba21fc9458e29c5203384a4"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "amnweb/yasb" }
+url_template = { x64 = "https://github.com/amnweb/yasb/releases/download/v$version/yasb-$version-x64.msi", arm64 = "https://github.com/amnweb/yasb/releases/download/v$version/yasb-$version-aarch64.msi" }

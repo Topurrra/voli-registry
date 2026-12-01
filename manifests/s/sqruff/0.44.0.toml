@@ -1,0 +1,15 @@
+name = "sqruff"
+version = "0.44.0"
+description = "Fast SQL formatter/linter"
+homepage = "https://playground.quary.dev/docs"
+license = "Apache-2.0"
+kind = "app"
+bin = ["sqruff.exe"]
+
+[source.x64]
+url = "https://github.com/quarylabs/sqruff/releases/download/v0.44.0/sqruff-windows-x86_64.zip"
+sha256 = "cc560417978ef4f170a84449b68b92f9bdfc990041728c8d724bf98ecce8725d"
+
+[autoupdate]
+checkver = { github = "quarylabs/sqruff" }
+url_template = { x64 = "https://github.com/quarylabs/sqruff/releases/download/v$version/sqruff-windows-x86_64.zip" }

@@ -1,0 +1,21 @@
+name = "gojq"
+version = "0.12.20"
+description = "Pure Go implementation of jq, an ultra-fast and flexible JSON processor."
+homepage = "https://github.com/itchyny/gojq"
+license = "MIT"
+kind = "app"
+bin = ["gojq.exe"]
+
+[source.x64]
+url = "https://github.com/itchyny/gojq/releases/download/v0.12.20/gojq_v0.12.20_windows_amd64.zip"
+sha256 = "fa418a4a97422d10e4f65f093ea4c35eab239f9c0957810d4f4fc1c4253fbf7c"
+extract_dir = "gojq_v0.12.20_windows_amd64"
+
+[source.arm64]
+url = "https://github.com/itchyny/gojq/releases/download/v0.12.20/gojq_v0.12.20_windows_arm64.zip"
+sha256 = "823e1ae11ba4638be8c2c21a60440cafec640e4d028c4ad4eeed06def5556769"
+extract_dir = "gojq_v0.12.20_windows_arm64"
+
+[autoupdate]
+checkver = { github = "itchyny/gojq" }
+url_template = { x64 = "https://github.com/itchyny/gojq/releases/download/v$version/gojq_v$version_windows_amd64.zip", arm64 = "https://github.com/itchyny/gojq/releases/download/v$version/gojq_v$version_windows_arm64.zip" }

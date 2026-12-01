@@ -1,0 +1,18 @@
+name = "gitbutler"
+version = "0.23.5"
+description = "A Git client for simultaneous branches on top of your existing workflow."
+homepage = "https://gitbutler.com/"
+license = "FSL-1.1-MIT"
+kind = "app"
+extract_dir = "PFiles/GitButler"
+bin = ["but.exe"]
+shortcuts = [{ target = "gitbutler-tauri.exe", name = "GitButler" }]
+
+[source.x64]
+url = "https://releases.gitbutler.com/releases/release/0.23.5-3373/windows/x86_64/GitButler_0.23.5_x64_en-US.msi"
+sha256 = "d819bb074fc3f542062bf299d15ad01cb80008fae481a250575165d31d55278f"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://app.gitbutler.com/api/downloads?limit=1&channel=release", regex = "releases/release/([\\d.-]+)-(?<Build>[\\d]+)/windows" }
+url_template = { x64 = "https://releases.gitbutler.com/releases/release/$version-$matchBuild/windows/x86_64/GitButler_$version_x64_en-US.msi" }

@@ -1,0 +1,17 @@
+name = "kafkio"
+version = "2.1.21"
+description = "KafkIO - A Fast, Easy and Free Kafka Client for Mac, Windows and Linux"
+homepage = "https://www.kafkio.com/"
+license = "Freeware"
+kind = "app"
+extract_dir = "KafkIO-win-2.1.21-x64"
+bin = ["KafkIO.exe"]
+shortcuts = [{ target = "KafkIO.exe", name = "KafkIO" }]
+
+[source.x64]
+url = "https://www.kafkio.com/download/kafkio/2.1.21/KafkIO-win-2.1.21-x64.zip"
+sha256 = "63ae4e5557f11b0fb3ef7da5663f3d86de399bd35086ea8283115d052d0fc0ca"
+
+[autoupdate]
+checkver = "{\"regex\":\"\\\"softwareVersion\\\": \\\"([\\\\d.]+)\\\"\"}"
+url_template = { x64 = "https://www.kafkio.com/download/kafkio/$version/KafkIO-win-$version-x64.zip" }

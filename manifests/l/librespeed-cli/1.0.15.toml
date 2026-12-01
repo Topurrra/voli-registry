@@ -1,0 +1,15 @@
+name = "librespeed-cli"
+version = "1.0.15"
+description = "Command line client for LibreSpeed.org, a speedtest website"
+homepage = "https://github.com/librespeed/speedtest-cli"
+license = "LGPL-3.0"
+kind = "app"
+bin = ["librespeed-cli.exe"]
+
+[source.x64]
+url = "https://github.com/librespeed/speedtest-cli/releases/download/v1.0.15/librespeed-cli_1.0.15_windows_amd64.zip"
+sha256 = "198dfb0b5a01a2e7a0bf440de674889967434a72f61d79afb783b44da35cc157"
+
+[autoupdate]
+checkver = { github = "librespeed/speedtest-cli" }
+url_template = { x64 = "https://github.com/librespeed/speedtest-cli/releases/download/v$version/librespeed-cli_$version_windows_amd64.zip" }

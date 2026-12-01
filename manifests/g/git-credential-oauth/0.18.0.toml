@@ -1,0 +1,19 @@
+name = "git-credential-oauth"
+version = "0.18.0"
+description = "A Git credential helper that securely authenticates to GitHub, GitLab and BitBucket using OAuth."
+homepage = "https://github.com/hickford/git-credential-oauth"
+license = "Apache-2.0"
+kind = "app"
+bin = ["git-credential-oauth.exe"]
+
+[source.x64]
+url = "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.0/git-credential-oauth_0.18.0_windows_amd64.zip"
+sha256 = "2f79d374f2da04db358632a552aeb4e21adf10d8ad5f8f9eea62a2ae7fd1ca7a"
+
+[source.arm64]
+url = "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.0/git-credential-oauth_0.18.0_windows_arm64.zip"
+sha256 = "3c646829508a44091272124d1b457294276f68be796f32c162adef449f940383"
+
+[autoupdate]
+checkver = { github = "hickford/git-credential-oauth" }
+url_template = { x64 = "https://github.com/hickford/git-credential-oauth/releases/download/v$version/git-credential-oauth_$version_windows_amd64.zip", arm64 = "https://github.com/hickford/git-credential-oauth/releases/download/v$version/git-credential-oauth_$version_windows_arm64.zip" }

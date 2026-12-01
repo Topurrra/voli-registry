@@ -1,0 +1,15 @@
+name = "zk"
+version = "0.15.7"
+description = "A plain text note-taking assistant."
+homepage = "https://zk-org.github.io/zk"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["zk.exe"]
+
+[source.x64]
+url = "https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-windows-x86_64.tar.gz"
+sha256 = "ccb8364a89c4998be8278afc296c812a6d6ffea6b27db238f4ea408e83d8a3e3"
+
+[autoupdate]
+checkver = { github = "zk-org/zk" }
+url_template = { x64 = "https://github.com/zk-org/zk/releases/download/v$version/zk-v$version-windows-x86_64.tar.gz" }

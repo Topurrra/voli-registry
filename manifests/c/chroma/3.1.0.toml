@@ -1,0 +1,19 @@
+name = "chroma"
+version = "3.1.0"
+description = "A general purpose syntax highlighter in pure Go"
+homepage = "https://github.com/alecthomas/chroma"
+license = "MIT"
+kind = "app"
+bin = ["chroma.exe"]
+
+[source.x64]
+url = "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-windows-amd64.tar.gz"
+sha256 = "87897ea056c00e60bdb82b80515bf4e9040983b5bff33cae3ccb88b51e77c923"
+
+[source.arm64]
+url = "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-windows-arm64.tar.gz"
+sha256 = "8a5920e1201de2f1e7169d015b3d3e0f01d65a2ded6e71ccc70b41056b4302db"
+
+[autoupdate]
+checkver = { github = "alecthomas/chroma" }
+url_template = { x64 = "https://github.com/alecthomas/chroma/releases/download/v$version/chroma-$version-windows-amd64.tar.gz", arm64 = "https://github.com/alecthomas/chroma/releases/download/v$version/chroma-$version-windows-arm64.tar.gz" }

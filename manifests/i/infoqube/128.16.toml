@@ -1,0 +1,16 @@
+name = "infoqube"
+version = "128.16"
+description = "information management system"
+homepage = "http://www.infoqube.biz/"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "InfoQube.exe", name = "InfoQube" }]
+persist = ["AppData", "Users"]
+
+[source.x64]
+url = "https://infoqubeim.com/downloadarea/InfoQubeV128.16Portable.zip"
+sha256 = "acff2df22be15b1cd73e76b91f47ce46d176828d0b1a44609c2fc0c306a033d4"
+
+[autoupdate]
+checkver = "{\"regex\":\"InfoQubeV([\\\\d.]+[A-Za-z]?)Portable\\\\.zip\",\"url\":\"http://www.infoqube.biz/download\"}"
+url_template = "https://infoqubeim.com/downloadarea/InfoQubeV$versionPortable.zip"

@@ -1,0 +1,15 @@
+name = "winutil"
+version = "26.11.13"
+description = "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates."
+homepage = "https://github.com/ChrisTitusTech/winutil"
+license = "MIT"
+kind = "app"
+bin = ["winutil.ps1"]
+
+[source.x64]
+url = "https://github.com/ChrisTitusTech/winutil/releases/download/26.11.13/winutil.ps1"
+sha256 = "e9d05a59d564b4fbb61fcfa1a594504a0f81e8d27c787119e72a99b57ddbe66d"
+
+[autoupdate]
+checkver = { github = "ChrisTitusTech/winutil" }
+url_template = "https://github.com/ChrisTitusTech/winutil/releases/download/$version/winutil.ps1"

@@ -1,0 +1,17 @@
+name = "voicebox"
+version = "0.6.1"
+description = "A free and local alternative to ElevenLabs and WisprFlow, running entirely on your machine."
+homepage = "https://voicebox.sh"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles\\Voicebox"
+shortcuts = [{ target = "Voicebox.exe", name = "Voicebox" }]
+
+[source.x64]
+url = "https://github.com/jamiepine/voicebox/releases/download/v0.6.1/Voicebox_0.6.1_x64_en-US.msi"
+sha256 = "8baa339aca96f531e180a0d4f037493cb54662e01de522cbef08b061a1507de4"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "jamiepine/voicebox" }
+url_template = { x64 = "https://github.com/jamiepine/voicebox/releases/download/v$version/Voicebox_$version_x64_en-US.msi" }

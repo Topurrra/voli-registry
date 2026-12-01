@@ -1,0 +1,20 @@
+name = "solomd"
+version = "5.4.6"
+description = "Free, open-source Markdown editor with live preview, math, diagrams and export."
+homepage = "https://solomd.app"
+license = "MIT"
+kind = "app"
+bin = ["solomd-mcp.exe"]
+shortcuts = [{ target = "SoloMD.exe", name = "SoloMD" }]
+
+[source.x64]
+url = "https://github.com/zhitongblog/solomd/releases/download/v5.4.6/SoloMD_5.4.6_x64-portable.zip"
+sha256 = "f1fb95f622e6bf1aa418bca37b6fe0f653ca69ac3361c221f0f8884288ba4cfb"
+
+[source.arm64]
+url = "https://github.com/zhitongblog/solomd/releases/download/v5.4.6/SoloMD_5.4.6_arm64-portable.zip"
+sha256 = "03c5523ef0a280e7ac4e9fd579b4ccbe03e046ac78f19c0d623b562b1ef3e4c6"
+
+[autoupdate]
+checkver = { github = "zhitongblog/solomd" }
+url_template = { x64 = "https://github.com/zhitongblog/solomd/releases/download/v$version/SoloMD_$version_x64-portable.zip", arm64 = "https://github.com/zhitongblog/solomd/releases/download/v$version/SoloMD_$version_arm64-portable.zip" }

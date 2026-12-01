@@ -1,0 +1,14 @@
+name = "netwatch"
+version = "1.0.0"
+description = "Real-time network diagnostics TUI — like htop for your network. Built with Rust + ratatui."
+homepage = "https://netwatchlabs.com"
+license = "MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-windows-x86_64.exe.zip"
+sha256 = "02413f19a60eb92d2bb28b97a06de1378a9ec3ea78dd84e086971d606823fa0c"
+
+[autoupdate]
+checkver = { github = "matthart1983/netwatch" }
+url_template = { x64 = "https://github.com/matthart1983/netwatch/releases/download/v$version/netwatch-windows-x86_64.exe.zip" }

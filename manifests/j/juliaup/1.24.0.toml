@@ -1,0 +1,17 @@
+name = "juliaup"
+version = "1.24.0"
+description = "Julia installer and version multiplexer"
+homepage = "https://github.com/JuliaLang/juliaup"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles64\\Julia"
+bin = ["juliaup.exe", "julia.exe"]
+
+[source.x64]
+url = "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v1.24.0-x64.msi"
+sha256 = "01c35266d3a3679b0529dc68ca0cb03dcfe25821ca0c60fddbfc666a0fe0a72b"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "JuliaLang/juliaup" }
+url_template = { x64 = "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v$version-x64.msi" }

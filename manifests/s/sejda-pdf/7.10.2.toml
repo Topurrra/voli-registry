@@ -1,0 +1,15 @@
+name = "sejda-pdf"
+version = "7.10.2"
+description = "PDF Editor"
+homepage = "https://www.sejda.com/desktop"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "Sejda PDF Desktop.exe", name = "Sejda PDF" }]
+
+[source.x64]
+url = "https://downloads.sejda-cdn.com/sejda-desktop_7.10.2_x64_portable.zip"
+sha256 = "26170e81a83ad6955b53f080712096545993a76db4477584f94cd2594b9ac77c"
+
+[autoupdate]
+checkver = "sejda-desktop_([\\d.]+)_x64_portable"
+url_template = { x64 = "https://downloads.sejda-cdn.com/sejda-desktop_$version_x64_portable.zip" }

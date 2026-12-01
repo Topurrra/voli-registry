@@ -1,0 +1,19 @@
+name = "reasonix"
+version = "2.61.0"
+description = "Reasonix CLI, official CLI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
+homepage = "https://reasonix.io"
+license = "MIT"
+kind = "app"
+bin = ["reasonix.exe"]
+
+[source.x64]
+url = "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-amd64.zip"
+sha256 = "50062ac360a5d2351f0568b700cab90eda6d57b2329c43809e37c5bbb02284ac"
+
+[source.arm64]
+url = "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-arm64.zip"
+sha256 = "ea9966ea0beb3bf03b806898b650cfb649239b828819545eeafa006aef48977b"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/esengine/DeepSeek-Reasonix/releases\",\"jsonpath\":\"$[*].tag_name\",\"regex\":\"\\\"v([\\\\d.]+)\\\"\"}"
+url_template = { x64 = "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-amd64.zip", arm64 = "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-arm64.zip" }

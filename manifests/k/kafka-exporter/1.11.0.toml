@@ -1,0 +1,21 @@
+name = "kafka-exporter"
+version = "1.11.0"
+description = "Kafka exporter for Prometheus"
+homepage = "https://github.com/danielqsj/kafka_exporter"
+license = "Apache-2.0"
+kind = "app"
+bin = ["kafka_exporter.exe"]
+
+[source.x64]
+url = "https://github.com/danielqsj/kafka_exporter/releases/download/v1.11.0/kafka_exporter-1.11.0.windows-amd64.tar.gz"
+sha256 = "5ad628e8bcd7d519673747a24c804c844922320d57ad42ec7622262ccf0be5b3"
+extract_dir = "kafka_exporter-1.11.0.windows-amd64"
+
+[source.arm64]
+url = "https://github.com/danielqsj/kafka_exporter/releases/download/v1.11.0/kafka_exporter-1.11.0.windows-arm64.tar.gz"
+sha256 = "5bdc71f8a21307d571acae0184cacd65d5fdd707ccb9b43fdb26c4a7db46249e"
+extract_dir = "kafka_exporter-1.11.0.windows-arm64"
+
+[autoupdate]
+checkver = { github = "danielqsj/kafka_exporter" }
+url_template = { x64 = "https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-amd64.tar.gz", arm64 = "https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-arm64.tar.gz" }

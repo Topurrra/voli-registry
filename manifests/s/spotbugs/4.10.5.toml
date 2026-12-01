@@ -1,0 +1,18 @@
+name = "spotbugs"
+version = "4.10.5"
+description = "Static analysis tool for Java"
+homepage = "https://spotbugs.github.io/"
+license = "LGPL-2.1-only"
+kind = "app"
+extract_dir = "spotbugs-4.10.5"
+bin = ["bin\\spotbugs.bat"]
+shortcuts = [{ target = "bin\\spotbugs.bat", name = "SpotBugs" }]
+persist = ["plugin"]
+
+[source.x64]
+url = "https://github.com/spotbugs/spotbugs/releases/download/4.10.5/spotbugs-4.10.5.zip"
+sha256 = "f8eb9cf4ac8e1b29b3e29567541eef3f30b3bf49ff3880670a7963092cd8a859"
+
+[autoupdate]
+checkver = { github = "spotbugs/spotbugs" }
+url_template = "https://github.com/spotbugs/spotbugs/releases/download/$version/spotbugs-$version.zip"

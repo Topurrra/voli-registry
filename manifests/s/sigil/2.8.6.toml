@@ -1,0 +1,17 @@
+name = "sigil"
+version = "2.8.6"
+description = "EPUB ebook editor"
+homepage = "https://sigil-ebook.com"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["Sigil.exe"]
+shortcuts = [{ target = "Sigil.exe", name = "Sigil" }]
+
+[source.x64]
+url = "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.6/Sigil-2.8.6-Windows-x64-Setup.exe"
+sha256 = "95cf12e2611f5cbf38ba079281f7806f696c6e7c81ba5c52112508be2a482d6b"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "Sigil-Ebook/Sigil" }
+url_template = { x64 = "https://github.com/Sigil-Ebook/Sigil/releases/download/$version/Sigil-$version-Windows-x64-Setup.exe" }

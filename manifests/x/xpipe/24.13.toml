@@ -1,0 +1,21 @@
+name = "xpipe"
+version = "24.13"
+description = "A connection hub and remote file manager to access your entire server infrastructure from your local desktop"
+homepage = "https://xpipe.io/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "xpipe-24.13"
+bin = ["xpipe.exe"]
+shortcuts = [{ target = "xpiped.exe", name = "XPipe" }]
+
+[source.x64]
+url = "https://github.com/xpipe-io/xpipe/releases/download/24.13/xpipe-portable-windows-x86_64.zip"
+sha256 = "5681b4d39abc31fa3333ba361e402b9f6c29a21bf0e3b2975c078993f801f92a"
+
+[source.arm64]
+url = "https://github.com/xpipe-io/xpipe/releases/download/24.13/xpipe-portable-windows-arm64.zip"
+sha256 = "a7985956cf09f37f1fba24fa7803c8f85a13c939f40e2e1d3acb51f54f0e92a9"
+
+[autoupdate]
+checkver = { github = "xpipe-io/xpipe" }
+url_template = { x64 = "https://github.com/xpipe-io/xpipe/releases/download/$version/xpipe-portable-windows-x86_64.zip", arm64 = "https://github.com/xpipe-io/xpipe/releases/download/$version/xpipe-portable-windows-arm64.zip" }

@@ -1,0 +1,15 @@
+name = "cedar"
+version = "4.15.0"
+description = "Command-line interface for Cedar, a language for writing and enforcing fine-grained authorization policies in your applications."
+homepage = "https://cedarpolicy.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["cedar.exe"]
+
+[source.x64]
+url = "https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v4.15.0/cedar-policy-cli-x86_64-pc-windows-msvc.zip"
+sha256 = "f56e5f1e8f1a9e7e427fe7fcb6f1c57198b992cfbe8aa41d4c07bbcc4a93ce48"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/cedar-policy/cedar/releases\",\"jsonpath\":\"$..tag_name\",\"regex\":\"cedar-policy-cli-v([\\\\d.]+)\"}"
+url_template = { x64 = "https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v$version/cedar-policy-cli-x86_64-pc-windows-msvc.zip" }

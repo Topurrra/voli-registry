@@ -1,0 +1,17 @@
+name = "sonarqube"
+version = "26.11.0.134175"
+description = "Platform for continuous inspection of code quality and security using static analysis for 20+ programming languages."
+homepage = "https://www.sonarsource.com/products/sonarqube/"
+license = "LGPL-3.0-only"
+kind = "app"
+extract_dir = "sonarqube-26.11.0.134175"
+bin = ["bin\\windows-x86-64\\StartSonar.bat"]
+persist = ["conf", "data", "extensions", "logs", "temp"]
+
+[source.x64]
+url = "https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-26.11.0.134175.zip"
+sha256 = "bc18bf0f9faed6d27c9668a89ab86c84b22edeccb1050fbebb9d323bd506e7dc"
+
+[autoupdate]
+checkver = { url = "https://www.sonarsource.com/products/sonarqube/downloads/", regex = "Community Build.*?Release (?<version>[\\d.]+)" }
+url_template = "https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-$version.zip"

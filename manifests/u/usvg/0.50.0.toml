@@ -1,0 +1,19 @@
+name = "usvg"
+version = "0.50.0"
+description = "An SVG parser that tries to solve most of SVG complexity."
+homepage = "https://github.com/linebender/resvg/tree/main/crates/usvg"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["usvg.exe"]
+
+[source.x64]
+url = "https://github.com/linebender/resvg/releases/download/v0.50.0/usvg-win-x86_64.zip"
+sha256 = "f0caa55fe05fc21e1b9c81d3520173e66ebb1609c06fc6a3537729d2ba9bfa8f"
+
+[source.arm64]
+url = "https://github.com/linebender/resvg/releases/download/v0.50.0/usvg-win-aarch64.zip"
+sha256 = "15ee8e85583d3e43b61c543a1c281daea061f908f660af5af6e05886dfecd1b0"
+
+[autoupdate]
+checkver = { github = "linebender/resvg" }
+url_template = { x64 = "https://github.com/linebender/resvg/releases/download/v$version/usvg-win-x86_64.zip", arm64 = "https://github.com/linebender/resvg/releases/download/v$version/usvg-win-aarch64.zip" }

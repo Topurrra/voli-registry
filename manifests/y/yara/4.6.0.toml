@@ -1,0 +1,14 @@
+name = "yara"
+version = "4.6.0"
+description = "A malware samples pattern matching tool."
+homepage = "https://virustotal.github.io/yara/"
+license = "BSD-3-Clause"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/VirusTotal/yara/releases/download/v4.6.0/yara-4.6.0-2443-win64.zip"
+sha256 = "5e7124f173ed442458429ac0f79a4db2c024cc183c595737d477a7575d81e6dc"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/VirusTotal/yara/releases\",\"jsonpath\":\"$..browser_download_url\",\"regex\":\"yara-(?<version>\\\\d+(?:\\\\.\\\\d+)+)-(?<build>\\\\d+)-win(?:32|64)\\\\.zip\"}"
+url_template = { x64 = "https://github.com/VirusTotal/yara/releases/download/v$version/yara-$version-$matchBuild-win64.zip" }

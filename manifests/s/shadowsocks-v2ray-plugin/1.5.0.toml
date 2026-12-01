@@ -1,0 +1,17 @@
+name = "shadowsocks-v2ray-plugin"
+version = "1.5.0"
+description = "SIP003 plugin based on v2ray for shadowsocks"
+homepage = "https://github.com/shadowsocks/v2ray-plugin"
+license = "MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/shadowsocks/v2ray-plugin/releases/download/v1.5.0/v2ray-plugin-windows-amd64-v1.5.0.tar.gz"
+sha256 = "2a49c79681a77396dc3e3ad9976a248c8198eed4b1cd8425759056add893fbd5"
+
+[depends]
+shadowsocks = "*"
+
+[autoupdate]
+checkver = { github = "shadowsocks/v2ray-plugin" }
+url_template = { x64 = "https://github.com/shadowsocks/v2ray-plugin/releases/download/v$version/v2ray-plugin-windows-amd64-v$version.tar.gz" }

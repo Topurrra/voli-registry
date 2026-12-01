@@ -1,0 +1,19 @@
+name = "govc"
+version = "0.56.2"
+description = "A vSphere CLI built on top of govmomi"
+homepage = "https://github.com/vmware/govmomi"
+license = "Apache-2.0"
+kind = "app"
+bin = ["govc.exe"]
+
+[source.x64]
+url = "https://github.com/vmware/govmomi/releases/download/v0.56.2/govc_Windows_x86_64.zip"
+sha256 = "c9a050960da949317da230b0def5aa480a4138db96968d6919afd0c9a19f6b40"
+
+[source.arm64]
+url = "https://github.com/vmware/govmomi/releases/download/v0.56.2/govc_Windows_arm64.zip"
+sha256 = "ad285b036db3aadc8c902f33a7d563bde816fe000a2137fad912087a94d8c3b1"
+
+[autoupdate]
+checkver = { github = "vmware/govmomi" }
+url_template = { x64 = "https://github.com/vmware/govmomi/releases/download/v$version/govc_Windows_x86_64.zip", arm64 = "https://github.com/vmware/govmomi/releases/download/v$version/govc_Windows_arm64.zip" }

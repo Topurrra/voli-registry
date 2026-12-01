@@ -1,0 +1,20 @@
+name = "praat"
+version = "7.0.03"
+description = "The scientific analysis of speech in phonetics"
+homepage = "https://praat.org/"
+license = "GPL-2.0-or-later"
+kind = "app"
+bin = ["Praat.exe"]
+shortcuts = [{ target = "Praat.exe", name = "Praat" }]
+
+[source.x64]
+url = "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-x64v3.zip"
+sha256 = "393622c0e148a660f4dbc69ab7b44e7fa786c53d399c80486dc0f94c829fd657"
+
+[source.arm64]
+url = "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-arm64.zip"
+sha256 = "ad1be120271aa5235e067d82dac582a253593e1b28a5a7664645ec9186cbfb75"
+
+[autoupdate]
+checkver = { github = "praat/praat.github.io" }
+url_template = { x64 = "https://github.com/praat/praat.github.io/releases/download/v$version/praat$cleanVersion_win-x64v3.zip", arm64 = "https://github.com/praat/praat.github.io/releases/download/v$version/praat$cleanVersion_win-arm64.zip" }

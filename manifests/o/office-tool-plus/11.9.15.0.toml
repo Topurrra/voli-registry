@@ -1,0 +1,21 @@
+name = "office-tool-plus"
+version = "11.9.15.0"
+description = "A powerful and useful tool for Office deployments"
+homepage = "https://www.officetool.plus"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "Office Tool"
+bin = ["Office Tool Plus.Console.exe"]
+shortcuts = [{ target = "Office Tool Plus.exe", name = "Office Tool Plus" }]
+
+[source.x64]
+url = "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_v11.9.15.0_x64.zip"
+sha256 = "58a359104d99f39f001adeb7aec4c92f998250b3fc176c5fa3622f610b6ac19d"
+
+[source.arm64]
+url = "https://github.com/YerongAI/Office-Tool/releases/download/v11.9.15.0/Office_Tool_v11.9.15.0_arm64.zip"
+sha256 = "8a0db15bab5f742504611331c1da047433cbdb7a0a3bc902066f87cfb3af3631"
+
+[autoupdate]
+checkver = { github = "YerongAI/Office-Tool" }
+url_template = { x64 = "https://github.com/YerongAI/Office-Tool/releases/download/v$version/Office_Tool_v$version_x64.zip", arm64 = "https://github.com/YerongAI/Office-Tool/releases/download/v$version/Office_Tool_v$version_arm64.zip" }

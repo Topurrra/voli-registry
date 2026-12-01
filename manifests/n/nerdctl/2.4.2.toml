@@ -1,0 +1,15 @@
+name = "nerdctl"
+version = "2.4.2"
+description = "Docker-compatible CLI for containerd"
+homepage = "https://github.com/containerd/nerdctl"
+license = "Apache-2.0"
+kind = "app"
+bin = ["nerdctl.exe"]
+
+[source.x64]
+url = "https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-windows-amd64.tar.gz"
+sha256 = "03891a599848e819dee0f79f1adb6bd3022df737980df7ea5ffe0649fec9cd80"
+
+[autoupdate]
+checkver = { github = "containerd/nerdctl" }
+url_template = { x64 = "https://github.com/containerd/nerdctl/releases/download/v$version/nerdctl-$version-windows-amd64.tar.gz" }

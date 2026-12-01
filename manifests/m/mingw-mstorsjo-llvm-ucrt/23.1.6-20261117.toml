@@ -1,0 +1,22 @@
+name = "mingw-mstorsjo-llvm-ucrt"
+version = "23.1.6-20261117"
+description = "LLVM toolchain based on mingw-w64. (UCRT, mstorsjo build)"
+homepage = "https://github.com/mstorsjo/llvm-mingw/"
+license = "GPL-3.0-or-later,ZPL-2.1,Apache-2.0 WITH LLVM-exception,ISC"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-x86_64.zip"
+sha256 = "4d002e330a0f703625aa5ccbc37e96f8f824413e163bfc7336774aabd2c3a412"
+extract_dir = "llvm-mingw-20261117-ucrt-x86_64"
+
+[source.arm64]
+url = "https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-aarch64.zip"
+sha256 = "c7f56de1d7aca15196c19083a799205390397b8b87a825aec3485e1e4f3c2cdd"
+extract_dir = "llvm-mingw-20261117-ucrt-aarch64"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "mstorsjo/llvm-mingw" }

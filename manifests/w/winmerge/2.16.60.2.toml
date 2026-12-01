@@ -1,0 +1,21 @@
+name = "winmerge"
+version = "2.16.60.2"
+description = "Differencing and merging tool, that compares both folders and files, presenting differences in a visual text format that is easy to understand and handle."
+homepage = "https://winmerge.org"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "WinMerge"
+bin = ["WinMergeU.exe"]
+shortcuts = [{ target = "WinMergeU.exe", name = "WinMerge" }]
+
+[source.x64]
+url = "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-x64-exe.zip"
+sha256 = "efffb5e08fa0e4fa8035ea57dac811a2d23927063baa6e63998fa8b621b27934"
+
+[source.arm64]
+url = "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-ARM64-exe.zip"
+sha256 = "ae5b9b64d5cb32bc7cd4b092e94958e2f0d9e313f8ed3eb6dc4d34433099f8fe"
+
+[autoupdate]
+checkver = { github = "WinMerge/winmerge" }
+url_template = { x64 = "https://github.com/WinMerge/winmerge/releases/download/v$version/winmerge-$version-x64-exe.zip", arm64 = "https://github.com/WinMerge/winmerge/releases/download/v$version/winmerge-$version-ARM64-exe.zip" }

@@ -1,0 +1,21 @@
+name = "llvm"
+version = "23.1.6"
+description = "Collection of modular and reusable compiler and toolchain technologies."
+homepage = "https://www.llvm.org"
+license = "NCSA"
+kind = "app"
+extract_dir = "LLVM"
+
+[source.x64]
+url = "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/LLVM-23.1.6-win64.msi"
+sha256 = "81f7eb520ca698eb2d5cd8bc4b8f24f7add9ed66ed40a6f722a6e6f060737c00"
+kind = "installer-archive"
+
+[env]
+LIBCLANG_PATH = "{dir}\\bin"
+LLVM_LIB_DIR = "{dir}\\lib"
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "llvm/llvm-project" }
+url_template = { x64 = "https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/LLVM-$version-win64.msi" }

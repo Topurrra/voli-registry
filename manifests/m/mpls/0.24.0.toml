@@ -1,0 +1,19 @@
+name = "mpls"
+version = "0.24.0"
+description = "Markdown Preview Language Server"
+homepage = "https://github.com/mhersson/mpls"
+license = "Apache-2.0"
+kind = "app"
+bin = ["mpls.exe"]
+
+[source.x64]
+url = "https://github.com/mhersson/mpls/releases/download/v0.24.0/mpls_0.24.0_windows_amd64.zip"
+sha256 = "e87c80042b25772c6807e37ba26bc32c530967b98316a63bed01188e39b462f7"
+
+[source.arm64]
+url = "https://github.com/mhersson/mpls/releases/download/v0.24.0/mpls_0.24.0_windows_arm64.zip"
+sha256 = "ad640b52781f6b8cb19d6c46c8bb432a2672ebe599e0a6f68db17d4271fd4bb4"
+
+[autoupdate]
+checkver = { github = "mhersson/mpls" }
+url_template = { x64 = "https://github.com/mhersson/mpls/releases/download/v$version/mpls_$version_windows_amd64.zip", arm64 = "https://github.com/mhersson/mpls/releases/download/v$version/mpls_$version_windows_arm64.zip" }

@@ -1,0 +1,16 @@
+name = "jdupes"
+version = "1.31.3"
+description = "A powerful duplicate file finder"
+homepage = "https://codeberg.org/jbruchon/jdupes"
+license = "MIT"
+kind = "app"
+extract_dir = "jdupes-1.31.3-win64"
+bin = ["jdupes.exe"]
+
+[source.x64]
+url = "https://codeberg.org/jbruchon/jdupes/releases/download/v1.31.3/jdupes-1.31.3-win64.zip"
+sha256 = "2e57f2c11b45b87a0bc04ab1f346d3366a4525e79a1e8f0e0060eca5292d2ab0"
+
+[autoupdate]
+checkver = { url = "https://codeberg.org/api/v1/repos/jbruchon/jdupes/releases/latest", regex = "v([\\d.]+)" }
+url_template = { x64 = "https://codeberg.org/jbruchon/jdupes/releases/download/v$version/jdupes-$version-win64.zip" }

@@ -1,0 +1,18 @@
+name = "snaketail"
+version = "1.9.9"
+description = "A Windows tail utility for monitoring growing text log files."
+homepage = "http://snakenest.com/snaketail/"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "SnakeTail"
+bin = ["SnakeTail.exe"]
+shortcuts = [{ target = "SnakeTail.exe", name = "SnakeTail" }]
+
+[source.x64]
+url = "https://github.com/snakefoot/snaketail-net/releases/download/1.9.9/SnakeTail.v1.9.9.x64.msi"
+sha256 = "b5ca319d3de1fa428b2ea66856cce53b03cceb117fc834a81072aa2fbca35f0c"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "snakefoot/snaketail-net" }
+url_template = { x64 = "https://github.com/snakefoot/snaketail-net/releases/download/$version/SnakeTail.v$version.x64.msi" }

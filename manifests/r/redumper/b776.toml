@@ -1,0 +1,21 @@
+name = "redumper"
+version = "b776"
+description = "Command-line tool for creating accurate optical disc dumps."
+homepage = "https://github.com/superg/redumper"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["redumper.exe"]
+
+[source.x64]
+url = "https://github.com/superg/redumper/releases/download/b776/redumper-b776-windows-x64.zip"
+sha256 = "85734e9660e947f6888275ef337a40aec26a03b7d84ca4924b1d6627d18c8608"
+extract_dir = "redumper-b776-windows-x64\\bin"
+
+[source.arm64]
+url = "https://github.com/superg/redumper/releases/download/b776/redumper-b776-windows-arm64.zip"
+sha256 = "38003b7ef7ba7ab6ee1c968162a47a39b3e6b4cbf154578fdc6562197e20a951"
+extract_dir = "redumper-b776-windows-arm64\\bin"
+
+[autoupdate]
+checkver = { github = "superg/redumper" }
+url_template = { x64 = "https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x64.zip", arm64 = "https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-arm64.zip" }

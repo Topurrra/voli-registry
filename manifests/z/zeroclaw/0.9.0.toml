@@ -1,0 +1,15 @@
+name = "zeroclaw"
+version = "0.9.0"
+description = "Fast, small, and fully autonomous AI assistant infrastructure."
+homepage = "https://zeroclawlabs.ai"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["zeroclaw.exe"]
+
+[source.x64]
+url = "https://github.com/zeroclaw-labs/zeroclaw/releases/download/v0.9.0/zeroclaw-x86_64-pc-windows-msvc.zip"
+sha256 = "f81fd10b8663c22b3f7c66e622f5f7249a2404a6973c32a5bd7f4af86a2afd6d"
+
+[autoupdate]
+checkver = { github = "zeroclaw-labs/zeroclaw" }
+url_template = { x64 = "https://github.com/zeroclaw-labs/zeroclaw/releases/download/v$version/zeroclaw-x86_64-pc-windows-msvc.zip" }

@@ -1,0 +1,24 @@
+name = "googlechrome"
+version = "158.0.8127.108"
+description = "Fast, secure, and free web browser, built for the modern web."
+homepage = "https://www.google.com/chrome/"
+icon = "https://www.google.com/chrome/static/images/chrome-logo-m100.svg"
+license = "Freeware"
+kind = "app"
+extract_dir = "Chrome-bin"
+bin = [{ name = "chrome", path = "chrome.exe" }]
+shortcuts = [{ target = "chrome.exe", name = "Google Chrome" }]
+
+[source.x64]
+url = "https://dl.google.com/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe#/dl.7z"
+sha256 = "40f774f330cd4a5bb80bfb503219cecb3181016920d806da180786f44f9e7dfe"
+
+[source.arm64]
+url = "https://dl.google.com/release2/chrome/efcah4ytzudul7f7v65lwkokx4_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe#/dl.7z"
+sha256 = "a174171e376bfde16df8de8b38faab6184d2b54459c81d586498d21b8701b99d"
+
+[env]
+CHROME_EXECUTABLE = "{dir}\\chrome.exe"
+
+[autoupdate]
+checkver = { vendor = "google-chrome" }

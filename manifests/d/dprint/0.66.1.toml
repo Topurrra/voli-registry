@@ -1,0 +1,19 @@
+name = "dprint"
+version = "0.66.1"
+description = "Pluggable and configurable code formatting platform written in Rust."
+homepage = "https://dprint.dev"
+license = "MIT"
+kind = "app"
+bin = ["dprint.exe"]
+
+[source.x64]
+url = "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc.zip"
+sha256 = "366bfe1bf8f85c75ca91c5cb20e13394e0b4be8cbb87999258b3aa49f0ce7545"
+
+[source.arm64]
+url = "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-pc-windows-msvc.zip"
+sha256 = "c79cd2d8a9e4585af27d02bc3e8c5ef12346ba6b0af7ddc1cf9750fedf31d9fb"
+
+[autoupdate]
+checkver = { github = "dprint/dprint" }
+url_template = { x64 = "https://github.com/dprint/dprint/releases/download/$version/dprint-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/dprint/dprint/releases/download/$version/dprint-aarch64-pc-windows-msvc.zip" }

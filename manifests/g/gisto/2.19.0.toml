@@ -1,0 +1,17 @@
+name = "gisto"
+version = "2.19.0"
+description = "Cross-platform gist snippets management desktop application to share code snippets fast and easily"
+homepage = "https://gisto.org/"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles\\Gisto"
+shortcuts = [{ target = "Gisto.exe", name = "Gisto" }]
+
+[source.x64]
+url = "https://github.com/Gisto/Gisto/releases/download/v2.19.0/Gisto_2.19.0_x64_en-US.msi"
+sha256 = "b49b2558269f44e700183aa77f6044e325d96c0e7d34024775a80643b15f6462"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "Gisto/Gisto" }
+url_template = { x64 = "https://github.com/Gisto/Gisto/releases/download/v$version/Gisto_$version_x64_en-US.msi" }

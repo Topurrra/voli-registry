@@ -1,0 +1,36 @@
+name = "glow"
+version = "3.1.0"
+description = "Markdown reader for the terminal with a TUI and encrypted cloud stash"
+homepage = "https://github.com/charmbracelet/glow"
+license = "MIT"
+kind = "app"
+extract_dir = "glow_3.1.0_Windows_x86_64"
+bin = ["glow.exe"]
+
+[source.x64]
+url = "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip"
+sha256 = "343b25c1d1942b42713822a5fcfdfe39fba2eb9059e190729c5d45e0307990ff"
+
+[source.linux-x64]
+url = "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz"
+sha256 = "cd7d25a9dda31e658b543b22628838f84fb4752d531ddbef882c3ef8133096d7"
+extract_dir = "glow_3.1.0_Linux_x86_64"
+
+[source.linux-arm64]
+url = "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz"
+sha256 = "909b02376eafd60480e19b2549aded0ee7e5533c438aa0bdabafcb144bc16991"
+extract_dir = "glow_3.1.0_Linux_arm64"
+
+[source.macos-x64]
+url = "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_x86_64.tar.gz"
+sha256 = "a4e47dc3b017558d9da5b6c74908e6ccb535c13d979feaca1bfc93a1cccdde78"
+extract_dir = "glow_3.1.0_Darwin_x86_64"
+
+[source.macos-arm64]
+url = "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz"
+sha256 = "83b9436168493e5bf11b544f17282c1dee7ae68a0048e0d684813395145c9080"
+extract_dir = "glow_3.1.0_Darwin_arm64"
+
+[autoupdate]
+checkver = { github = "charmbracelet/glow" }
+url_template = { x64 = "https://github.com/charmbracelet/glow/releases/download/v$version/glow_$version_Windows_x86_64.zip" }

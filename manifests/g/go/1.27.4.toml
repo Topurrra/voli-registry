@@ -1,0 +1,20 @@
+name = "go"
+version = "1.27.4"
+description = "The Go programming language toolchain and standard library."
+homepage = "https://go.dev/"
+license = "BSD-3-Clause"
+kind = "app"
+extract_dir = "go"
+bin = ["bin\\go.exe", "bin\\gofmt.exe"]
+
+[source.x64]
+url = "https://go.dev/dl/go1.27.4.windows-amd64.zip"
+sha256 = "178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e"
+
+[source.arm64]
+url = "https://go.dev/dl/go1.27.4.windows-arm64.zip"
+sha256 = "9e7a72565792b8ab370b37ac9ac109799237abacb39ff2f541c438b963c0cc64"
+
+[autoupdate]
+checkver = { url = "https://go.dev/dl/?mode=json", regex = "go([\\d.]+)\\.windows-amd64\\.zip" }
+url_template = { x64 = "https://go.dev/dl/go$version.windows-amd64.zip", arm64 = "https://go.dev/dl/go$version.windows-arm64.zip" }

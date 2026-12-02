@@ -1,0 +1,19 @@
+name = "fabric-ai"
+version = "1.4.588"
+description = "An open-source framework for augmenting humans using AI."
+homepage = "https://danielmiessler.com/p/fabric-origin-story"
+license = "MIT"
+kind = "app"
+bin = ["fabric.exe"]
+
+[source.x64]
+url = "https://github.com/danielmiessler/Fabric/releases/download/v1.4.588/fabric_Windows_x86_64.zip"
+sha256 = "ca1ae8d5a30735ccc4c76493291662e3d4d77c447b37cec23253a746bd2700ef"
+
+[source.arm64]
+url = "https://github.com/danielmiessler/Fabric/releases/download/v1.4.588/fabric_Windows_arm64.zip"
+sha256 = "8a7ab33bab453b91a92b7d5a7d8be0cfab2af6cc7a11d00a8ccce7e96f898e20"
+
+[autoupdate]
+checkver = { github = "danielmiessler/Fabric" }
+url_template = { x64 = "https://github.com/danielmiessler/Fabric/releases/download/v$version/fabric_Windows_x86_64.zip", arm64 = "https://github.com/danielmiessler/Fabric/releases/download/v$version/fabric_Windows_arm64.zip" }

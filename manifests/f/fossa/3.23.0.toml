@@ -1,0 +1,15 @@
+name = "fossa"
+version = "3.23.0"
+description = "Dependency analysis tool. Supports license & vulnerability scanning. Language-agnostic; integrates with 20+ build systems."
+homepage = "https://fossa.com"
+license = "MPL-2.0"
+kind = "app"
+bin = ["fossa.exe"]
+
+[source.x64]
+url = "https://github.com/fossas/fossa-cli/releases/download/v3.23.0/fossa_3.23.0_windows_amd64.zip"
+sha256 = "4e96d59301a5c84eb05cd7540602bca4aca55b3422f29642335c0fd07b220a33"
+
+[autoupdate]
+checkver = { github = "fossas/fossa-cli" }
+url_template = { x64 = "https://github.com/fossas/fossa-cli/releases/download/v$version/fossa_$version_windows_amd64.zip" }

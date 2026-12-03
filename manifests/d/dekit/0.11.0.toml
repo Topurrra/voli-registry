@@ -1,0 +1,15 @@
+name = "dekit"
+version = "0.11.0"
+description = "Process manager for dev and prod."
+homepage = "https://dekit.run"
+license = "MIT"
+kind = "app"
+bin = ["dekit.exe"]
+
+[source.x64]
+url = "https://github.com/pvolok/dekit/releases/download/v0.11.0/dekit-x86_64-pc-windows-msvc.zip"
+sha256 = "ddaf8c8f5f6642701b4c4f733dde5586f1d5ca8f8d6000e69e31172a9fa37d9e"
+
+[autoupdate]
+checkver = { github = "pvolok/dekit" }
+url_template = { x64 = "https://github.com/pvolok/dekit/releases/download/v$version/dekit-x86_64-pc-windows-msvc.zip" }

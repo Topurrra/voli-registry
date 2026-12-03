@@ -1,0 +1,19 @@
+name = "dingtalk-workspace-cli"
+version = "1.0.71"
+description = "Officially CLI tool from DingTalk, designed for both human users and AI agent scenarios."
+homepage = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["dws.exe"]
+
+[source.x64]
+url = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.71/dws-windows-amd64.zip"
+sha256 = "8d9e0f00d7f58104bbf523bde55fa3517086b1396ce3412d4a6b86ddb895bd56"
+
+[source.arm64]
+url = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.71/dws-windows-arm64.zip"
+sha256 = "11b284aac2a97537afda6acc07a0e7335dfb60be48f21f000eefc8b5aa36671b"
+
+[autoupdate]
+checkver = { github = "DingTalk-Real-AI/dingtalk-workspace-cli" }
+url_template = { x64 = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v$version/dws-windows-amd64.zip", arm64 = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v$version/dws-windows-arm64.zip" }

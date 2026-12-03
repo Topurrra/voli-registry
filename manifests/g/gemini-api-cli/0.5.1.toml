@@ -1,0 +1,19 @@
+name = "gemini-api-cli"
+version = "0.5.1"
+description = "CLI for the Gemini API"
+homepage = "https://aistudio.google.com/docs/cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["gemini-api.exe"]
+
+[source.x64]
+url = "https://github.com/google-gemini/gemini-api-cli/releases/download/v0.5.1/gemini-api_Windows_x86_64.zip"
+sha256 = "14c4d05c9dc998583b26ff19a997644504c54ab92a6927937520b37dddc231eb"
+
+[source.arm64]
+url = "https://github.com/google-gemini/gemini-api-cli/releases/download/v0.5.1/gemini-api_Windows_arm64.zip"
+sha256 = "9e035b85d7437f661532814e153e9477e7dfc7beb493a78a2af7d3710048cf70"
+
+[autoupdate]
+checkver = { github = "google-gemini/gemini-api-cli" }
+url_template = { x64 = "https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_x86_64.zip", arm64 = "https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_arm64.zip" }

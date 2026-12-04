@@ -1,0 +1,15 @@
+name = "diff-pdf"
+version = "0.6.0"
+description = "A simple tool for visually comparing two PDF files."
+homepage = "https://vslavik.github.io/diff-pdf/"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["diff-pdf.exe"]
+
+[source.x64]
+url = "https://github.com/vslavik/diff-pdf/releases/download/v0.6.0/diff-pdf-win-0.6.0.zip"
+sha256 = "2c81a2c4d68775c794429a348374ef3db2d8503540bc564169f45c3bd3ef6de5"
+
+[autoupdate]
+checkver = { github = "vslavik/diff-pdf" }
+url_template = "https://github.com/vslavik/diff-pdf/releases/download/v$version/diff-pdf-win-$version.zip"

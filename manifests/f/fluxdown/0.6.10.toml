@@ -1,0 +1,20 @@
+name = "fluxdown"
+version = "0.6.10"
+description = "A Rust-powered download manager with HTTP, FTP, BitTorrent and HLS/DASH streaming support."
+homepage = "https://fluxdown.zerx.dev"
+license = "AGPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "flux_down.exe", name = "FluxDown" }]
+persist = ["portable_data"]
+
+[source.x64]
+url = "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-windows-x64-portable.zip"
+sha256 = "7aea01e0941972d9b68c25cdbd435329889ba3f1908f99ba71146457796e13aa"
+
+[source.arm64]
+url = "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-windows-arm64-portable.zip"
+sha256 = "fbb2afb20217d7056e3fdbead234897199d1ad2f871d97dc185468008fe6521e"
+
+[autoupdate]
+checkver = { github = "zerx-lab/FluxDown" }
+url_template = { x64 = "https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-x64-portable.zip", arm64 = "https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-arm64-portable.zip" }

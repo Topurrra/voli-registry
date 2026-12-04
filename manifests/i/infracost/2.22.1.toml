@@ -1,0 +1,19 @@
+name = "infracost"
+version = "2.22.1"
+description = "A CLI tool that estimates cloud costs from infrastructure as code such as Terraform, Terragrunt, and CloudFormation."
+homepage = "https://www.infracost.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["infracost.exe"]
+
+[source.x64]
+url = "https://github.com/infracost/cli/releases/download/v2.22.1/infracost-windows-amd64.zip"
+sha256 = "a7e19a4a0aa058a5418ff147c8bb87b65a44a2f2adf029e50d1b2581e53a43e0"
+
+[source.arm64]
+url = "https://github.com/infracost/cli/releases/download/v2.22.1/infracost-windows-arm64.zip"
+sha256 = "7603fb2c743432a69a25b010473cd2d00c930a2866ff97f7b67cdbf51a4cb65f"
+
+[autoupdate]
+checkver = { github = "infracost/cli" }
+url_template = { x64 = "https://github.com/infracost/cli/releases/download/v$version/infracost-windows-amd64.zip", arm64 = "https://github.com/infracost/cli/releases/download/v$version/infracost-windows-arm64.zip" }

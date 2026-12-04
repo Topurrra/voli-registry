@@ -1,0 +1,19 @@
+name = "doctl"
+version = "2.14.0"
+description = "A command line tool for DigitalOcean services"
+homepage = "https://docs.digitalocean.com/reference/doctl/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["doctl.exe"]
+
+[source.x64]
+url = "https://github.com/digitalocean/doctl/releases/download/v2.14.0/doctl-2.14.0-windows-amd64.zip"
+sha256 = "9212e61e53a09db60b620eeeaf6652e192f8b2daa6965a694251081ee247f30c"
+
+[source.arm64]
+url = "https://github.com/digitalocean/doctl/releases/download/v2.14.0/doctl-2.14.0-windows-arm64.zip"
+sha256 = "a156afcc8f2defee9d9a43dce6698bfb794ff285af096a1ee7961fbaa92af1d2"
+
+[autoupdate]
+checkver = { github = "digitalocean/doctl" }
+url_template = { x64 = "https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-amd64.zip", arm64 = "https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-arm64.zip" }

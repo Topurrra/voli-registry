@@ -1,0 +1,19 @@
+name = "hcloud"
+version = "1.72.1"
+description = "Command-line interface for Hetzner Cloud"
+homepage = "https://github.com/hetznercloud/cli"
+license = "MIT"
+kind = "app"
+bin = ["hcloud.exe"]
+
+[source.x64]
+url = "https://github.com/hetznercloud/cli/releases/download/v1.72.1/hcloud-windows-amd64.zip"
+sha256 = "6d8ab5474134b73fff705bdca1dff0da1a3c900f0dd6d5184a90ac64cc5549a6"
+
+[source.arm64]
+url = "https://github.com/hetznercloud/cli/releases/download/v1.72.1/hcloud-windows-arm64.zip"
+sha256 = "6f25a31ec69eb4d3d2e799c644bb4bfa699ba3b1d74f5d1cc7276dc115d48c46"
+
+[autoupdate]
+checkver = { github = "hetznercloud/cli" }
+url_template = { x64 = "https://github.com/hetznercloud/cli/releases/download/v$version/hcloud-windows-amd64.zip", arm64 = "https://github.com/hetznercloud/cli/releases/download/v$version/hcloud-windows-arm64.zip" }

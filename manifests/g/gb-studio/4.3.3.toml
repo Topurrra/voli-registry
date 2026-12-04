@@ -1,0 +1,16 @@
+name = "gb-studio"
+version = "4.3.3"
+description = "Free and easy to use retro adventure game creator for Game Boy."
+homepage = "https://www.gbstudio.dev"
+license = "MIT"
+kind = "app"
+extract_dir = "GB Studio-win32-x64"
+shortcuts = [{ target = "gb-studio.exe", name = "GB Studio" }]
+
+[source.x64]
+url = "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-windows-64bit-standalone.zip"
+sha256 = "222d1597f5d46f1a74062f3872bfd5d3085adcd4eed206eb91b9478c08319077"
+
+[autoupdate]
+checkver = { github = "chrismaltby/gb-studio" }
+url_template = { x64 = "https://github.com/chrismaltby/gb-studio/releases/download/v$version/gb-studio-windows-64bit-standalone.zip" }

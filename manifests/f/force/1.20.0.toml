@@ -1,0 +1,19 @@
+name = "force"
+version = "1.20.0"
+description = "Force.com CLI tool"
+homepage = "https://force-cli.herokuapp.com/"
+license = "MIT"
+kind = "app"
+bin = ["force.exe"]
+
+[source.x64]
+url = "https://github.com/ForceCLI/force/releases/download/v1.20.0/force_windows_amd64_v1.20.0.zip"
+sha256 = "d2623a8500e45502492f4a175d935640c72fdb6533588e574d9d10faa45bac51"
+
+[source.arm64]
+url = "https://github.com/ForceCLI/force/releases/download/v1.20.0/force_windows_arm64_v1.20.0.zip"
+sha256 = "8a0bf33f105099783ba5a74e150bddc00b2d84733ab93c7b50ce01f25d53838f"
+
+[autoupdate]
+checkver = { github = "ForceCLI/force" }
+url_template = { x64 = "https://github.com/ForceCLI/force/releases/download/v$version/force_windows_amd64_v$version.zip", arm64 = "https://github.com/ForceCLI/force/releases/download/v$version/force_windows_arm64_v$version.zip" }

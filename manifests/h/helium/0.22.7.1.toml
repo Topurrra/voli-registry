@@ -1,0 +1,21 @@
+name = "helium"
+version = "0.22.7.1"
+description = "The Chromium-based web browser made for people, with love. Best privacy by default, unbiased ad-blocking, no bloat and no noise."
+homepage = "https://helium.computer"
+license = "BSD-3-Clause, GPL-3.0-or-later"
+kind = "app"
+bin = [{ name = "helium", path = "chrome.exe", args = "--user-data-dir=\"$persist_dir\\User Data\"" }]
+persist = ["User Data"]
+
+[source.x64]
+url = "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_x64-windows.zip"
+sha256 = "3e78fd83315fd12c8e65ff6860eaf0af6e6e470ad045de15e79037f19145b449"
+extract_dir = "helium_0.15.1.1_x64-windows"
+
+[source.arm64]
+url = "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_arm64-windows.zip"
+sha256 = "60d94b5da9a1d702877a2dcd112055fa8b8b964ecc06b9855909a4d66976afaa"
+extract_dir = "helium_0.15.1.1_arm64-windows"
+
+[autoupdate]
+checkver = { github = "imputnet/helium-windows" }

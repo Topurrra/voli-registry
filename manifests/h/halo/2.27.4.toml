@@ -1,0 +1,15 @@
+name = "halo"
+version = "2.27.4"
+description = "A modern personal independent blog system."
+homepage = "https://halo.run"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["halo.jar"]
+
+[source.x64]
+url = "https://github.com/halo-dev/halo/releases/download/v2.27.4/halo-2.27.4.jar#/halo.jar"
+sha256 = "ee0f1284c3db27d09b7977035fb0a8b5c878aba46e1f901727c7ddcfd80a03dc"
+
+[autoupdate]
+checkver = { github = "halo-dev/halo" }
+url_template = "https://github.com/halo-dev/halo/releases/download/v$version/halo-$version.jar#/halo.jar"

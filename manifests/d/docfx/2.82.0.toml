@@ -1,0 +1,15 @@
+name = "docfx"
+version = "2.82.0"
+description = "A documentation generation tool for API reference and Markdown files"
+homepage = "https://dotnet.github.io/docfx/"
+license = "MIT"
+kind = "app"
+bin = ["docfx.exe"]
+
+[source.x64]
+url = "https://github.com/dotnet/docfx/releases/download/v2.82.0/docfx-win-x64-v2.82.0.zip"
+sha256 = "b960a978e46fd9ea3438cafc258cb979e6e0a5098d320140885a3ae021fee1c4"
+
+[autoupdate]
+checkver = { github = "dotnet/docfx" }
+url_template = "https://github.com/dotnet/docfx/releases/download/v$version/docfx-win-x64-v$version.zip"

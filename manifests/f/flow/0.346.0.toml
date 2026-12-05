@@ -1,0 +1,16 @@
+name = "flow"
+version = "0.346.0"
+description = "A static type checker for JavaScript code"
+homepage = "https://flow.org/"
+license = "MIT"
+kind = "app"
+extract_dir = "flow"
+bin = ["flow.exe"]
+
+[source.x64]
+url = "https://github.com/meta/flow/releases/download/v0.346.0/flow-win64-v0.346.0.zip"
+sha256 = "bb9a969b31dff408bfe93bc88e64849080f22e3d9e450cd5e7caf4bd5996fd63"
+
+[autoupdate]
+checkver = { github = "meta/flow" }
+url_template = { x64 = "https://github.com/meta/flow/releases/download/v$version/flow-win64-v$version.zip" }

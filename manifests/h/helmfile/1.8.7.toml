@@ -1,0 +1,19 @@
+name = "helmfile"
+version = "1.8.7"
+description = "Command line interface to deploy Kubernetes Helm Charts."
+homepage = "https://helmfile.readthedocs.io"
+license = "MIT"
+kind = "app"
+bin = ["helmfile.exe"]
+
+[source.x64]
+url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_amd64.tar.gz"
+sha256 = "d828af1d5ab46a34a2d7712837584d1032e53022fdda8acd99a86b43761a2f0a"
+
+[source.arm64]
+url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_arm64.tar.gz"
+sha256 = "41c77cf20bf32e077cfcd89de23d928be77965a196154238c60985d77c1a70e6"
+
+[autoupdate]
+checkver = { github = "helmfile/helmfile" }
+url_template = { x64 = "https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_amd64.tar.gz", arm64 = "https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_arm64.tar.gz" }

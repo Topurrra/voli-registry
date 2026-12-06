@@ -1,0 +1,19 @@
+name = "goreleaser"
+version = "2.20.5"
+description = "Release automation tool for Go projects."
+homepage = "https://goreleaser.com"
+license = "MIT"
+kind = "app"
+bin = ["goreleaser.exe"]
+
+[source.x64]
+url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Windows_x86_64.zip"
+sha256 = "0fc5d2d9b4d4fb28c624a6f3b046b56c452506338ba2db5f616ce839994c9fb8"
+
+[source.arm64]
+url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Windows_arm64.zip"
+sha256 = "1eb6085e219f7fdc48d92e887f6c28d84eb12bd72371f804aead89f49378bdc0"
+
+[autoupdate]
+checkver = { github = "goreleaser/goreleaser" }
+url_template = { x64 = "https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_x86_64.zip", arm64 = "https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_arm64.zip" }

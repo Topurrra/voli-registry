@@ -1,0 +1,24 @@
+name = "herdr-app"
+version = "0.1.20"
+description = "Desktop app for terminals and coding agents."
+homepage = "https://herdr.dev"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "herdr-app"
+bin = ["herdr-app.exe"]
+shortcuts = [{ target = "herdr-app.exe", name = "Herdr" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://releases.herdr.dev/app/0.1.20/herdr-app-windows-x86_64.tar.gz"
+sha256 = "f6c44134449aba6faa3c50e06abd109535eaf62af48bc5b9e96565a88aa93327"
+
+[env]
+HERDR_APP_HOME = "{dir}\\data"
+
+[depends]
+herdr-core = "*"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://releases.herdr.dev/app/latest.json\"}"
+url_template = { x64 = "https://releases.herdr.dev/app/$version/herdr-app-windows-x86_64.tar.gz" }

@@ -1,0 +1,21 @@
+name = "lima"
+version = "2.3.1"
+description = "Linux virtual machines, with a focus on running containers."
+homepage = "https://lima-vm.io"
+license = "Apache-2.0"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip"
+sha256 = "bb57e0ef6951796ffa0e49adf5309877d9325f9ad4a02bf585737653fdf5529f"
+
+[source.arm64]
+url = "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip"
+sha256 = "3c7c9c27c3a7464b2a97df1862a40fec7d8c7eec51ef6f61eafe22306059b01d"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "lima-vm/lima" }
+url_template = { x64 = "https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-AMD64.zip", arm64 = "https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-ARM64.zip" }

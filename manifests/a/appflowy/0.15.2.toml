@@ -1,0 +1,16 @@
+name = "appflowy"
+version = "0.15.2"
+description = "An open-source alternative to Notion. You are in charge of your data and customizations."
+homepage = "https://www.appflowy.io/"
+license = "AGPL-3.0"
+kind = "app"
+extract_dir = "AppFlowy"
+shortcuts = [{ target = "AppFlowy.exe", name = "AppFlowy" }]
+
+[source.x64]
+url = "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.zip"
+sha256 = "451db0f05d635972f0fef78bf44e83c69104a9da177ad38401eeb4ec9ae19309"
+
+[autoupdate]
+checkver = { github = "AppFlowy-IO/AppFlowy" }
+url_template = { x64 = "https://github.com/AppFlowy-IO/AppFlowy/releases/download/$version/AppFlowy-$version-windows-x86_64.zip" }

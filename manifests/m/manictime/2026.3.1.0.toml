@@ -1,0 +1,16 @@
+name = "manictime"
+version = "2026.3.1.0"
+description = "A time tracking software"
+homepage = "https://www.manictime.com"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "ManicTimeClient.exe", name = "ManicTime" }]
+persist = ["Data"]
+
+[source.x64]
+url = "https://cdn.manictime.com/setup/v2026_3_1_0/manictime-portable-2026.3.1.0-win-x64.zip"
+sha256 = "b6c4095a1e5c3f101e19b9e0a0f73fc4128b8ba66d703360818ee6070afa0f01"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"http://services.manictime.com/Versions/GetLatestVersionNumber\"}"
+url_template = { x64 = "https://cdn.manictime.com/setup/v$underscoreVersion/manictime-portable-$version-win-x64.zip" }

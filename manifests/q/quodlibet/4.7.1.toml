@@ -14,5 +14,5 @@ url = "https://github.com/quodlibet/quodlibet/releases/download/release-4.7.1/qu
 sha256 = "a12e2026af4e109ef324ff352ded21e1900db65573917087b1d8737aaaadb77f"
 
 [autoupdate]
-checkver = { github = "quodlibet/quodlibet" }
+checkver = "{\"github\":\"https://api.github.com/repos/quodlibet/quodlibet/releases/latest\",\"regex\":\"^release-([\\\\d.]+)$\"}"
 url_template = "https://github.com/quodlibet/quodlibet/releases/download/release-$version/quodlibet-$version-portable.exe#/dl.7z"

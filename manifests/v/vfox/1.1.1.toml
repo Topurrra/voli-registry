@@ -1,0 +1,21 @@
+name = "vfox"
+version = "1.1.1"
+description = "Manage multiple SDK versions with a single CLI tool, extendable via plugins"
+homepage = "https://vfox.dev/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["vfox.exe"]
+
+[source.x64]
+url = "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_windows_x86_64.zip"
+sha256 = "1066032b873911e01b43cb7c2b67b1941f146662267cb7d1442ce6dac34e9b77"
+extract_dir = "vfox_1.1.1_windows_x86_64"
+
+[source.arm64]
+url = "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_windows_aarch64.zip"
+sha256 = "0704483f541ca8576320f9cd7d771007c9dff33c0e815b9aa5ad6b9f8e65cb8a"
+extract_dir = "vfox_1.1.1_windows_aarch64"
+
+[autoupdate]
+checkver = { github = "version-fox/vfox" }
+url_template = { x64 = "https://github.com/version-fox/vfox/releases/download/v$version/vfox_$version_windows_x86_64.zip", arm64 = "https://github.com/version-fox/vfox/releases/download/v$version/vfox_$version_windows_aarch64.zip" }

@@ -1,0 +1,16 @@
+name = "lrzsz"
+version = "0.13.1"
+description = "Tools for zmodem/xmodem/ymodem file transfer"
+homepage = "https://ohse.de/uwe/software/lrzsz.html"
+license = "GPL-2.0"
+kind = "app"
+extract_dir = "lrzsz_0.13.1_windows_x86_64"
+bin = ["rz.exe", "sz.exe"]
+
+[source.x64]
+url = "https://github.com/trzsz/lrzsz/releases/download/v0.13.1/lrzsz_0.13.1_windows_x86_64.zip"
+sha256 = "a662b410992e937f1074f822575d63a88a54230edbecb4ff7d0d23c1f4f4ec19"
+
+[autoupdate]
+checkver = { github = "trzsz/lrzsz" }
+url_template = { x64 = "https://github.com/trzsz/lrzsz/releases/download/v$version/lrzsz_$version_windows_x86_64.zip" }

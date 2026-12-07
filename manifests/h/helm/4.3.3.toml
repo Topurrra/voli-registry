@@ -1,0 +1,21 @@
+name = "helm"
+version = "4.3.3"
+description = "The package manager for Kubernetes."
+homepage = "https://helm.sh"
+license = "Apache-2.0"
+kind = "app"
+bin = ["helm.exe"]
+
+[source.x64]
+url = "https://get.helm.sh/helm-v4.3.3-windows-amd64.zip"
+sha256 = "ba71dfd72058f833fdbda342c8679afe934e5685b453c8adb5eea32ed56b8d18"
+extract_dir = "windows-amd64"
+
+[source.arm64]
+url = "https://get.helm.sh/helm-v4.3.3-windows-arm64.zip"
+sha256 = "1ceedde39647d3ea2a06d1d2af3ef0e9133834400948339243c0032fb6b0a074"
+extract_dir = "windows-arm64"
+
+[autoupdate]
+checkver = { github = "helm/helm" }
+url_template = { x64 = "https://get.helm.sh/helm-v$version-windows-amd64.zip", arm64 = "https://get.helm.sh/helm-v$version-windows-arm64.zip" }

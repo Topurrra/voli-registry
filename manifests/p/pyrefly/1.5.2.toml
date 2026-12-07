@@ -1,0 +1,19 @@
+name = "pyrefly"
+version = "1.5.2"
+description = "A fast type checker and language server for Python."
+homepage = "https://pyrefly.org"
+license = "MIT"
+kind = "app"
+bin = ["pyrefly.exe"]
+
+[source.x64]
+url = "https://github.com/pyrefly-org/pyrefly/releases/download/1.5.2/pyrefly-windows-x86_64.zip"
+sha256 = "89a8816de74b3743d179b6ee903647a889de282484d418aa9775d5814fd1f47c"
+
+[source.arm64]
+url = "https://github.com/pyrefly-org/pyrefly/releases/download/1.5.2/pyrefly-windows-arm64.zip"
+sha256 = "7ae3076278bab6022329f2ead19ae3d37d2fe0b1a59d5295c0e427bb5bbcd47f"
+
+[autoupdate]
+checkver = { github = "pyrefly-org/pyrefly" }
+url_template = { x64 = "https://github.com/pyrefly-org/pyrefly/releases/download/$version/pyrefly-windows-x86_64.zip", arm64 = "https://github.com/pyrefly-org/pyrefly/releases/download/$version/pyrefly-windows-arm64.zip" }

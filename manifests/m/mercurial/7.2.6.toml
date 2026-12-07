@@ -1,0 +1,16 @@
+name = "mercurial"
+version = "7.2.6"
+description = "Fast, lightweight, distributed source control management system designed for easy and efficient handling of very large distributed projects."
+homepage = "https://www.mercurial-scm.org/"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["hg.exe"]
+
+[source.x64]
+url = "https://www.mercurial-scm.org/release/windows/Mercurial-7.2.6-x64.exe"
+sha256 = "c4238314635544209cf0190e9c73674adca29f9769b8669c2fcf7b83feac1a2d"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://www.mercurial-scm.org/release/windows/latest.dat", regex = "Mercurial-([\\w.]+)-x" }
+url_template = { x64 = "https://www.mercurial-scm.org/release/windows/Mercurial-$version-x64.exe" }

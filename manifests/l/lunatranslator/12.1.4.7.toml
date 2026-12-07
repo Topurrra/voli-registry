@@ -1,0 +1,17 @@
+name = "lunatranslator"
+version = "12.1.4.7"
+description = "Visual Novel translation tool, with HOOK / OCR / clipboard support"
+homepage = "https://github.com/HIllya51/LunaTranslator"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "LunaTranslator_x64"
+shortcuts = [{ target = "LunaTranslator.exe", name = "LunaTranslator" }, { target = "LunaTranslator_admin.exe", name = "LunaTranslator (admin)" }, { target = "LunaTranslator_debug.bat", name = "LunaTranslator (debug)" }]
+persist = ["cache", "userconfig", "translation_record"]
+
+[source.x64]
+url = "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.7/LunaTranslator_x64.zip"
+sha256 = "817bf4f7fbf7cb149f5c684a780383e4c068cb189dbe9b8b2b393ab45c6f9fcb"
+
+[autoupdate]
+checkver = { github = "HIllya51/LunaTranslator" }
+url_template = { x64 = "https://github.com/HIllya51/LunaTranslator/releases/download/v$version/LunaTranslator_x64.zip" }

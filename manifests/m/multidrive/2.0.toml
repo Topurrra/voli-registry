@@ -1,0 +1,17 @@
+name = "multidrive"
+version = "2.0"
+description = "Free disk backup, clone, and wipe utility with CLI support"
+homepage = "https://multidrive.io"
+license = "Freeware"
+kind = "app"
+extract_dir = "MultiDrive"
+bin = ["mdcli.exe"]
+shortcuts = [{ target = "MultiDrive.exe", name = "MultiDrive" }]
+
+[source.x64]
+url = "https://github.com/atola-technology/multidrive/releases/download/v2.0/MultiDrive_2.0.zip"
+sha256 = "f43a68ad11e11f94cd75953c6a51446c1b7cb2190e39c5dc16b9f152a0216831"
+
+[autoupdate]
+checkver = { github = "atola-technology/multidrive" }
+url_template = { x64 = "https://github.com/atola-technology/multidrive/releases/download/v$version/MultiDrive_$majorVersion.$minorVersion.zip" }

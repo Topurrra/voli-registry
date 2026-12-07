@@ -12,5 +12,5 @@ url = "https://github.com/veusz/veusz/releases/download/veusz-4.2.1/veusz-4.2.1-
 sha256 = "af649eb57e61855b3f9067a5ba3bda4873316dd28111b30136d093313b87b0bf"
 
 [autoupdate]
-checkver = { github = "veusz/veusz" }
+checkver = "{\"github\":\"https://api.github.com/repos/veusz/veusz/releases/latest\",\"jsonpath\":\"$.tag_name\",\"regex\":\"^veusz-([\\\\d.]+)$\"}"
 url_template = { x64 = "https://github.com/veusz/veusz/releases/download/veusz-$version/veusz-$version-windows-x64.zip" }

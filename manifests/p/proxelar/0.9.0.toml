@@ -1,0 +1,15 @@
+name = "proxelar"
+version = "0.9.0"
+description = "Scriptable local traffic workbench (MITM proxy) to inspect, intercept, replay, and rewrite HTTP/HTTPS and WebSocket traffic."
+homepage = "https://github.com/emanuele-em/proxelar"
+license = "MIT"
+kind = "app"
+bin = ["proxelar.exe"]
+
+[source.x64]
+url = "https://github.com/emanuele-em/proxelar/releases/download/v0.9.0/proxelar-v0.9.0-x86_64-pc-windows-msvc.zip"
+sha256 = "ddd70875098497094107d7c8d519e7ca1cb0c54cb5417f9b8784b4e7179e39b7"
+
+[autoupdate]
+checkver = { github = "emanuele-em/proxelar" }
+url_template = { x64 = "https://github.com/emanuele-em/proxelar/releases/download/v$version/proxelar-v$version-x86_64-pc-windows-msvc.zip" }

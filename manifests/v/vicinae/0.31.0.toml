@@ -1,0 +1,16 @@
+name = "vicinae"
+version = "0.31.0"
+description = "A focused launcher for your desktop."
+homepage = "https://vicinae.com"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["bin/vicinae.exe"]
+shortcuts = [{ target = "bin/vicinae-server.exe", name = "Vicinae" }]
+
+[source.x64]
+url = "https://github.com/vicinaehq/vicinae/releases/download/v0.31.0/vicinae-x64-portable.zip"
+sha256 = "b8f77e663e40ec297b785f15ab7c897479f4d3da6e800ee29b9a7f4fcdba70ba"
+
+[autoupdate]
+checkver = { github = "vicinaehq/vicinae" }
+url_template = { x64 = "https://github.com/vicinaehq/vicinae/releases/download/v$version/vicinae-x64-portable.zip" }

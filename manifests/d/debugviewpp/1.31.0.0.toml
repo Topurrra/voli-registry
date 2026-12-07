@@ -1,0 +1,16 @@
+name = "debugviewpp"
+version = "1.31.0.0"
+description = "Collect, view and filter application logs."
+homepage = "https://github.com/CobaltFusion/DebugViewPP"
+license = "BSL-1.0"
+kind = "app"
+bin = ["Debugviewpp.exe", "DebugViewConsole.exe"]
+shortcuts = [{ target = "Debugviewpp.exe", name = "Debugview++" }]
+
+[source.x64]
+url = "https://github.com/CobaltFusion/DebugViewPP/releases/download/1.31.0.0/debugviewpp-v1.31.0.0.zip"
+sha256 = "bc34ab2846f3afde62fb90a34bc3906e5435e8dc4b526ad71f43e2ffe396aa22"
+
+[autoupdate]
+checkver = { github = "CobaltFusion/DebugViewPP" }
+url_template = { x64 = "https://github.com/CobaltFusion/DebugViewPP/releases/download/$matchTag/debugviewpp-v$version.zip" }

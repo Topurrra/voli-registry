@@ -1,0 +1,18 @@
+name = "tortoisehg"
+version = "7.2.6"
+description = "TortoiseHg. A set of graphical tools and a shell extension for the Mercurial distributed revision control system."
+homepage = "https://tortoisehg.bitbucket.io/"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "PFiles\\TortoiseHg"
+bin = ["thg.exe", "thgw.exe", "hg.exe", "Pageant.exe", "TortoiseHgOverlayServer.exe", "lib\\kdiff3.exe", "lib\\TortoisePlink.exe"]
+shortcuts = [{ target = "thg.exe", name = "Thg, TortoiseHg's GUI tools for Mercurial SCM (Hg)" }, { target = "thgw.exe", name = "TortoiseHg Workbench" }, { target = "hg.exe", name = "Mercurial Distributed SCM" }, { target = "Pageant.exe", name = "Pageant is a PuTTY authentication agent" }, { target = "TortoiseHgOverlayServer.exe", name = "Service which gives us icons on the version-controlled files or folders" }, { target = "lib\\kdiff3.exe", name = "Tool for Comparison and Merge of Files and Directories" }, { target = "lib\\TortoisePlink.exe", name = "Command-line connection utility (based on PuTTY Plink)" }]
+
+[source.x64]
+url = "https://www.mercurial-scm.org/release/tortoisehg/windows/tortoisehg-7.2.6-x64.msi"
+sha256 = "487092066e73e5899c8595792fe8ef1f7deacd5da618adc646a5edefb9e89444"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://www.mercurial-scm.org/release/tortoisehg/windows/", regex = "tortoisehg-([\\d.]+)-x[468]{2}\\.msi" }
+url_template = { x64 = "https://www.mercurial-scm.org/release/tortoisehg/windows/tortoisehg-$version-x64.msi" }

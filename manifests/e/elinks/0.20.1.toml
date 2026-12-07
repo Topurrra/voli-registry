@@ -1,0 +1,18 @@
+name = "elinks"
+version = "0.20.1"
+description = "Fork of elinks. ELinks is an advanced and well-established feature-rich text mode web (HTTP/FTP/..) browser."
+homepage = "https://github.com/rkd77/elinks"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "opt\\elinks"
+
+[source.x64]
+url = "https://github.com/rkd77/elinks/releases/download/v0.20.1/elinks-0.20.1b-win64.tar.xz"
+sha256 = "cb8a10e1f3726d6f1ff88e824522c2d10a1ee0a36d8479cd430c505ec64187a9"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "rkd77/elinks" }
+url_template = { x64 = "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$version-win64.tar.xz" }

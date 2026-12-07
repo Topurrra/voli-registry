@@ -1,0 +1,23 @@
+name = "vectorcraft"
+version = "0.25.3"
+description = "Vector illustration; an open-source, clean-room reimplementation of Adobe Illustrator, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/vectorcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["vectorcraft-cli.exe"]
+shortcuts = [{ target = "vectorcraft.exe", name = "VectorCraft" }]
+persist = ["VectorCraftData"]
+
+[source.x64]
+url = "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64-portable.zip"
+sha256 = "50eb9d6138d41836ed98fd36b428a51e3784a0ff9c4e25ef96089d14064eb8f2"
+extract_dir = "vectorcraft-0.25.3-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-arm64-portable.zip"
+sha256 = "7357a0157b207eb2c805c8ab8096e3c60b9f6fa99b3dd960f1de620bc1ada34c"
+extract_dir = "vectorcraft-0.25.3-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/vectorcraft" }
+url_template = { x64 = "https://github.com/storytold/vectorcraft/releases/download/v$version/vectorcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/vectorcraft/releases/download/v$version/vectorcraft-$version-windows-arm64-portable.zip" }

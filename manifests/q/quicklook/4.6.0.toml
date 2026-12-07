@@ -1,0 +1,17 @@
+name = "quicklook"
+version = "4.6.0"
+description = "Bring macOS 'Quick Look' feature to Windows"
+homepage = "https://github.com/QL-Win/QuickLook"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["QuickLook.exe"]
+shortcuts = [{ target = "QuickLook.exe", name = "QuickLook" }]
+persist = ["UserData"]
+
+[source.x64]
+url = "https://github.com/QL-Win/QuickLook/releases/download/4.6.0/QuickLook-4.6.0.zip"
+sha256 = "a0f6cf0bb06252ae6dd499dedd0939e68751b9ff9e38399d78b08a530cd6f975"
+
+[autoupdate]
+checkver = { github = "QL-Win/QuickLook" }
+url_template = "https://github.com/QL-Win/QuickLook/releases/download/$version/QuickLook-$version.zip"

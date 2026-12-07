@@ -1,0 +1,15 @@
+name = "agent-desktop"
+version = "1.4.0"
+description = "Computer use CLI for AI agents."
+homepage = "https://agent-browser.dev/desktop"
+license = "Apache-2.0"
+kind = "app"
+bin = ["agent-desktop.exe"]
+
+[source.x64]
+url = "https://github.com/vercel-labs/agent-desktop/releases/download/v1.4.0/agent-desktop-v1.4.0-x86_64-pc-windows-msvc.tar.gz"
+sha256 = "d06458d3780ff3e39816940d863e3e81cb3b5150ce35d9da482b36f0f832dcad"
+
+[autoupdate]
+checkver = { github = "vercel-labs/agent-desktop" }
+url_template = { x64 = "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-v$version-x86_64-pc-windows-msvc.tar.gz" }

@@ -1,0 +1,21 @@
+name = "llvm-arm64"
+version = "23.1.7"
+description = "Collection of modular and reusable compiler and toolchain technologies. (arm64/aarch64 only)"
+homepage = "https://www.llvm.org"
+license = "NCSA"
+kind = "app"
+extract_dir = "LLVM"
+
+[source.arm64]
+url = "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-woa64.msi"
+sha256 = "27bc304f1e9244c48c057f97170a7414e6b620bd5d7b9cdcfb137836d554f325"
+kind = "installer-archive"
+
+[env]
+LIBCLANG_PATH = "{dir}\\bin"
+LLVM_LIB_DIR = "{dir}\\lib"
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "llvm/llvm-project" }
+url_template = { arm64 = "https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/LLVM-$version-woa64.msi" }

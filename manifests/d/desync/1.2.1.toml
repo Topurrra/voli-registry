@@ -1,0 +1,19 @@
+name = "desync"
+version = "1.2.1"
+description = "A Go library and CLI tool that re-implements casync features for content-addressed binary distribution."
+homepage = "https://github.com/folbricht/desync"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["desync.exe"]
+
+[source.x64]
+url = "https://github.com/folbricht/desync/releases/download/v1.2.1/desync_1.2.1_windows_amd64.zip"
+sha256 = "7df45ded51c1efed4c1327b34682f636598e43473d931f7b81a38e91c12e0dc3"
+
+[source.arm64]
+url = "https://github.com/folbricht/desync/releases/download/v1.2.1/desync_1.2.1_windows_arm64.zip"
+sha256 = "8b81753856f3107359f58b9da3acaec411d9c41523a8ff57fe25e8f55a7f6e59"
+
+[autoupdate]
+checkver = { github = "folbricht/desync" }
+url_template = { x64 = "https://github.com/folbricht/desync/releases/download/v$version/desync_$version_windows_amd64.zip", arm64 = "https://github.com/folbricht/desync/releases/download/v$version/desync_$version_windows_arm64.zip" }

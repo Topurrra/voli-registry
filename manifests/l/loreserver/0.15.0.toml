@@ -1,0 +1,15 @@
+name = "loreserver"
+version = "0.15.0"
+description = "The server for Lore, an open source version control system designed for unprecedented scalability of both data and teams; it provides the centralized service that hosts Lore repositories."
+homepage = "https://lore.org"
+license = "MIT"
+kind = "app"
+bin = ["loreserver.exe"]
+
+[source.x64]
+url = "https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-x86_64-pc-windows-msvc.zip"
+sha256 = "2021939df2f8538ff776ae90c8204e1576ec4eca7bf873f41bf2bf9262126eb7"
+
+[autoupdate]
+checkver = { github = "EpicGames/lore" }
+url_template = { x64 = "https://github.com/EpicGames/lore/releases/download/v$version/loreserver-v$version-x86_64-pc-windows-msvc.zip" }

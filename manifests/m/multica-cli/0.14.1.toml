@@ -1,0 +1,19 @@
+name = "multica-cli"
+version = "0.14.1"
+description = "Project management for human + agent teams (CLI)"
+homepage = "https://multica.ai"
+license = "Apache-2.0"
+kind = "app"
+bin = ["multica.exe"]
+
+[source.x64]
+url = "https://github.com/multica-ai/multica/releases/download/v0.14.1/multica-cli-0.14.1-windows-amd64.zip"
+sha256 = "3980ca2acd37cf446b02231854eed3db2f9bf3310c3f5b91a6f9634f6e369763"
+
+[source.arm64]
+url = "https://github.com/multica-ai/multica/releases/download/v0.14.1/multica-cli-0.14.1-windows-arm64.zip"
+sha256 = "ef0078d4caee31f7375fcb462134c7d25fc6800832b187d875e4869a39e6006b"
+
+[autoupdate]
+checkver = { github = "multica-ai/multica" }
+url_template = { x64 = "https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-amd64.zip", arm64 = "https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-arm64.zip" }

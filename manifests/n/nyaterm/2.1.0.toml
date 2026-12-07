@@ -1,0 +1,21 @@
+name = "nyaterm"
+version = "2.1.0"
+description = "A modern remote terminal workspace"
+homepage = "https://nyaterm.app"
+license = "MIT"
+kind = "app"
+extract_dir = "NyaTerm-portable"
+shortcuts = [{ target = "NyaTerm.exe", name = "NyaTerm" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/nyakang/nyaterm/releases/download/v2.1.0/NyaTerm_2.1.0_windows_x64_portable.zip"
+sha256 = "033589f747a091b30a97e81d6ee292c0d1cc2754ca9dc181944e49d11462e40a"
+
+[source.arm64]
+url = "https://github.com/nyakang/nyaterm/releases/download/v2.1.0/NyaTerm_2.1.0_windows_arm64_portable.zip"
+sha256 = "2b5e0ba82bbfcf7e1470c6935af590817b7b92ccf0175dc38b2d8232a5c6afa8"
+
+[autoupdate]
+checkver = { github = "nyakang/nyaterm" }
+url_template = { x64 = "https://github.com/nyakang/nyaterm/releases/download/v$version/NyaTerm_$version_windows_x64_portable.zip", arm64 = "https://github.com/nyakang/nyaterm/releases/download/v$version/NyaTerm_$version_windows_arm64_portable.zip" }

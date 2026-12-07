@@ -1,0 +1,15 @@
+name = "sq"
+version = "0.56.0"
+description = "A command line tool that provides jq-style access to structured data sources."
+homepage = "https://sq.io"
+license = "MIT"
+kind = "app"
+bin = ["sq.exe"]
+
+[source.x64]
+url = "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq-0.56.0-windows-amd64.zip"
+sha256 = "344250d6224d72599b3a8cd3c25c04136822ba5ea2bf1f9608525f03ee9f07db"
+
+[autoupdate]
+checkver = { github = "neilotoole/sq" }
+url_template = { x64 = "https://github.com/neilotoole/sq/releases/download/v$version/sq-$version-windows-amd64.zip" }

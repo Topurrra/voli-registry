@@ -1,0 +1,19 @@
+name = "parlay"
+version = "0.11.1"
+description = "Enrich SBOMs with data from third party services."
+homepage = "https://github.com/snyk/parlay"
+license = "Apache-2.0"
+kind = "app"
+bin = ["parlay.exe"]
+
+[source.x64]
+url = "https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_x86_64.zip"
+sha256 = "adeace26f347d54054ddb95859aab0d35869f6c9809504b5d966b36dd7c817b2"
+
+[source.arm64]
+url = "https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_arm64.zip"
+sha256 = "578abe59579b8e1443649a07501adf51273d6b7f90c5bb61e8a067d5c5c12f4f"
+
+[autoupdate]
+checkver = { github = "snyk/parlay" }
+url_template = { x64 = "https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_x86_64.zip", arm64 = "https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_arm64.zip" }

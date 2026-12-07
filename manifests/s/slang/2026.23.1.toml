@@ -1,0 +1,19 @@
+name = "slang"
+version = "2026.23.1"
+description = "A new language and compiler for shader development."
+homepage = "https://shader-slang.com/"
+license = "MIT"
+kind = "app"
+bin = ["bin/slangc.exe", "bin/slangd.exe"]
+
+[source.x64]
+url = "https://github.com/shader-slang/slang/releases/download/v2026.23.1/slang-2026.23.1-windows-x86_64.zip"
+sha256 = "88957ecbd51e0c45f6eab1c884138dc8a8f77a7f6b8963c9f01931a12e2eca43"
+
+[source.arm64]
+url = "https://github.com/shader-slang/slang/releases/download/v2026.23.1/slang-2026.23.1-windows-aarch64.zip"
+sha256 = "4107778886d39bea591dcb11cb74a2cb9ad85416fd76511489fa1c4d7b359c6a"
+
+[autoupdate]
+checkver = { github = "shader-slang/slang" }
+url_template = { x64 = "https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-x86_64.zip", arm64 = "https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-aarch64.zip" }

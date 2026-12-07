@@ -1,0 +1,17 @@
+name = "notepad--"
+version = "3.9.3"
+description = "A cross-platform text editor aiming to replace Notepad++."
+homepage = "https://github.com/cxasm/notepad--"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "Notepad--v3.9.3-win10-portable"
+bin = ["Notepad--.exe"]
+shortcuts = [{ target = "Notepad--.exe", name = "Notepad--" }]
+
+[source.x64]
+url = "https://github.com/cxasm/notepad--/releases/download/notepad-v3.9.3/Notepad--v3.9.3-win10-portable.zip"
+sha256 = "d4d40d691499582af426153e1ec5891547fe73a722b69fa00ef8f0429fe702df"
+
+[autoupdate]
+checkver = { github = "cxasm/notepad--" }
+url_template = { x64 = "https://github.com/cxasm/notepad--/releases/download/notepad-v$version/Notepad--v$matchShort-win10-portable.zip" }

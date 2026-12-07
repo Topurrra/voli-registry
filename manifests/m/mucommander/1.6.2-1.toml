@@ -13,5 +13,5 @@ url = "https://github.com/mucommander/mucommander/releases/download/1.6.2-1/muco
 sha256 = "e6769537bbb56cc52c1289ebef2e3d051912bb8b10691d320f28b945f15819a4"
 
 [autoupdate]
-checkver = { github = "mucommander/mucommander" }
+checkver = "{\"github\":\"https://api.github.com/repos/mucommander/mucommander/releases/latest\",\"regex\":\"^([\\\\d.-]+)$\"}"
 url_template = { x64 = "https://github.com/mucommander/mucommander/releases/download/$version/mucommander-$version-portable-x86_64.zip" }

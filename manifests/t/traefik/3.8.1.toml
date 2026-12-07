@@ -1,0 +1,19 @@
+name = "traefik"
+version = "3.8.1"
+description = "HTTP reverse proxy and load balancer"
+homepage = "https://traefik.io/"
+license = "MIT"
+kind = "app"
+bin = ["traefik.exe"]
+
+[source.x64]
+url = "https://github.com/traefik/traefik/releases/download/v3.8.1/traefik_v3.8.1_windows_amd64.zip"
+sha256 = "1ea0741f51318b2848af5b83711d025342d180ac3f9400a1a3dcce44a750b818"
+
+[source.arm64]
+url = "https://github.com/traefik/traefik/releases/download/v3.8.1/traefik_v3.8.1_windows_arm64.zip"
+sha256 = "ba5b1dca8decc488234ae537b05632b1afe0450bbcd5a246c998b2a3ae991010"
+
+[autoupdate]
+checkver = { github = "traefik/traefik" }
+url_template = { x64 = "https://github.com/traefik/traefik/releases/download/v$version/traefik_v$version_windows_amd64.zip", arm64 = "https://github.com/traefik/traefik/releases/download/v$version/traefik_v$version_windows_arm64.zip" }

@@ -1,0 +1,21 @@
+name = "minisign"
+version = "2.0.0"
+description = "A dead simple tool to sign files and verify signatures"
+homepage = "https://jedisct1.github.io/minisign/"
+license = "ISC"
+kind = "app"
+bin = ["minisign.exe"]
+
+[source.x64]
+url = "https://github.com/jedisct1/minisign/releases/download/2.0.0/minisign-2.0.0-win64.zip"
+sha256 = "36853768a2b621f8b8366837563e16cdab8425ee94dafd921acb9f364774442a"
+extract_dir = "minisign-win64/x86_64"
+
+[source.arm64]
+url = "https://github.com/jedisct1/minisign/releases/download/2.0.0/minisign-2.0.0-win64.zip"
+sha256 = "36853768a2b621f8b8366837563e16cdab8425ee94dafd921acb9f364774442a"
+extract_dir = "minisign-win64/aarch64"
+
+[autoupdate]
+checkver = { github = "jedisct1/minisign" }
+url_template = { x64 = "https://github.com/jedisct1/minisign/releases/download/$version/minisign-$version-win64.zip", arm64 = "https://github.com/jedisct1/minisign/releases/download/$version/minisign-$version-win64.zip" }

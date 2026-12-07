@@ -11,7 +11,3 @@ shortcuts = [{ target = "processing.exe", name = "Processing" }]
 [source.x64]
 url = "https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-windows64.zip"
 sha256 = "e7a3f924bc265e926e63e1ea771d1379448b58c2d0671b0f8ddadef1aa6eda0e"
-
-[autoupdate]
-checkver = { github = "processing/processing" }
-url_template = { x64 = "https://github.com/processing/processing/releases/download/processing-$matchRev-$version/processing-$version-windows64.zip" }

@@ -1,0 +1,19 @@
+name = "tgrep"
+version = "1.3.0"
+description = "Trigram-indexed grep with a client/server architecture for fast regex search in large codebases locally"
+homepage = "https://github.com/microsoft/tgrep"
+license = "MIT"
+kind = "app"
+bin = ["tgrep.exe"]
+
+[source.x64]
+url = "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-x86_64-pc-windows-msvc.zip"
+sha256 = "0befae89d8bd6d126601214bf723e2210cac21eb87cc8d9f771979e193e190c0"
+
+[source.arm64]
+url = "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-aarch64-pc-windows-msvc.zip"
+sha256 = "91c8566e12c317822fd0cb2b181997069644e70a3c337d9bac004eef9710565a"
+
+[autoupdate]
+checkver = { github = "microsoft/tgrep" }
+url_template = { x64 = "https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-aarch64-pc-windows-msvc.zip" }

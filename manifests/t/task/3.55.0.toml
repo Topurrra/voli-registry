@@ -1,0 +1,19 @@
+name = "task"
+version = "3.55.0"
+description = "A task runner / simpler Make alternative written in Go"
+homepage = "https://taskfile.dev/"
+license = "MIT"
+kind = "app"
+bin = ["task.exe"]
+
+[source.x64]
+url = "https://github.com/go-task/task/releases/download/v3.55.0/task_windows_amd64.zip"
+sha256 = "f2f584bb9707daddd351c60e95f18ccee0d9215e95153364a09d78a08a9e5a4c"
+
+[source.arm64]
+url = "https://github.com/go-task/task/releases/download/v3.55.0/task_windows_arm64.zip"
+sha256 = "ff3c3a8b317c83b44f170a2fedf0eca9968320298b65d256d86c42c061149fa7"
+
+[autoupdate]
+checkver = { github = "go-task/task" }
+url_template = { x64 = "https://github.com/go-task/task/releases/download/v$version/task_windows_amd64.zip", arm64 = "https://github.com/go-task/task/releases/download/v$version/task_windows_arm64.zip" }

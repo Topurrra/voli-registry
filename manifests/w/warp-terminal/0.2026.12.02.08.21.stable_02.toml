@@ -1,0 +1,21 @@
+name = "warp-terminal"
+version = "0.2026.12.02.08.21.stable_02"
+description = "Modern, Rust-based terminal with AI built in so you and your team can build great software, faster."
+homepage = "https://www.warp.dev/"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "warp.exe", name = "Warp" }]
+
+[source.x64]
+url = "https://releases.warp.dev/stable/v0.2026.12.02.08.21.stable_02/WarpSetup.exe"
+sha256 = "f8bd792e3661857d66f83643b454edca8b816836922bdcc471929eb6c946da36"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://releases.warp.dev/stable/v0.2026.12.02.08.21.stable_02/WarpSetup-arm64.exe"
+sha256 = "2e31454b6700e4e47bb7bf18ee52edabc50d15233a31106b6721878f23872635"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"regex\":\"/v([\\\\d.]+stable_\\\\d+)\",\"script\":\"[System.Net.HttpWebRequest]::Create('https://app.warp.dev/download?package=exe_x86_64').GetResponse().ResponseUri.AbsoluteUri\"}"
+url_template = { x64 = "https://releases.warp.dev/stable/v$version/WarpSetup.exe", arm64 = "https://releases.warp.dev/stable/v$version/WarpSetup-arm64.exe" }

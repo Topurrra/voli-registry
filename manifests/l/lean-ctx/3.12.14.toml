@@ -1,0 +1,15 @@
+name = "lean-ctx"
+version = "3.12.14"
+description = "Context intelligence layer for AI agents."
+homepage = "https://leanctx.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["lean-ctx.exe"]
+
+[source.x64]
+url = "https://github.com/yvgude/lean-ctx/releases/download/v3.12.14/lean-ctx-x86_64-pc-windows-msvc.zip"
+sha256 = "257bcfc092a5ed22e82d4156d44939ca7fd772edea32cf70fae8d3f414027390"
+
+[autoupdate]
+checkver = { github = "yvgude/lean-ctx" }
+url_template = { x64 = "https://github.com/yvgude/lean-ctx/releases/download/v$version/lean-ctx-x86_64-pc-windows-msvc.zip" }

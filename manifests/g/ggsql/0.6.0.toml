@@ -1,0 +1,17 @@
+name = "ggsql"
+version = "0.6.0"
+description = "A SQL extension for declarative data visualization based on the Grammar of Graphics."
+homepage = "https://ggsql.org"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles\\ggsql"
+bin = ["ggsql.exe", "ggsql-jupyter.exe"]
+
+[source.x64]
+url = "https://github.com/posit-dev/ggsql/releases/download/v0.6.0/ggsql_0.6.0_x64_en-US.msi"
+sha256 = "3a8801c557d92875f2669dad116fa1f898e118fd291e3665dce204a019327978"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "posit-dev/ggsql" }
+url_template = { x64 = "https://github.com/posit-dev/ggsql/releases/download/v$version/ggsql_$version_x64_en-US.msi" }

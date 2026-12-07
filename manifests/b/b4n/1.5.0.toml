@@ -1,0 +1,19 @@
+name = "b4n"
+version = "1.5.0"
+description = "Lightweight and fast terminal UI application for browsing Kubernetes clusters and their resources."
+homepage = "https://github.com/fioletoven/b4n"
+license = "MIT"
+kind = "app"
+bin = ["b4n.exe"]
+
+[source.x64]
+url = "https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-windows.zip"
+sha256 = "fdd2375eb9e1f6eaa61ff920233a11e17e864f7157cfc7cee5a9c72dd91f4e35"
+
+[source.arm64]
+url = "https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-windows.zip"
+sha256 = "b910c0ccc8787ce0b2e04fbc8bb075ebae8835db61cbe663520c6259a59c0c91"
+
+[autoupdate]
+checkver = { github = "fioletoven/b4n" }
+url_template = { x64 = "https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-x86_64-windows.zip", arm64 = "https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-aarch64-windows.zip" }

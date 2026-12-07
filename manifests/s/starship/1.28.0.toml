@@ -1,0 +1,37 @@
+name = "starship"
+version = "1.28.0"
+description = "The minimal, blazing fast, and extremely customizable prompt for any shell!"
+homepage = "https://starship.rs"
+license = "ISC"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip"
+sha256 = "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227"
+
+[source.arm64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-pc-windows-msvc.zip"
+sha256 = "79d95a4bc7158974e014000c5eaf9e8ec8b0d8747f412e75490c563d8bc5eb27"
+
+[source.linux-x64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04"
+
+[source.linux-arm64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499"
+
+[source.macos-x64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-apple-darwin.tar.gz"
+sha256 = "bd4eca9c15938f848002e8c87b33d5a6eb15d4126e20049482bbd1186623a55c"
+
+[source.macos-arm64]
+url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz"
+sha256 = "216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e"
+
+[env]
+PATH = "{dir}"
+
+[autoupdate]
+checkver = { github = "starship/starship" }
+url_template = { x64 = "https://github.com/starship/starship/releases/download/v$version/starship-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/starship/starship/releases/download/v$version/starship-aarch64-pc-windows-msvc.zip" }

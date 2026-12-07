@@ -1,0 +1,16 @@
+name = "v"
+version = "0.5.3"
+description = "The V programming language"
+homepage = "https://vlang.io"
+license = "MIT"
+kind = "app"
+extract_dir = "v"
+bin = ["v.exe"]
+
+[source.x64]
+url = "https://github.com/vlang/v/releases/download/0.5.3/v_windows.zip"
+sha256 = "a77196c097ca6a720c4d03bb46fc398429afc2dc05a25bf597972f9ff41d7274"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/vlang/v/releases?per_page=100\",\"jsonpath\":\"$..tag_name\",\"regex\":\"([\\\\d.]+)\"}"
+url_template = { x64 = "https://github.com/vlang/v/releases/download/$version/v_windows.zip" }

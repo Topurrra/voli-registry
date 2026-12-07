@@ -11,5 +11,5 @@ url = "https://github.com/notion-enhancer/notion-repackaged/releases/download/v2
 sha256 = "22fb539c65caf2fbbaa201ac8ce983e6bf7c4af7e05ea706302c7c4c1947165e"
 
 [autoupdate]
-checkver = { github = "notion-enhancer/notion-repackaged" }
+checkver = "{\"github\":\"https://api.github.com/repos/notion-enhancer/notion-repackaged/releases/latest\",\"regex\":\"^v([\\\\d.-]+)$\"}"
 url_template = { x64 = "https://github.com/notion-enhancer/notion-repackaged/releases/download/v$version/Notion-Enhanced-$version-win.zip" }

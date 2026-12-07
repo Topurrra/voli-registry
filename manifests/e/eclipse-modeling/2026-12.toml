@@ -1,0 +1,15 @@
+name = "eclipse-modeling"
+version = "2026-12"
+description = "Eclipse Modeling Tools"
+homepage = "https://www.eclipse.org"
+license = "EPL-1.0"
+kind = "app"
+extract_dir = "eclipse"
+shortcuts = [{ target = "eclipse.exe", name = "Eclipse Modeling Tools" }]
+
+[source.x64]
+url = "http://download.eclipse.org/technology/epp/downloads/release/2026-12/R/eclipse-modeling-2026-12-R-win32-x86_64.zip"
+sha512 = "0ff744cafdd99f1fe69ea2e5fd0f860bf8b1e852bc4c8de292556f45bb464215e7f5961b9f3069029491f915b3f83a0eb7c5ca55abc4273ab32fd3ed130e2b4c"
+
+[autoupdate]
+checkver = { url = "https://download.eclipse.org/technology/epp/downloads/release/release.xml", regex = "([\\d-]+)" }

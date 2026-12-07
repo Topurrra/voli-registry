@@ -1,0 +1,20 @@
+name = "vipsdisp"
+version = "4.2.1"
+description = "Tiny libvips / gtk+4 image viewer"
+homepage = "https://github.com/libvips/vipsdisp"
+license = "MIT"
+kind = "app"
+bin = ["bin\\vipsdisp.exe"]
+shortcuts = [{ target = "bin\\vipsdisp.exe", name = "vipsdisp" }]
+
+[source.x64]
+url = "https://github.com/libvips/vipsdisp/releases/download/v4.2.1/vipsdisp-x64-4.2.1.zip"
+sha256 = "a497a6683ca11f129f5d01ebb56b971f981f2b1261a4dcb6fc2f2cc2b2cbf587"
+
+[source.arm64]
+url = "https://github.com/libvips/vipsdisp/releases/download/v4.2.1/vipsdisp-arm64-4.2.1.zip"
+sha256 = "efd4cd2ee55d9df0b59d246908e00f2bf4994bbcbe72b9484d3b11bf5319a412"
+
+[autoupdate]
+checkver = { github = "libvips/vipsdisp" }
+url_template = { x64 = "https://github.com/libvips/vipsdisp/releases/download/v$version/vipsdisp-x64-$matchFileversion.zip", arm64 = "https://github.com/libvips/vipsdisp/releases/download/v$version/vipsdisp-arm64-$matchFileversion.zip" }

@@ -1,0 +1,24 @@
+name = "nodejs"
+version = "26.14.0"
+description = "An asynchronous event driven JavaScript runtime designed to build scalable network applications."
+homepage = "https://nodejs.org"
+license = "MIT"
+kind = "app"
+persist = ["bin", "cache"]
+
+[source.x64]
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.7z"
+sha256 = "2c8acf149cd489df11cd6ca9c85cc27a3e2ed18a89d839ca4779a0fa7f35bf0d"
+extract_dir = "node-v26.14.0-win-x64"
+
+[source.arm64]
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-arm64.7z"
+sha256 = "e200f433dc9b75c61d6abb55b1d3389d720082cd9b46dcdad7b764829293add9"
+extract_dir = "node-v26.14.0-win-arm64"
+
+[env]
+PATH = "{dir}\\bin;{dir}"
+
+[autoupdate]
+checkver = { url = "https://nodejs.org/dist/index.json", regex = "\"v(\\d+(?:\\.\\d+)+)\"" }
+url_template = { x64 = "https://nodejs.org/dist/v$version/node-v$version-win-x64.7z", arm64 = "https://nodejs.org/dist/v$version/node-v$version-win-arm64.7z" }

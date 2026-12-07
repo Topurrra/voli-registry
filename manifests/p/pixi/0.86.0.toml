@@ -1,0 +1,19 @@
+name = "pixi"
+version = "0.86.0"
+description = "Package management made easy"
+homepage = "https://pixi.sh"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["pixi.exe"]
+
+[source.x64]
+url = "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.zip"
+sha256 = "55da369cbc62518294ac73b182edf7f80ac55d9742e87a90ea6166572d61770c"
+
+[source.arm64]
+url = "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.zip"
+sha256 = "0c8547dc7f25fab94e755a0f61274d620a8f93f6bf208636d65310a136bdcd40"
+
+[autoupdate]
+checkver = { github = "prefix-dev/pixi" }
+url_template = { x64 = "https://github.com/prefix-dev/pixi/releases/download/v$version/pixi-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/prefix-dev/pixi/releases/download/v$version/pixi-aarch64-pc-windows-msvc.zip" }

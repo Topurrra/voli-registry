@@ -1,0 +1,19 @@
+name = "databricks-cli"
+version = "1.30.0"
+description = "CLI for interacting with the Databricks platform."
+homepage = "https://docs.databricks.com/aws/en/dev-tools/cli"
+license = "Proprietary"
+kind = "app"
+bin = ["databricks.exe"]
+
+[source.x64]
+url = "https://github.com/databricks/cli/releases/download/v1.30.0/databricks_cli_1.30.0_windows_amd64.zip"
+sha256 = "c0f6611d641d794f5aa542f67f6058b3d77a45b187a63ba7e46100fe4c980938"
+
+[source.arm64]
+url = "https://github.com/databricks/cli/releases/download/v1.30.0/databricks_cli_1.30.0_windows_arm64.zip"
+sha256 = "95aa50cf6ba75884dd6e8fe27e2822f7f0eceaf4d0a313af2d720939c87f66f5"
+
+[autoupdate]
+checkver = { url = "https://github.com/databricks/cli/releases/latest", regex = "/tree/(?:v|V)([\\d.]+)" }
+url_template = { x64 = "https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_amd64.zip", arm64 = "https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_arm64.zip" }

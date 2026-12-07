@@ -1,0 +1,16 @@
+name = "zeebe"
+version = "8.10.13"
+description = "Distributed Workflow Engine for Microservices Orchestration"
+homepage = "https://camunda.com/products/cloud/workflow-engine/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "camunda-zeebe-8.10.13"
+bin = [{ name = "zeebe-broker", path = "bin\\broker.bat" }, { name = "zeebe-gateway", path = "bin\\gateway.bat" }]
+
+[source.x64]
+url = "https://github.com/camunda/camunda/releases/download/8.10.13/camunda-zeebe-8.10.13.zip"
+sha256 = "ba1c4be48fe110f3cd082a3a4a6598e3db281f0b8689f7c5cc53205fc6cd06f1"
+
+[autoupdate]
+checkver = { github = "camunda/camunda" }
+url_template = { x64 = "https://github.com/camunda/camunda/releases/download/$version/camunda-zeebe-$version.zip" }

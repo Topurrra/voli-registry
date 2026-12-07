@@ -1,0 +1,17 @@
+name = "archisteamfarm"
+version = "7.0.0.11"
+description = "C# Farming Steam cards from multiple accounts simultaneously."
+homepage = "https://github.com/JustArchiNET/ArchiSteamFarm"
+license = "Apache-2.0"
+kind = "app"
+bin = ["ArchiSteamFarm.exe"]
+shortcuts = [{ target = "ArchiSteamFarm.exe", name = "ArchiSteamFarm" }]
+persist = ["config", "plugins"]
+
+[source.x64]
+url = "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.0.11/ASF-win-x64.zip"
+sha256 = "2b418e5d595aa2b5dc158cec25e83479938195f7b775a928bcdcec25f2f8cbb7"
+
+[autoupdate]
+checkver = { github = "JustArchiNET/ArchiSteamFarm" }
+url_template = { x64 = "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/$version/ASF-win-x64.zip" }

@@ -1,0 +1,16 @@
+name = "codiff"
+version = "1.23.0"
+description = "A fast local diff viewer."
+homepage = "https://github.com/nkzw-tech/codiff"
+license = "MIT"
+kind = "app"
+bin = ["codiff.exe"]
+shortcuts = [{ target = "codiff.exe", name = "Codiff" }]
+
+[source.x64]
+url = "https://github.com/nkzw-tech/codiff/releases/download/v1.23.0/Codiff-win32-x64-1.23.0.zip"
+sha256 = "7633cf0120f455fd3f8e7a0354fbbaecf2a306c8c157fb8ff4015563444bb1fb"
+
+[autoupdate]
+checkver = { github = "nkzw-tech/codiff" }
+url_template = { x64 = "https://github.com/nkzw-tech/codiff/releases/download/v$version/Codiff-win32-x64-$version.zip" }

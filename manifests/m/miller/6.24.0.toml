@@ -1,0 +1,21 @@
+name = "miller"
+version = "6.24.0"
+description = "Like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally-indexed."
+homepage = "https://miller.readthedocs.io"
+license = "BSD-2-Clause"
+kind = "app"
+bin = ["mlr.exe"]
+
+[source.x64]
+url = "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip"
+sha256 = "c3f4bfc178b0263dc4cdb4d7da1cf605a16e0ee29b4b0efbce4f459101e5d189"
+extract_dir = "miller-6.24.0-windows-amd64"
+
+[source.arm64]
+url = "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-arm64.zip"
+sha256 = "73b141883a936a9b8981e6c0fe5c7713c90bea343078968ca8d8af730897bcc2"
+extract_dir = "miller-6.24.0-windows-arm64"
+
+[autoupdate]
+checkver = { github = "johnkerl/miller" }
+url_template = { x64 = "https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-amd64.zip", arm64 = "https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-arm64.zip" }

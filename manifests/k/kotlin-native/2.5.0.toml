@@ -1,0 +1,19 @@
+name = "kotlin-native"
+version = "2.5.0"
+description = "An LLVM backend for the Kotlin compiler, runtime implementation, and native code generation facility using the LLVM toolchain for native binaries runnable without a virtual machine."
+homepage = "https://kotlinlang.org"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "kotlin-native-prebuilt-windows-x86_64-2.5.0"
+bin = ["bin\\cinterop.bat", "bin\\klib.bat", "bin\\konanc.bat", "bin\\generate-platform.bat", "bin\\kotlinc-native.bat", "bin\\run_konan.bat"]
+
+[source.x64]
+url = "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip"
+sha256 = "d1634541e7ec7f11db597f89c63f5cd7ef06a530626a58c41536bc18a2dfc7af"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/JetBrains/kotlin/releases/latest\",\"jsonpath\":\"$..browser_download_url\",\"regex\":\"windows-x86_64-([\\\\w.\\\\-]+)\\\\.zip\"}"
+url_template = { x64 = "https://github.com/JetBrains/kotlin/releases/download/v$matchHead/kotlin-native-prebuilt-windows-x86_64-$version.zip" }

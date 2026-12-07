@@ -1,0 +1,16 @@
+name = "proxybridge"
+version = "4.4.0"
+description = "A Proxifier alternative to redirect any TCP and UDP traffic to HTTP/SOCKS5 proxy."
+homepage = "https://interceptsuite.com"
+license = "MIT"
+kind = "app"
+bin = [{ name = "ProxyBridge", path = "ProxyBridge_CLI.exe" }]
+shortcuts = [{ target = "ProxyBridge.exe", name = "Proxy Bridge" }]
+
+[source.x64]
+url = "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.4.0_Windows/ProxyBridge-Setup-4.4.0.exe#/dl.7z"
+sha256 = "9215b580de4e98e8d28c88273137aa642cda05a23eab5ff9fa7c3cf500d24a5a"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/InterceptSuite/ProxyBridge/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].assets[?(@.name =~ /\\\\.exe$/i)].browser_download_url\",\"regex\":\"(?i)download/v(?<tag>[^/]+)/ProxyBridge-Setup-(?<version>[\\\\d.]+)\\\\.exe\"}"
+url_template = { x64 = "https://github.com/InterceptSuite/ProxyBridge/releases/download/v$matchTag/ProxyBridge-Setup-$version.exe#/dl.7z" }

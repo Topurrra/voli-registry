@@ -1,0 +1,20 @@
+name = "binaryen"
+version = "134.a"
+description = "Compiler infrastructure and toolchain library for WebAssembly"
+homepage = "https://github.com/WebAssembly/binaryen"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "binaryen-version_134.a"
+bin = ["bin\\wasm2js.exe", "bin\\wasm-as.exe", "bin\\wasm-ctor-eval.exe", "bin\\wasm-dis.exe", "bin\\wasm-emscripten-finalize.exe", "bin\\wasm-metadce.exe", "bin\\wasm-opt.exe", "bin\\wasm-reduce.exe", "bin\\wasm-shell.exe", "bin\\wasm-split.exe", "bin\\wasm-merge.exe"]
+
+[source.x64]
+url = "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-windows.tar.gz"
+sha256 = "ef0abc38c2ff255e767709ee8796597bfb728f3eb5715eed9041b6398ac7ed16"
+
+[source.arm64]
+url = "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-arm64-windows.tar.gz"
+sha256 = "f623aa770cf721a94c1894ba1f856585551a3187425151ffbefd4faea9e0d5f1"
+
+[autoupdate]
+checkver = { github = "WebAssembly/binaryen" }
+url_template = { x64 = "https://github.com/WebAssembly/binaryen/releases/download/version_$version/binaryen-version_$version-x86_64-windows.tar.gz", arm64 = "https://github.com/WebAssembly/binaryen/releases/download/version_$version/binaryen-version_$version-arm64-windows.tar.gz" }

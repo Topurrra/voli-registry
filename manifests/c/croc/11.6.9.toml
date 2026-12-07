@@ -1,0 +1,35 @@
+name = "croc"
+version = "11.6.9"
+description = "Easily and securely send things from one computer to another."
+homepage = "https://schollz.com/software/croc6"
+license = "MIT"
+kind = "app"
+bin = ["croc.exe"]
+
+[source.x64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Windows-64bit.zip"
+sha256 = "cfa73df2037df4649190737febd60613321e1dc3186d01ce403f61f00afe11e3"
+
+[source.arm64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Windows-ARM64.zip"
+sha256 = "b195c9718f28bee2cde1902744a13ca39bdde14d3bf553873e5446fa16fc32fe"
+
+[source.linux-x64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Linux-64bit.tar.gz"
+sha256 = "a494d3efacb33cf4f80144f6cba8d60a6e97301a333206195ced2eeccf8bb3a4"
+
+[source.linux-arm64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Linux-ARM64.tar.gz"
+sha256 = "1ec8cb663340aebf61cbf2bc761b04561ac269fe5dc54f1fb9aabcdfb26dc336"
+
+[source.macos-x64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_macOS-64bit.tar.gz"
+sha256 = "7de01d705aae80b9698ef5cd3531221b3564ee35d5b80be435b636b1dfc6f90d"
+
+[source.macos-arm64]
+url = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_macOS-ARM64.tar.gz"
+sha256 = "ddbdec3883a27af4a788b3b54aef0f134347e4ecfad0a8792a9f4973c9625839"
+
+[autoupdate]
+checkver = { github = "schollz/croc" }
+url_template = { x64 = "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_Windows-64bit.zip", arm64 = "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_Windows-ARM64.zip" }

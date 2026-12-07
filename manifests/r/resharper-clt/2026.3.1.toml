@@ -1,0 +1,15 @@
+name = "resharper-clt"
+version = "2026.3.1"
+description = "A standalone command line tools to run ReSharper inspections outside of Visual Studio."
+homepage = "https://www.jetbrains.com/resharper/download/index.html#section=resharper-clt"
+license = "Freeware"
+kind = "app"
+bin = ["cleanupcode.exe", "inspectcode.exe"]
+
+[source.x64]
+url = "https://download.jetbrains.com/resharper/dotUltimate.2026.3.1/JetBrains.ReSharper.CommandLineTools.2026.3.1.zip"
+sha256 = "1ea8a98373f59f971f56871a9160b85273d8799084824de2ebf5880f86b5a7f3"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.RSCLT.[0].version\",\"url\":\"https://data.services.jetbrains.com/products/releases?code=RSCLT&latest=true&type=release\"}"
+url_template = "https://download.jetbrains.com/resharper/dotUltimate.$version/JetBrains.ReSharper.CommandLineTools.$version.zip"

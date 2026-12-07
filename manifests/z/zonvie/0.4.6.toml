@@ -1,0 +1,20 @@
+name = "zonvie"
+version = "0.4.6"
+description = "A fast, feature-rich Neovim GUI built with Zig."
+homepage = "https://github.com/akiyosi/zonvie"
+license = "MIT"
+kind = "app"
+bin = ["zonvie.exe"]
+shortcuts = [{ target = "zonvie.exe", name = "Zonvie" }]
+
+[source.x64]
+url = "https://github.com/akiyosi/zonvie/releases/download/v0.4.6/zonvie-v0.4.6-windows-x64.zip"
+sha256 = "128612eedd8baf1d98e35a37cb71775123578f4f6bb23f617aac6f5578d89076"
+
+[source.arm64]
+url = "https://github.com/akiyosi/zonvie/releases/download/v0.4.6/zonvie-v0.4.6-windows-arm64.zip"
+sha256 = "e4f03119f75c4bd2ea7dc214d1a160f95312a8447232383f899dc0dbc72b59ad"
+
+[autoupdate]
+checkver = { github = "akiyosi/zonvie" }
+url_template = { x64 = "https://github.com/akiyosi/zonvie/releases/download/v$version/zonvie-v$version-windows-x64.zip", arm64 = "https://github.com/akiyosi/zonvie/releases/download/v$version/zonvie-v$version-windows-arm64.zip" }

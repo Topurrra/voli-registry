@@ -1,0 +1,22 @@
+name = "firefoxpwa"
+version = "2.21.0"
+description = "A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox (native component)"
+homepage = "https://pwasforfirefox.filips.si/"
+license = "MPL-2.0"
+kind = "app"
+extract_dir = "PFiles64\\FirefoxPWA"
+bin = ["firefoxpwa.exe"]
+
+[source.x64]
+url = "https://github.com/filips123/PWAsForFirefox/releases/download/v2.21.0/firefoxpwa-2.21.0-x86_64.msi"
+sha256 = "a2d1054beb9767dbd50cedd4f8bd801ff60c1d03153c6071c00022f316ac8219"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/filips123/PWAsForFirefox/releases/download/v2.21.0/firefoxpwa-2.21.0-aarch64.msi"
+sha256 = "1e14b5f9bc7b954859bdba85cbbff1f9a722149ca53a4c2032c0b8190b27f164"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "filips123/PWAsForFirefox" }
+url_template = { x64 = "https://github.com/filips123/PWAsForFirefox/releases/download/v$version/firefoxpwa-$version-x86_64.msi", arm64 = "https://github.com/filips123/PWAsForFirefox/releases/download/v$version/firefoxpwa-$version-aarch64.msi" }

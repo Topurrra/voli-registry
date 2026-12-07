@@ -1,0 +1,16 @@
+name = "qucs-s"
+version = "26.2.0"
+description = "A circuit simulation program with Qt-based GUI"
+homepage = "https://ra3xdh.github.io/"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["bin\\qucs-s.exe"]
+shortcuts = [{ target = "bin\\qucs-s.exe", name = "Qucs-S" }]
+
+[source.x64]
+url = "https://github.com/ra3xdh/qucs_s/releases/download/26.2.0/Qucs-S-26.2.0-win64.zip"
+sha256 = "f86044be4a99b0f3d216cd6df91fdb4943ce3adcc67127275cda60cffaa16479"
+
+[autoupdate]
+checkver = { github = "ra3xdh/qucs_s" }
+url_template = { x64 = "https://github.com/ra3xdh/qucs_s/releases/download/$version/Qucs-S-$version-win64.zip" }

@@ -1,0 +1,22 @@
+name = "texturecraft"
+version = "0.7.1"
+description = "An open-source, 3D texture painting workflow written from scratch in pure Rust."
+homepage = "https://getartcraft.com/apps/texturecraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["texturecraft-cli.exe"]
+shortcuts = [{ target = "texturecraft.exe", name = "TextureCraft" }]
+
+[source.x64]
+url = "https://github.com/storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-windows-x64-portable.zip"
+sha256 = "1a73d8a8a052646753ced462df4d0ee292c4e2ac6d841e114dcf6fa82b48e88f"
+extract_dir = "texturecraft-0.7.1-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-windows-arm64-portable.zip"
+sha256 = "d327030c58426c81a298df386cde6a198f8eb8c88f1e1610e6c338d80ceee86b"
+extract_dir = "texturecraft-0.7.1-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/texturecraft" }
+url_template = { x64 = "https://github.com/storytold/texturecraft/releases/download/v$version/texturecraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/texturecraft/releases/download/v$version/texturecraft-$version-windows-arm64-portable.zip" }

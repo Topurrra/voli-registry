@@ -1,0 +1,15 @@
+name = "android-studio"
+version = "2026.2.3.6"
+description = "The official IDE for Android development, which includes everything you need to build Android apps."
+homepage = "https://developer.android.com/studio"
+license = "Freeware"
+kind = "app"
+extract_dir = "android-studio"
+
+[source.x64]
+url = "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.3.6/android-studio-rabbit3-windows.zip"
+sha256 = "de4bfcd4966ea803d5b1d1b9872c3aba76fe36bdeb2534a30785ec587df25bc4"
+
+[autoupdate]
+checkver = "/ide-zips/(?<version>[\\d.]+)/(?<filename>android-studio.*windows\\.zip)"
+url_template = { x64 = "https://edgedl.me.gvt1.com/android/studio/ide-zips/$version/$matchFilename" }

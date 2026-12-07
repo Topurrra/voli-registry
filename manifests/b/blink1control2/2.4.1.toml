@@ -1,0 +1,16 @@
+name = "blink1control2"
+version = "2.4.1"
+description = "Control and hook events to blink(1)."
+homepage = "https://blink1.thingm.com/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["Blink1Control2.exe"]
+shortcuts = [{ target = "Blink1Control2.exe", name = "Blink1Control2" }]
+
+[source.x64]
+url = "https://github.com/todbot/Blink1Control2/releases/download/v2.4.1/Blink1Control2-2.4.1-win-x64.zip"
+sha256 = "7d6d5a250d3e1a5d38a8655c98043a018e9bc9d0a3506646917f79a9b517220a"
+
+[autoupdate]
+checkver = { github = "todbot/Blink1Control2" }
+url_template = { x64 = "https://github.com/todbot/Blink1Control2/releases/download/v$version/Blink1Control2-$version-win-x64.zip" }

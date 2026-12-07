@@ -1,0 +1,15 @@
+name = "sacad"
+version = "3.0.6"
+description = "A command line tool to download album covers without manual intervention."
+homepage = "https://github.com/desbma/sacad"
+license = "MPL-2.0"
+kind = "app"
+bin = ["sacad.exe", "sacad_r.exe"]
+
+[source.x64]
+url = "https://github.com/desbma/sacad/releases/download/3.0.6/sacad_3.0.6_windows_x86_64.zip"
+sha256 = "cd0c693aa046bc5dd63df83ed744ac9ff8c16a9676712eb35d70ce2fbee57bf9"
+
+[autoupdate]
+checkver = { github = "desbma/sacad" }
+url_template = { x64 = "https://github.com/desbma/sacad/releases/download/$version/sacad_$version_windows_x86_64.zip" }

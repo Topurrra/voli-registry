@@ -1,0 +1,15 @@
+name = "wash"
+version = "2.13.1"
+description = "Wasm Shell (wash) is the comprehensive command-line tool for developing, building, and publishing WebAssembly components."
+homepage = "https://wasmcloud.com/docs/wash"
+license = "Apache-2.0"
+kind = "app"
+bin = ["wash.exe"]
+
+[source.x64]
+url = "https://github.com/wasmCloud/wasmCloud/releases/download/v2.13.1/wash-x86_64-pc-windows-msvc.zip"
+sha256 = "521341c6fa662a7a14d8131f8ac43d5c3c26f37a2972116fe6d4aea6067a4358"
+
+[autoupdate]
+checkver = { github = "wasmCloud/wasmCloud" }
+url_template = { x64 = "https://github.com/wasmCloud/wasmCloud/releases/download/v$version/wash-x86_64-pc-windows-msvc.zip" }

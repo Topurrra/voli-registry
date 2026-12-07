@@ -1,0 +1,15 @@
+name = "metabase"
+version = "0.65.8"
+description = "The simplest, fastest way to get business intelligence and analytics to everyone in your company"
+homepage = "https://www.metabase.com"
+license = "AGPL-3.0-or-later"
+kind = "app"
+bin = ["metabase.jar"]
+
+[source.x64]
+url = "https://downloads.metabase.com/v0.65.8/metabase.jar"
+sha256 = "75221c2af38f9e2076f21e79adf2fdb435dc6f984e7d9603ba96d7c644038a5d"
+
+[autoupdate]
+checkver = { github = "metabase/metabase" }
+url_template = "https://downloads.metabase.com/v$version/metabase.jar"

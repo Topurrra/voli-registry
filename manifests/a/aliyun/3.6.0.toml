@@ -1,0 +1,15 @@
+name = "aliyun"
+version = "3.6.0"
+description = "Manage and use Alibaba Cloud resources."
+homepage = "https://help.aliyun.com/zh/cli/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["aliyun.exe"]
+
+[source.x64]
+url = "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-windows-3.6.0-amd64.zip"
+sha256 = "6cbfbc334411a0deaadbbc95d38c526e94fc695631da1dd0063a902617c66839"
+
+[autoupdate]
+checkver = { github = "aliyun/aliyun-cli" }
+url_template = { x64 = "https://github.com/aliyun/aliyun-cli/releases/download/v$version/aliyun-cli-windows-$version-amd64.zip" }

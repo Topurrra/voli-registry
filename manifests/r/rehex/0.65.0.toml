@@ -1,0 +1,17 @@
+name = "rehex"
+version = "0.65.0"
+description = "Hex editor for reverse engineering"
+homepage = "https://github.com/solemnwarning/rehex"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "rehex-0.65.0"
+bin = ["rehex.exe"]
+shortcuts = [{ target = "rehex.exe", name = "Reverse Engineers' Hex Editor" }]
+
+[source.x64]
+url = "https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x64.zip"
+sha256 = "8610addddcb44889535d8fd0f336c70ebba93807b84d194c64fa4f7788e8869d"
+
+[autoupdate]
+checkver = { github = "solemnwarning/rehex" }
+url_template = { x64 = "https://github.com/solemnwarning/rehex/releases/download/$version/rehex-$version-win-x64.zip" }

@@ -1,0 +1,16 @@
+name = "sqlcl"
+version = "26.3.2.330.1443"
+description = "Oracle SQL Developer Command Line (SQLcl)"
+homepage = "https://www.oracle.com/database/sqldeveloper/technologies/sqlcl"
+license = "Oracle Free Use License"
+kind = "app"
+extract_dir = "sqlcl"
+bin = ["bin\\sql.exe"]
+
+[source.x64]
+url = "https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-26.3.2.330.1443.zip"
+sha256 = "3b808a192e86b1bba07c9d80c7378c555c6150f72cfe65a7ec3403a873e5bf69"
+
+[autoupdate]
+checkver = { url = "https://www.oracle.com/database/sqldeveloper/technologies/sqlcl/download/", regex = "sqlcl-([\\d.]+)\\.zip" }
+url_template = "https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-$version.zip"

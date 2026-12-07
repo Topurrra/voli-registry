@@ -1,0 +1,15 @@
+name = "civo"
+version = "1.7.0"
+description = "CLI library for managing cloud resources such as instances and Kubernetes clusters at Civo.com."
+homepage = "https://github.com/civo/cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["civo.exe"]
+
+[source.x64]
+url = "https://github.com/civo/cli/releases/download/v1.7.0/civo-1.7.0-windows-amd64.zip"
+sha256 = "3ffcd2605059758a1e2aeda1cdf32b2601431392246fd4cd28621789d0306686"
+
+[autoupdate]
+checkver = { github = "civo/cli" }
+url_template = { x64 = "https://github.com/civo/cli/releases/download/v$version/civo-$version-windows-amd64.zip" }

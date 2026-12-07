@@ -1,0 +1,19 @@
+name = "iii"
+version = "0.27.1"
+description = "Effortlessly compose, extend, and observe every service in real-time."
+homepage = "https://iii.dev"
+license = "Apache-2.0|Elastic-2.0"
+kind = "app"
+bin = ["iii.exe"]
+
+[source.x64]
+url = "https://github.com/iii-hq/iii/releases/download/iii/v0.27.1/iii-x86_64-pc-windows-msvc.zip"
+sha256 = "dbb4203d50b6d1fba51b72ba52beb5d1b2991549be2d061a385a72b30cdf59f9"
+
+[source.arm64]
+url = "https://github.com/iii-hq/iii/releases/download/iii/v0.27.1/iii-aarch64-pc-windows-msvc.zip"
+sha256 = "afc7d239f590ed0041831841303243daecd7556cf41257285756696d5b38e025"
+
+[autoupdate]
+checkver = { github = "iii-hq/iii" }
+url_template = { x64 = "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-aarch64-pc-windows-msvc.zip" }

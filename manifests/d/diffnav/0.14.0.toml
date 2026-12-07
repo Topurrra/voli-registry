@@ -1,0 +1,19 @@
+name = "diffnav"
+version = "0.14.0"
+description = "A git diff pager based on delta but with a file tree."
+homepage = "https://github.com/dlvhdr/diffnav"
+license = "MIT"
+kind = "app"
+bin = ["diffnav.exe"]
+
+[source.x64]
+url = "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip"
+sha256 = "4ff73926de387da9726962f540cf19f3008e9201230e9094972993fb567afe92"
+
+[source.arm64]
+url = "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_arm64.zip"
+sha256 = "09dc7b82e5159f6f7f68ef1db90bfdd7564acb9ef9bbbc3cd46b852a4949415f"
+
+[autoupdate]
+checkver = { github = "dlvhdr/diffnav" }
+url_template = { x64 = "https://github.com/dlvhdr/diffnav/releases/download/v$version/diffnav_Windows_x86_64.zip", arm64 = "https://github.com/dlvhdr/diffnav/releases/download/v$version/diffnav_Windows_arm64.zip" }

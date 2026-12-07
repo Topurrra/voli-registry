@@ -12,6 +12,10 @@ persist = ["portable_data"]
 url = "https://github.com/vzhd1701/gridplayer/releases/download/v0.6.0/GridPlayer-0.6.0-win64-portable.zip"
 sha256 = "1f814f52ed36db267570442c86fe481f9cd27196282d2f53e8285ae8a64c5dbd"
 
+[source.arm64]
+url = "https://github.com/vzhd1701/gridplayer/releases/download/v0.6.0/GridPlayer-0.6.0-winarm64-portable.zip"
+sha256 = "4ac3f55de23f094783c0e0168b6af722e53168db05c7e923e187498f6220c51f"
+
 [autoupdate]
 checkver = { github = "vzhd1701/gridplayer" }
-url_template = { x64 = "https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-win64-portable.zip" }
+url_template = { x64 = "https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-win64-portable.zip", arm64 = "https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-winarm64-portable.zip" }

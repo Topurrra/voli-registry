@@ -1,0 +1,21 @@
+name = "ccache"
+version = "4.14.4"
+description = "Compiler cache to speed up recompilation by caching previous compilations and detecting when the same compilation is being done again."
+homepage = "https://ccache.dev"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["ccache.exe"]
+
+[source.x64]
+url = "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-x86_64.zip"
+sha256 = "e3084bd3660319dd27d561edb95e33a926b11ca1617985ea50ed8a2ec24fe80e"
+extract_dir = "ccache-4.14.4-windows-x86_64"
+
+[source.arm64]
+url = "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-aarch64.zip"
+sha256 = "e69a95ddc9772eb14dda60fd1e0cbb7b4b16f8a92f130654139f7f3edebc2b15"
+extract_dir = "ccache-4.14.4-windows-aarch64"
+
+[autoupdate]
+checkver = { github = "ccache/ccache" }
+url_template = { x64 = "https://github.com/ccache/ccache/releases/download/v$version/ccache-$version-windows-x86_64.zip", arm64 = "https://github.com/ccache/ccache/releases/download/v$version/ccache-$version-windows-aarch64.zip" }

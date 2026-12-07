@@ -1,0 +1,23 @@
+name = "filmcraft"
+version = "0.21.1"
+description = "Video editing, color and sound; an open-source, clean-room reimplementation of Adobe Premiere Pro, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/filmcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["filmcraft-cli.exe"]
+shortcuts = [{ target = "filmcraft.exe", name = "FilmCraft" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip"
+sha256 = "f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890"
+extract_dir = "filmcraft-0.21.1-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip"
+sha256 = "2b9a8466bf4b1710b3a3729a2426036050f550fac41f2a0481790a37a314484d"
+extract_dir = "filmcraft-0.21.1-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/filmcraft" }
+url_template = { x64 = "https://github.com/storytold/filmcraft/releases/download/v$version/filmcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/filmcraft/releases/download/v$version/filmcraft-$version-windows-arm64-portable.zip" }

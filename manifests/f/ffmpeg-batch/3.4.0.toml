@@ -1,0 +1,17 @@
+name = "ffmpeg-batch"
+version = "3.4.0"
+description = "An ffmpeg gui with batch processing, video downloading, and more"
+homepage = "https://github.com/eibol/ffmpeg_batch"
+license = "CC-BY-SA-3.0"
+kind = "app"
+shortcuts = [{ target = "FFBatch.exe", name = "FFmpeg Batch" }]
+persist = ["FFBatch.exe.config", "settings"]
+
+[source.x64]
+url = "https://github.com/eibol/ffmpeg_batch/releases/download/3.4.0/FFBatch_AV_Converter_3.4.0_64bit.exe"
+sha256 = "5489d32c83cb41032aaf96f29ffce86f55f2d157ce3befe7003fa78b24768049"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "eibol/ffmpeg_batch" }
+url_template = { x64 = "https://github.com/eibol/ffmpeg_batch/releases/download/$version/FFBatch_AV_Converter_$version_64bit.exe" }

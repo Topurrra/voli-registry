@@ -1,0 +1,23 @@
+name = "dbx"
+version = "0.6.78"
+description = "Lightweight, cross-platform database client"
+homepage = "https://dbxio.com"
+license = "Apache-2.0"
+kind = "app"
+shortcuts = [{ target = "DBX.exe", name = "DBX" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-portable.zip"
+sha256 = "c4ab3990974843397eaf4fbc8504df37aea3aa7b24c060fb51374f9f53380e75"
+
+[source.arm64]
+url = "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-portable.zip"
+sha256 = "3fbdadc8ad276c92b0094c90704cf36756f1e5c4fdc93253364ce1c7bf2a7b45"
+
+[env]
+DBX_DATA_DIR = "{dir}\\data"
+
+[autoupdate]
+checkver = { github = "t8y2/dbx" }
+url_template = { x64 = "https://github.com/t8y2/dbx/releases/download/$matchTag/DBX_$version_x64-portable.zip", arm64 = "https://github.com/t8y2/dbx/releases/download/$matchTag/DBX_$version_arm64-portable.zip" }

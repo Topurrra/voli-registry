@@ -1,0 +1,15 @@
+name = "vigolium"
+version = "0.6.1"
+description = "Web vulnerability scanner and traffic analysis CLI"
+homepage = "https://vigolium.com"
+license = "MIT"
+kind = "app"
+bin = ["vigolium.exe"]
+
+[source.x64]
+url = "https://github.com/vigolium/vigolium/releases/download/v0.6.1/vigolium_0.6.1_windows_amd64.zip"
+sha256 = "65439517aa95c6fe40d4e704a2954a63ba52372c91452a0306715e9c780e15a9"
+
+[autoupdate]
+checkver = { github = "vigolium/vigolium" }
+url_template = { x64 = "https://github.com/vigolium/vigolium/releases/download/v$version/vigolium_$version_windows_amd64.zip" }

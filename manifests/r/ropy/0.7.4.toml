@@ -1,0 +1,15 @@
+name = "ropy"
+version = "0.7.4"
+description = "A clipboard manager built with Rust and GPUI"
+homepage = "https://github.com/StudentWeis/ropy"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "ropy.exe", name = "Ropy" }]
+
+[source.x64]
+url = "https://github.com/StudentWeis/ropy/releases/download/0.7.4/ropy-x86_64-pc-windows-msvc.zip"
+sha256 = "11ca01c42885c6abebce810b0332a3e87aa1763f11b082c9fe5c1dab2e5e06e9"
+
+[autoupdate]
+checkver = { github = "StudentWeis/ropy" }
+url_template = { x64 = "https://github.com/StudentWeis/ropy/releases/download/$version/ropy-x86_64-pc-windows-msvc.zip" }

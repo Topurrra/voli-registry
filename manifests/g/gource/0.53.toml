@@ -4,6 +4,7 @@ description = "OpenGL-based 3D visualisation tool for source control repositorie
 homepage = "https://gource.io/"
 license = "GPL-3.0-or-later"
 kind = "app"
+bin = ["gource.exe"]
 
 [source.x64]
 url = "https://github.com/acaudwell/Gource/releases/download/gource-0.53/gource-0.53.win64.zip"

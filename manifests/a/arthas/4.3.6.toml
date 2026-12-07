@@ -1,0 +1,15 @@
+name = "arthas"
+version = "4.3.6"
+description = "Arthas is a Java Diagnostic tool open sourced by Alibaba."
+homepage = "https://arthas.aliyun.com/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["arthas-boot.jar"]
+
+[source.x64]
+url = "https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.6/arthas-bin.zip"
+sha256 = "ee587dfa745e2374c6f3d96e21ce14d2b2ba3686141349075291864716f2130c"
+
+[autoupdate]
+checkver = { github = "alibaba/arthas" }
+url_template = "https://github.com/alibaba/arthas/releases/download/arthas-all-$version/arthas-bin.zip"

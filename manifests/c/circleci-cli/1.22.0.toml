@@ -1,0 +1,21 @@
+name = "circleci-cli"
+version = "1.22.0"
+description = "Set of CircleCI’s advanced and powerful tools."
+homepage = "https://circleci-public.github.io/circleci-cli/"
+license = "MIT"
+kind = "app"
+bin = ["circleci.exe"]
+
+[source.x64]
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_amd64.zip"
+sha256 = "e44c86797c4439aacb8fa329d81956e614a1b23b2a7e8cb709b4954daa9cc0d4"
+extract_dir = "circleci-cli_1.22.0_windows_amd64"
+
+[source.arm64]
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_arm64.zip"
+sha256 = "80a390b89acd65eae8dffab2b4d9b4b61c6d7731ff9c12839c5bc3af6a4f6d54"
+extract_dir = "circleci-cli_1.22.0_windows_arm64"
+
+[autoupdate]
+checkver = { github = "CircleCI-Public/circleci-cli" }
+url_template = { x64 = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v$version/circleci-cli_$version_windows_amd64.zip", arm64 = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v$version/circleci-cli_$version_windows_arm64.zip" }

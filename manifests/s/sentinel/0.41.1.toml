@@ -1,0 +1,15 @@
+name = "sentinel"
+version = "0.41.1"
+description = "An embeddable policy as code framework to enable fine-grained, logic-based policy decisions."
+homepage = "https://www.hashicorp.com/sentinel"
+license = "Proprietary"
+kind = "app"
+bin = ["sentinel.exe"]
+
+[source.x64]
+url = "https://releases.hashicorp.com/sentinel/0.41.1/sentinel_0.41.1_windows_amd64.zip"
+sha256 = "e5c2109fe64d7a7e2fe96a9abb441a265e47d3108c24317b90d82d9116b199a7"
+
+[autoupdate]
+checkver = { url = "https://releases.hashicorp.com/sentinel/", regex = "sentinel_([\\d.]+)" }
+url_template = { x64 = "https://releases.hashicorp.com/sentinel/$version/sentinel_$version_windows_amd64.zip" }

@@ -1,0 +1,15 @@
+name = "glab-tui"
+version = "0.10.0"
+description = "A terminal user interface for GitLab and GitHub"
+homepage = "https://github.com/rcieri/glab-tui"
+license = "MIT"
+kind = "app"
+bin = ["glab-tui.exe"]
+
+[source.x64]
+url = "https://github.com/rcieri/glab-tui/releases/download/v0.10.0/glab-tui-windows-amd64.zip"
+sha256 = "5334de214b61adac8cde1c5eb80dac24bbc169fbadef2c8d9f416512ef70281e"
+
+[autoupdate]
+checkver = { github = "rcieri/glab-tui" }
+url_template = { x64 = "https://github.com/rcieri/glab-tui/releases/download/v$version/glab-tui-windows-amd64.zip" }

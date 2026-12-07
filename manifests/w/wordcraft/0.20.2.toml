@@ -1,0 +1,22 @@
+name = "wordcraft"
+version = "0.20.2"
+description = "Writing and document design; an open-source, clean-room reimplementation of Microsoft Word, rebuilt in pure Rust"
+homepage = "https://github.com/storytold/wordcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["wordcraft-cli.exe"]
+shortcuts = [{ target = "wordcraft.exe", name = "WordCraft" }]
+
+[source.x64]
+url = "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64-portable.zip"
+sha256 = "61aa4f12cad10e06ad5366cc25415d264dbde8d8c5a395e1fecb9677afc8893c"
+extract_dir = "wordcraft-0.20.2-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64-portable.zip"
+sha256 = "1335296376f5135f41bfffdf6ed905cfd9bb309550069b32238d5933c619bfe7"
+extract_dir = "wordcraft-0.20.2-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/wordcraft" }
+url_template = { x64 = "https://github.com/storytold/wordcraft/releases/download/v$version/wordcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/wordcraft/releases/download/v$version/wordcraft-$version-windows-arm64-portable.zip" }

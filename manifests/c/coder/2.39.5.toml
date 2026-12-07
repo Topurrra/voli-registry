@@ -1,0 +1,23 @@
+name = "coder"
+version = "2.39.5"
+description = "Creates remote development machines so your team can develop from anywhere."
+homepage = "https://coder.com/"
+license = "AGPL-3.0-or-later"
+kind = "app"
+bin = ["coder.exe"]
+persist = ["config"]
+
+[source.x64]
+url = "https://github.com/coder/coder/releases/download/v2.39.5/coder_2.39.5_windows_amd64.zip"
+sha256 = "74123b4bb7e20eb9d92b09f803acb0cc995953ad07f9672651646ff833aefab9"
+
+[source.arm64]
+url = "https://github.com/coder/coder/releases/download/v2.39.5/coder_2.39.5_windows_arm64.zip"
+sha256 = "6b16396bb72ca604328b07959e5bebd0891b618724c0930ab5811430c49ae8bb"
+
+[env]
+CODER_CONFIG_DIR = "{dir}\\config"
+
+[autoupdate]
+checkver = { github = "coder/coder" }
+url_template = { x64 = "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_amd64.zip", arm64 = "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_arm64.zip" }

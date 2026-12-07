@@ -1,0 +1,17 @@
+name = "git-knife"
+version = "0.3.0"
+description = "A clean desktop GUI for editing git commit metadata directly — message, author date, committer date, author name/email."
+homepage = "https://github.com/TheRealYT/git-knife"
+license = "Unknown"
+kind = "app"
+extract_dir = "PFiles\\git-knife"
+shortcuts = [{ target = "git-knife.exe", name = "git-knife" }]
+
+[source.x64]
+url = "https://github.com/TheRealYT/git-knife/releases/download/v0.3.0/git-knife_0.3.0_x64_en-US.msi"
+sha256 = "96853e0d77ed493a7c6688dbdbc192823a3f2394a416124e946dce099e2d462e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "TheRealYT/git-knife" }
+url_template = { x64 = "https://github.com/TheRealYT/git-knife/releases/download/v$version/git-knife_$version_x64_en-US.msi" }

@@ -1,0 +1,17 @@
+name = "bloatynosy"
+version = "1.12.10"
+description = "Universal debloater and PC manager for Windows 11"
+homepage = "https://github.com/builtbybel/BloatyNosy"
+license = "MIT"
+kind = "app"
+extract_dir = "Bloatynosy-1.12.10-net11.0-win"
+bin = ["Bloatynosy.exe"]
+shortcuts = [{ target = "Bloatynosy.exe", name = "BloatyNosy" }]
+
+[source.x64]
+url = "https://github.com/builtbybel/Bloatynosy/releases/download/1.12.10/Bloatynosy-1.12.10-net11.0.zip"
+sha256 = "f23187356d6044533cd214511cdcf7a48c3500ccf91c2edd514d5b0cb71ce358"
+
+[autoupdate]
+checkver = { github = "builtbybel/BloatyNosy" }
+url_template = "https://github.com/builtbybel/Bloatynosy/releases/download/$version/Bloatynosy-$version-net11.0.zip"

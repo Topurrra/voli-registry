@@ -1,0 +1,21 @@
+name = "photocraft"
+version = "0.24.2"
+description = "Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/photocraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["photocraft-cli.exe"]
+shortcuts = [{ target = "photocraft.exe", name = "PhotoCraft" }]
+persist = ["PhotoCraftData"]
+
+[source.x64]
+url = "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64-portable.zip"
+sha256 = "aab954bcaf54819f7bb401507d29f019bd5ea1dd17d6437f496d2049d79d607b"
+
+[source.arm64]
+url = "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-arm64-portable.zip"
+sha256 = "fec52a5944aef3d2eeec78c1b1dae6f6a45cd4689c33a15142dc29cf41119010"
+
+[autoupdate]
+checkver = { github = "storytold/photocraft" }
+url_template = { x64 = "https://github.com/storytold/photocraft/releases/download/v$version/photocraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/photocraft/releases/download/v$version/photocraft-$version-windows-arm64-portable.zip" }

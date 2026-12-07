@@ -1,0 +1,21 @@
+name = "dnsproxy"
+version = "0.87.1"
+description = "Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support"
+homepage = "https://github.com/AdguardTeam/dnsproxy"
+license = "Apache-2.0"
+kind = "app"
+bin = ["dnsproxy.exe"]
+
+[source.x64]
+url = "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-amd64-v0.87.1.zip"
+sha256 = "6d4e1b18be48e5b7799d73c4f9fab024c2821987b3a56f2663e0dd3a496d8478"
+extract_dir = "windows-amd64"
+
+[source.arm64]
+url = "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-arm64-v0.87.1.zip"
+sha256 = "73efda9757a861e591d9911defa934af50ad1ffd2b10bf049ab38ef6ce581fde"
+extract_dir = "windows-arm64"
+
+[autoupdate]
+checkver = { github = "AdguardTeam/dnsproxy" }
+url_template = { x64 = "https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-amd64-v$version.zip", arm64 = "https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-arm64-v$version.zip" }

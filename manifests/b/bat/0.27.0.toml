@@ -1,0 +1,36 @@
+name = "bat"
+version = "0.27.0"
+description = "A cat(1) clone with syntax highlighting and Git integration."
+homepage = "https://github.com/sharkdp/bat"
+license = "MIT OR Apache-2.0"
+kind = "app"
+extract_dir = "bat-v0.27.0-x86_64-pc-windows-msvc"
+bin = ["bat.exe"]
+
+[source.x64]
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip"
+sha256 = "3c0b0a9765bd4679de82a1f2772c522025eea5a1de5f7b97c6fa119c25721b1b"
+
+[source.linux-x64]
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "350b244087c555d316f82c3c2ee45e3273b4dac2530890be892452eb8aa3d22c"
+extract_dir = "bat-v0.27.0-x86_64-unknown-linux-musl"
+
+[source.linux-arm64]
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "4a071fc6bcf3cd6eca70981b172cf0f0e25ba8caa286daddaf4303576172f9bd"
+extract_dir = "bat-v0.27.0-aarch64-unknown-linux-musl"
+
+[source.macos-x64]
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-apple-darwin.tar.gz"
+sha256 = "29029a4aaecef1ec873aa319047bf70803026bd3eaff664011fff650f73355f9"
+extract_dir = "bat-v0.27.0-x86_64-apple-darwin"
+
+[source.macos-arm64]
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-apple-darwin.tar.gz"
+sha256 = "3bd50d70e1a2c52c57b4ffaaee3113595ec970604bf1b4e2e0992e3e1752c23b"
+extract_dir = "bat-v0.27.0-aarch64-apple-darwin"
+
+[autoupdate]
+checkver = { github = "sharkdp/bat" }
+url_template = { x64 = "https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-x86_64-pc-windows-msvc.zip" }

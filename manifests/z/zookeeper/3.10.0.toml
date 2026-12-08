@@ -1,0 +1,17 @@
+name = "zookeeper"
+version = "3.10.0"
+description = "High-performance coordination service for distributed applications"
+homepage = "https://zookeeper.apache.org/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "apache-zookeeper-3.10.0-bin"
+bin = ["bin\\zkServer.cmd", "bin\\zkCli.cmd"]
+persist = ["data"]
+
+[source.x64]
+url = "https://downloads.apache.org/zookeeper/zookeeper-3.10.0/apache-zookeeper-3.10.0-bin.tar.gz"
+sha512 = "41dc4154ca946a2fcc8c30732655e21dad1c9e56f091133c6bd01434346e033fe0cd8b1a84309d6eef1c5cd62570e3dae20318b5aeecaddf483abb3fdd997bb2"
+
+[autoupdate]
+checkver = { url = "https://downloads.apache.org/zookeeper/", regex = "zookeeper-([\\d.]+)/" }
+url_template = "https://downloads.apache.org/zookeeper/zookeeper-$version/apache-zookeeper-$version-bin.tar.gz"

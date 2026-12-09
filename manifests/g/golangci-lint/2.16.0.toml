@@ -1,0 +1,21 @@
+name = "golangci-lint"
+version = "2.16.0"
+description = "Go language linters aggregator"
+homepage = "https://golangci-lint.run/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["golangci-lint.exe"]
+
+[source.x64]
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-amd64.zip"
+sha256 = "56481aba18cd0c47d93598c85e369090375e83c0ee1da0b4e08f381d6cec8219"
+extract_dir = "golangci-lint-2.16.0-windows-amd64"
+
+[source.arm64]
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-arm64.zip"
+sha256 = "f0441ab6d2510278e337ef9e5d62ad4e5bcc3ffc52828016054a19750448e420"
+extract_dir = "golangci-lint-2.16.0-windows-arm64"
+
+[autoupdate]
+checkver = { github = "golangci/golangci-lint" }
+url_template = { x64 = "https://github.com/golangci/golangci-lint/releases/download/v$version/golangci-lint-$version-windows-amd64.zip", arm64 = "https://github.com/golangci/golangci-lint/releases/download/v$version/golangci-lint-$version-windows-arm64.zip" }

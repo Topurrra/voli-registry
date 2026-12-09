@@ -1,0 +1,16 @@
+name = "jmstoolbox"
+version = "8.3.0"
+description = "Free universal JMS client"
+homepage = "https://github.com/jmstoolbox/jmstoolbox"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "JMSToolBox"
+shortcuts = [{ target = "JMSToolBox.exe", name = "JMSToolBox" }]
+
+[source.x64]
+url = "https://github.com/jmstoolbox/jmstoolbox/releases/download/v8.3.0/jmstoolbox-8.3.0-win32.win32.x86_64.zip"
+sha256 = "b3d0417bf5f4b6e2dea93d86e54dc3fef928adda3b973f4778d2bfb632945a3a"
+
+[autoupdate]
+checkver = { github = "jmstoolbox/jmstoolbox" }
+url_template = { x64 = "https://github.com/jmstoolbox/jmstoolbox/releases/download/v$version/jmstoolbox-$version-win32.win32.x86_64.zip" }

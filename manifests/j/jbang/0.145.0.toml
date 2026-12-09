@@ -1,0 +1,18 @@
+name = "jbang"
+version = "0.145.0"
+description = "The tool to run java, jar or jsh files with automatic dependency fetching, immediate compilation and execution"
+homepage = "https://jbang.dev/"
+license = "MIT"
+kind = "app"
+extract_dir = "jbang-0.145.0"
+
+[source.x64]
+url = "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip"
+sha256 = "c3f279d43b9054c8a64d56b1fb64ddc68aced6c0b3989a1c2ae9792f617a3557"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "jbangdev/jbang" }
+url_template = "https://github.com/jbangdev/jbang/releases/download/v$version/jbang-$version.zip"

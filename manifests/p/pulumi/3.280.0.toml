@@ -1,0 +1,20 @@
+name = "pulumi"
+version = "3.280.0"
+description = "Create, deploy, and manage infrastructure on any cloud using any language."
+homepage = "https://www.pulumi.com"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "Pulumi\\bin"
+bin = ["pulumi.exe", "pulumi-language-dotnet.exe", "pulumi-language-go.exe", "pulumi-language-nodejs.exe", "pulumi-language-python-exec", "pulumi-language-python.exe", "pulumi-language-yaml.exe", "pulumi-resource-pulumi-nodejs.cmd", "pulumi-resource-pulumi-python.cmd"]
+
+[source.x64]
+url = "https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-x64.zip"
+sha512 = "a1abddc3479beed4824345d97fd1bc1c2407c9bcd754d5d586b15d949556542d905b33d67d6743ad1e3b9ba4fdad8a81c45f2f079e547734b3a2bf14674bbba7"
+
+[source.arm64]
+url = "https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-x64.zip"
+sha512 = "a1abddc3479beed4824345d97fd1bc1c2407c9bcd754d5d586b15d949556542d905b33d67d6743ad1e3b9ba4fdad8a81c45f2f079e547734b3a2bf14674bbba7"
+
+[autoupdate]
+checkver = { url = "https://www.pulumi.com/docs/get-started/install/versions", regex = "<strong>([\\d.]+)" }
+url_template = { x64 = "https://get.pulumi.com/releases/sdk/pulumi-v$version-windows-x64.zip", arm64 = "https://get.pulumi.com/releases/sdk/pulumi-v$version-windows-x64.zip" }

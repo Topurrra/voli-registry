@@ -1,0 +1,31 @@
+name = "zellij"
+version = "0.46.1"
+description = "A terminal workspace with batteries included"
+homepage = "https://zellij.dev/"
+license = "MIT"
+kind = "app"
+bin = ["zellij.exe"]
+
+[source.x64]
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-pc-windows-msvc.zip"
+sha256 = "a2fe1b52ba8cd08d75a3a7ee8b9ecf66d8a8bbaf65ed6096a506f65a69a2c77b"
+
+[source.linux-x64]
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "1633211357c236053b51d1ae6415c23f7ff71aaae8e087315e499ceca1b17fa4"
+
+[source.linux-arm64]
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "5371af1eae34a22da0fdc0a2d4c4bff648e3e75345adb341f14d93d678487c5c"
+
+[source.macos-x64]
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-apple-darwin.tar.gz"
+sha256 = "39230d4f8306643c6051e76884bb5b1f038e0d41291862da62c9b1830c9a1504"
+
+[source.macos-arm64]
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-apple-darwin.tar.gz"
+sha256 = "97ace8e179b98576debd963870424cf208e1ef4fc9bd6180e3c73ff1d798087d"
+
+[autoupdate]
+checkver = { github = "zellij-org/zellij" }
+url_template = { x64 = "https://github.com/zellij-org/zellij/releases/download/v$version/zellij-x86_64-pc-windows-msvc.zip" }

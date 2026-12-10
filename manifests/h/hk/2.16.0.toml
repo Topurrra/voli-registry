@@ -1,0 +1,19 @@
+name = "hk"
+version = "2.16.0"
+description = "A git hook manager and project linting tool with an emphasis on performance."
+homepage = "https://hk.jdx.dev"
+license = "MIT"
+kind = "app"
+bin = ["hk.exe"]
+
+[source.x64]
+url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-x86_64-pc-windows-msvc.zip"
+sha256 = "5b2f5ec85f960d9c25ee066a54b18351fa92e46cb6ed46f4fad21d68caa10bd0"
+
+[source.arm64]
+url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-aarch64-pc-windows-msvc.zip"
+sha256 = "c1ba252d1039e7f980ac95225c8fdf7a9d0a988734671e32347922b24b52d703"
+
+[autoupdate]
+checkver = { github = "jdx/hk" }
+url_template = { x64 = "https://github.com/jdx/hk/releases/download/v$version/hk-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/jdx/hk/releases/download/v$version/hk-aarch64-pc-windows-msvc.zip" }

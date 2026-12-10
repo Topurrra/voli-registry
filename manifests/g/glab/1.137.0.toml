@@ -1,0 +1,15 @@
+name = "glab"
+version = "1.137.0"
+description = "GitLab CLI"
+homepage = "https://gitlab.com/gitlab-org/cli"
+license = "MIT"
+kind = "app"
+bin = ["bin\\glab.exe"]
+
+[source.x64]
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_windows_amd64.zip"
+sha256 = "48d6e924cd85324293b67704522dcdd4bc59fd0832ff3a778ce6c64d8906674d"
+
+[autoupdate]
+checkver = { url = "https://gitlab.com/gitlab-org/cli/-/tags?format=atom", regex = "/tags/v([\\d.]+)<" }
+url_template = { x64 = "https://gitlab.com/gitlab-org/cli/-/releases/v$version/downloads/glab_$version_windows_amd64.zip" }

@@ -1,0 +1,15 @@
+name = "twitchdownloader-cli"
+version = "1.56.7"
+description = "A Twitch VOD/Clip/Chat Downloader and Chat Renderer. (CLI Version)"
+homepage = "https://github.com/lay295/TwitchDownloader"
+license = "MIT"
+kind = "app"
+bin = ["TwitchDownloaderCLI.exe"]
+
+[source.x64]
+url = "https://github.com/lay295/TwitchDownloader/releases/download/1.56.7/TwitchDownloaderCLI-1.56.7-Windows-x64.zip"
+sha256 = "8d726dd16899c58cee30964fd6c0619740fc7b88999829bb5d2be2873d938793"
+
+[autoupdate]
+checkver = { github = "lay295/TwitchDownloader" }
+url_template = { x64 = "https://github.com/lay295/TwitchDownloader/releases/download/$version/TwitchDownloaderCLI-$version-Windows-x64.zip" }

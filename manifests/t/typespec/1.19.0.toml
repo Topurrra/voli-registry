@@ -1,0 +1,15 @@
+name = "typespec"
+version = "1.19.0"
+description = "Compiler CLI for TypeSpec, a language for defining cloud service APIs and shapes."
+homepage = "https://typespec.io"
+license = "MIT"
+kind = "app"
+bin = ["tsp.exe"]
+
+[source.x64]
+url = "https://typespec.blob.core.windows.net/dist/1.19.0/tsp-windows-x64.zip"
+sha256 = "43d83de27a8ad08d6a43e0d43c7390565b2eb463278b9fcbcef8e812eba6911d"
+
+[autoupdate]
+checkver = { url = "https://typespec.blob.core.windows.net/dist/latest.txt", regex = "([\\d.]+)" }
+url_template = { x64 = "https://typespec.blob.core.windows.net/dist/$version/tsp-windows-x64.zip" }

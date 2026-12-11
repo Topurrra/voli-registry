@@ -1,0 +1,17 @@
+name = "transmission-cli"
+version = "4.1.5"
+description = "A fast, easy, and free BitTorrent client."
+homepage = "https://transmissionbt.com/"
+license = "GPL-2.0-only|GPL-3.0-only"
+kind = "app"
+extract_dir = "PFiles\\Transmission"
+bin = ["transmission-create.exe", "transmission-daemon.exe", "transmission-edit.exe", "transmission-remote.exe", "transmission-show.exe"]
+
+[source.x64]
+url = "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-x64.msi"
+sha256 = "207d227441a3a2109b9ab8497465a356aaea24a2dda59774165f30995176ae29"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "transmission/transmission" }
+url_template = { x64 = "https://github.com/transmission/transmission/releases/download/$version/transmission-$version-x64.msi" }

@@ -1,0 +1,16 @@
+name = "verible"
+version = "0.0-4318-g18044dc8"
+description = "SystemVerilog developer tools, including a parser, linter, formatter, and language server."
+homepage = "https://chipsalliance.github.io/verible/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "verible-v0.0-4318-g18044dc8-win64"
+bin = ["verible-patch-tool.exe", "verible-verilog-diff.exe", "verible-verilog-format.exe", "verible-verilog-kythe-extractor.exe", "verible-verilog-kythe-kzip-writer.exe", "verible-verilog-lint.exe", "verible-verilog-ls.exe", "verible-verilog-obfuscate.exe", "verible-verilog-preprocessor.exe", "verible-verilog-project.exe", "verible-verilog-syntax.exe"]
+
+[source.x64]
+url = "https://github.com/chipsalliance/verible/releases/download/v0.0-4318-g18044dc8/verible-v0.0-4318-g18044dc8-win64.zip"
+sha256 = "6fcb359b9bfde0c2c0a4ccc5e13a4eb0529cc7aecba70face15f87c16a10e812"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/chipsalliance/verible/releases/latest\",\"jsonpath\":\"$.tag_name\",\"regex\":\"^v(.+)$\"}"
+url_template = { x64 = "https://github.com/chipsalliance/verible/releases/download/v$version/verible-v$version-win64.zip" }

@@ -1,0 +1,19 @@
+name = "deno"
+version = "2.9.9"
+description = "A secure runtime for JavaScript and TypeScript"
+homepage = "https://deno.com"
+license = "MIT"
+kind = "app"
+bin = ["deno.exe"]
+
+[source.x64]
+url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+sha256 = "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade"
+
+[source.arm64]
+url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.zip"
+sha256 = "ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41"
+
+[autoupdate]
+checkver = { github = "denoland/deno" }
+url_template = { x64 = "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/denoland/deno/releases/download/v$version/deno-aarch64-pc-windows-msvc.zip" }

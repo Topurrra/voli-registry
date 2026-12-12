@@ -1,0 +1,15 @@
+name = "tuxedo"
+version = "2026.12.1"
+description = "A fast, keyboard-driven terminal UI for todo.txt."
+homepage = "https://github.com/webstonehq/tuxedo"
+license = "MIT"
+kind = "app"
+bin = ["tuxedo.exe"]
+
+[source.x64]
+url = "https://github.com/webstonehq/tuxedo/releases/download/v2026.12.1/tuxedo-v2026.12.1-x86_64-pc-windows-msvc.zip"
+sha256 = "e7f97ab8894a063ccf7264ea84635faf5b743d6497181c762221a71ab88cd9f1"
+
+[autoupdate]
+checkver = { github = "webstonehq/tuxedo" }
+url_template = { x64 = "https://github.com/webstonehq/tuxedo/releases/download/v$version/tuxedo-v$version-x86_64-pc-windows-msvc.zip" }

@@ -1,0 +1,16 @@
+name = "twitchdownloader"
+version = "1.56.7"
+description = "A Twitch VOD/Clip/Chat Downloader and Chat Renderer."
+homepage = "https://github.com/lay295/TwitchDownloader"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "TwitchDownloaderWPF.exe", name = "TwitchDownloader" }]
+persist = ["Themes"]
+
+[source.x64]
+url = "https://github.com/lay295/TwitchDownloader/releases/download/1.56.7/TwitchDownloaderGUI-1.56.7-Windows-x64.zip"
+sha256 = "33dec6e47f5cd1ba89260722bad57481d748e91d7dff4f351517c8658a9d6865"
+
+[autoupdate]
+checkver = { github = "lay295/TwitchDownloader" }
+url_template = { x64 = "https://github.com/lay295/TwitchDownloader/releases/download/$version/TwitchDownloaderGUI-$version-Windows-x64.zip" }

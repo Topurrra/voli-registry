@@ -1,0 +1,18 @@
+name = "vscode"
+version = "1.150.0"
+description = "Visual Studio Code, Microsoft's code editor (portable archive build)."
+homepage = "https://code.visualstudio.com/"
+license = "Freeware"
+kind = "app"
+gui = true
+bin = [{ name = "code", path = "Code.exe" }]
+shortcuts = [{ target = "Code.exe", name = "Visual Studio Code" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://update.code.visualstudio.com/1.150.0/win32-x64-archive/stable#/dl.zip"
+sha256 = "8c9d11299e55e46248c344542a9aa0b4943297ff06665fed4c3033b1c6e30f01"
+
+[autoupdate]
+checkver = { url = "https://update.code.visualstudio.com/api/update/win32-x64-archive/stable/latest", regex = "\"productVersion\":\"([\\d.]+)\"" }
+url_template = { x64 = "https://update.code.visualstudio.com/$version/win32-x64-archive/stable#/dl.zip" }

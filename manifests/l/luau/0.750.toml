@@ -1,0 +1,15 @@
+name = "luau"
+version = "0.750"
+description = "A fast, small, safe, gradually typed embeddable scripting language derived from Lua"
+homepage = "https://luau-lang.org/"
+license = "MIT"
+kind = "app"
+bin = ["luau.exe", "luau-analyze.exe"]
+
+[source.x64]
+url = "https://github.com/luau-lang/luau/releases/download/0.750/luau-windows.zip"
+sha256 = "9b89613725cf6c665020f0bdb3feee5c9dbc7884aec78db92a38b7bc3419dba4"
+
+[autoupdate]
+checkver = { github = "luau-lang/luau" }
+url_template = { x64 = "https://github.com/luau-lang/luau/releases/download/$version/luau-windows.zip" }

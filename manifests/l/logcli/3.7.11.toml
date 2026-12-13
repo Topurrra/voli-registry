@@ -1,0 +1,15 @@
+name = "logcli"
+version = "3.7.11"
+description = "Command-line tool for querying and exploring logs in Grafana Loki."
+homepage = "https://grafana.com/docs/loki/latest/query/logcli/"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = [{ name = "logcli", path = "logcli-windows-amd64.exe" }]
+
+[source.x64]
+url = "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip"
+sha256 = "d413fffb9f7bf9103dc96b18bfb7899fdbb34ba4f7d8d761c7208bde00871a4b"
+
+[autoupdate]
+checkver = { github = "grafana/loki" }
+url_template = { x64 = "https://github.com/grafana/loki/releases/download/v$version/logcli-windows-amd64.exe.zip" }

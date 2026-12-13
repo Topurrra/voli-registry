@@ -1,0 +1,15 @@
+name = "flatc"
+version = "26.12.11"
+description = "An efficient serialization library for multiple languages"
+homepage = "https://google.github.io/flatbuffers/index.html"
+license = "Apache-2.0"
+kind = "app"
+bin = ["flatc.exe"]
+
+[source.x64]
+url = "https://github.com/google/flatbuffers/releases/download/v26.12.11/Windows.flatc.binary.zip"
+sha256 = "941472ec6cddf8c08ffca6ad93d7b2894bfa58c57bac658ac3f059ecd148bb2f"
+
+[autoupdate]
+checkver = { github = "google/flatbuffers" }
+url_template = { x64 = "https://github.com/google/flatbuffers/releases/download/v$version/Windows.flatc.binary.zip" }

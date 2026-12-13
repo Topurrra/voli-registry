@@ -1,0 +1,19 @@
+name = "eksctl"
+version = "0.234.0"
+description = "A simple CLI tool for creating clusters on EKS - Amazon’s new managed Kubernetes service for EC2."
+homepage = "https://eksctl.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["eksctl.exe"]
+
+[source.x64]
+url = "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip"
+sha256 = "cbb99d8451fe0bb1287505276cada91c40ac2dfb213989d071f914d8251e75d1"
+
+[source.arm64]
+url = "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip"
+sha256 = "e369cf746a8d8fac73e0fdd38339163d005c4adcd04a7284f3877160d0bc113c"
+
+[autoupdate]
+checkver = { github = "eksctl-io/eksctl" }
+url_template = { x64 = "https://github.com/eksctl-io/eksctl/releases/download/v$version/eksctl_Windows_amd64.zip", arm64 = "https://github.com/eksctl-io/eksctl/releases/download/v$version/eksctl_Windows_arm64.zip" }

@@ -1,0 +1,15 @@
+name = "reqable"
+version = "3.3.19"
+description = "Advanced API Debugging Proxy"
+homepage = "https://reqable.com/"
+license = "Proprietary"
+kind = "app"
+shortcuts = [{ target = "Reqable.exe", name = "Reqable" }]
+
+[source.x64]
+url = "https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-windows-x86_64.zip"
+sha256 = "1851f1062a6f3c315d6c68fa2e421bccb9dc13b68ee76c4f3ce72d13af90cc78"
+
+[autoupdate]
+checkver = { github = "reqable/reqable-app" }
+url_template = { x64 = "https://github.com/reqable/reqable-app/releases/download/$version/reqable-app-windows-x86_64.zip" }

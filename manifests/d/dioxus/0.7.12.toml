@@ -1,0 +1,19 @@
+name = "dioxus"
+version = "0.7.12"
+description = "A fullstack app framework for web, desktop, mobile, and more."
+homepage = "https://dioxuslabs.com"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["dx.exe"]
+
+[source.x64]
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-pc-windows-msvc.zip"
+sha256 = "62a57606ada63ede602ff42261f0912e55c02a6c48139e77f9bdac1921b33716"
+
+[source.arm64]
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-aarch64-pc-windows-msvc.zip"
+sha256 = "39ccc00f383be099434aec2b349895afad9e1772e2563b3d01b9c67d9d01a7d0"
+
+[autoupdate]
+checkver = { github = "DioxusLabs/dioxus" }
+url_template = { x64 = "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-aarch64-pc-windows-msvc.zip" }

@@ -1,0 +1,19 @@
+name = "lego"
+version = "5.10.3"
+description = "Let's Encrypt/ACME client and library written in Go"
+homepage = "https://go-acme.github.io/lego/"
+license = "MIT"
+kind = "app"
+bin = ["lego.exe"]
+
+[source.x64]
+url = "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_amd64.zip"
+sha256 = "05a5433f6d64b1d8998e9cea2a18c78cbae1741a08ff3e2be4c34d33d88883d3"
+
+[source.arm64]
+url = "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_arm64.zip"
+sha256 = "63a5eb47f8bbfe17ac8fb7c7f4ffb799898b736c89476f5e881eab7880abec62"
+
+[autoupdate]
+checkver = { github = "go-acme/lego" }
+url_template = { x64 = "https://github.com/go-acme/lego/releases/download/v$version/lego_v$version_windows_amd64.zip", arm64 = "https://github.com/go-acme/lego/releases/download/v$version/lego_v$version_windows_arm64.zip" }

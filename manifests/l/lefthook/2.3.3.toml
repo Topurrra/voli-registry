@@ -1,0 +1,19 @@
+name = "lefthook"
+version = "2.3.3"
+description = "Fast and powerful Git hooks manager for any type of projects"
+homepage = "https://lefthook.dev/"
+license = "MIT"
+kind = "app"
+bin = ["lefthook.exe"]
+
+[source.x64]
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.gz"
+sha256 = "a6fccfa540d661f9e7f494fb547e37a432de717045d800fd802ddfc29ee113b9"
+
+[source.arm64]
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_arm64.gz"
+sha256 = "c7b6f6acd79874e371e3345ef6090ab1fdf40487ff27e1f4330af3f6d82cc432"
+
+[autoupdate]
+checkver = { github = "evilmartians/lefthook" }
+url_template = { x64 = "https://github.com/evilmartians/lefthook/releases/download/v$version/lefthook_$version_Windows_x86_64.gz", arm64 = "https://github.com/evilmartians/lefthook/releases/download/v$version/lefthook_$version_Windows_arm64.gz" }

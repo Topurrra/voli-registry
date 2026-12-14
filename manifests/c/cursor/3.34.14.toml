@@ -1,0 +1,24 @@
+name = "cursor"
+version = "3.34.14"
+description = "The AI Code Editor"
+homepage = "https://www.cursor.com/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "{code_GetDestDir}"
+bin = [{ name = "cursor", path = "resources\\app\\bin\\cursor.cmd" }]
+shortcuts = [{ target = "Cursor.exe", name = "Cursor" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/win32/x64/user-setup/CursorUserSetup-x64-3.34.14.exe"
+sha256 = "7f19e1554931e2c5b3a1d33b7e0ab8a3a5e3fc4691b351022e83cb2bf3fcbf1c"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/win32/arm64/user-setup/CursorUserSetup-arm64-3.34.14.exe"
+sha256 = "c6bda273c9353b52758a4502ace7e6c5a3d2aa99de43273a8c9b0131662cee2b"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://www.cursor.com/api/download?platform=win32-x64-user&releaseTrack=stable", regex = "production/(?<Code>[\\w]+)/win32.*-([\\d.]+)\\.exe" }
+url_template = { x64 = "https://downloads.cursor.com/production/$matchCode/win32/x64/user-setup/CursorUserSetup-x64-$version.exe", arm64 = "https://downloads.cursor.com/production/$matchCode/win32/arm64/user-setup/CursorUserSetup-arm64-$version.exe" }

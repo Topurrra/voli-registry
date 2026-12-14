@@ -1,0 +1,16 @@
+name = "keyguard"
+version = "3.14.0-20261212"
+description = "Keyguard is an alternative client for the Bitwarden® platform, created to provide the best user experience possible"
+homepage = "https://keyguard.dev"
+license = "Proprietary"
+kind = "app"
+bin = ["Keyguard\\Keyguard.exe"]
+shortcuts = [{ target = "Keyguard\\Keyguard.exe", name = "Keyguard" }]
+
+[source.x64]
+url = "https://github.com/AChep/keyguard-app/releases/download/r20261212/Keyguard-3.14.0.msi"
+sha256 = "1a65e619c25fe9044bf73c9d3fe25d81050bde3d48d9216c72ad0e03c1c2ec39"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "AChep/keyguard-app" }

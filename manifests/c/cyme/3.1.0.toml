@@ -1,0 +1,16 @@
+name = "cyme"
+version = "3.1.0"
+description = "A modern cross-platform `lsusb` tool that lists system USB buses and devices."
+homepage = "https://github.com/tuna-f1sh/cyme"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "cyme-v3.1.0-x86_64-pc-windows-gnu"
+bin = ["cyme.exe"]
+
+[source.x64]
+url = "https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip"
+sha256 = "09441b0f8bf75ac7a834caa4aa98d90e9299834b707b4f9daf98dac2235b04e9"
+
+[autoupdate]
+checkver = { github = "tuna-f1sh/cyme" }
+url_template = { x64 = "https://github.com/tuna-f1sh/cyme/releases/download/v$version/cyme-v$version-x86_64-pc-windows-gnu.zip" }

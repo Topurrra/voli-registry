@@ -1,0 +1,19 @@
+name = "appium-inspector"
+version = "2026.12.1"
+description = "A GUI inspector for mobile apps and more, powered by a (separately installed) Appium server"
+homepage = "https://github.com/appium/appium-inspector"
+license = "Apache-2.0"
+kind = "app"
+shortcuts = [{ target = "Appium Inspector.exe", name = "Appium Inspector" }]
+
+[source.x64]
+url = "https://github.com/appium/appium-inspector/releases/download/v2026.12.1/Appium-Inspector-2026.12.1-win-x64.zip"
+sha256 = "8644e206b0ed61cf0472603703030f5156bcc67999a9e527fd13abe0f3619408"
+
+[source.arm64]
+url = "https://github.com/appium/appium-inspector/releases/download/v2026.12.1/Appium-Inspector-2026.12.1-win-arm64.zip"
+sha256 = "9af0763f13fba27eec656f08f1877db0cf3a062ed90c3ec6baebd27b73882e99"
+
+[autoupdate]
+checkver = { github = "appium/appium-inspector" }
+url_template = { x64 = "https://github.com/appium/appium-inspector/releases/download/v$version/Appium-Inspector-$version-win-x64.zip", arm64 = "https://github.com/appium/appium-inspector/releases/download/v$version/Appium-Inspector-$version-win-arm64.zip" }

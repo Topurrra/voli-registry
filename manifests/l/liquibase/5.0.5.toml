@@ -1,0 +1,16 @@
+name = "liquibase"
+version = "5.0.5"
+description = "Database schema change manager (Community Edition)"
+homepage = "https://www.liquibase.org/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["liquibase.bat"]
+persist = ["lib-other"]
+
+[source.x64]
+url = "https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-5.0.5.zip"
+sha256 = "e63d053abdd532daad5c83fe321f52c861c011005d0154b5886ccd5f6bedcf5a"
+
+[autoupdate]
+checkver = { github = "liquibase/liquibase" }
+url_template = "https://github.com/liquibase/liquibase/releases/download/v$version/liquibase-$version.zip"

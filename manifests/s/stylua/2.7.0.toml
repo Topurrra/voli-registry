@@ -1,0 +1,15 @@
+name = "stylua"
+version = "2.7.0"
+description = "An opinionated Lua code formatter"
+homepage = "https://github.com/JohnnyMorganz/StyLua"
+license = "MPL-2.0"
+kind = "app"
+bin = ["stylua.exe"]
+
+[source.x64]
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-windows-x86_64.zip"
+sha256 = "137708771affeb81cafae6f16fdc34c8c180a9948f7fb1782379bc46edc43c50"
+
+[autoupdate]
+checkver = { github = "JohnnyMorganz/StyLua" }
+url_template = { x64 = "https://github.com/JohnnyMorganz/StyLua/releases/download/v$version/stylua-windows-x86_64.zip" }

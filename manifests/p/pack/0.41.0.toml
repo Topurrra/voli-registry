@@ -1,0 +1,15 @@
+name = "pack"
+version = "0.41.0"
+description = "Buildpack CLI"
+homepage = "https://buildpacks.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["pack.exe"]
+
+[source.x64]
+url = "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-windows.zip"
+sha256 = "d868ade3be6cdfa740c205fb30d936fcf18b7546a1434b08c296f32d386c3e93"
+
+[autoupdate]
+checkver = { github = "buildpacks/pack" }
+url_template = { x64 = "https://github.com/buildpacks/pack/releases/download/v$version/pack-v$version-windows.zip" }

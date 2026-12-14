@@ -1,0 +1,16 @@
+name = "navop"
+version = "0.28.0"
+description = "A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI."
+homepage = "https://navop.dev"
+license = "Apache-2.0,Navop"
+kind = "app"
+shortcuts = [{ target = "navop.exe", name = "Navop" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/feigeCode/navop/releases/download/v0.28.0/navop-0.28.0-windows-x64-portable.zip"
+sha256 = "1c1fd738b13f6c29811a35298556ff8c69d3c7e032b580a23ec8e86cad9d27bf"
+
+[autoupdate]
+checkver = { github = "feigeCode/navop" }
+url_template = { x64 = "https://github.com/feigeCode/navop/releases/download/v$version/navop-$version-windows-x64-portable.zip" }

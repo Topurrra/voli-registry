@@ -1,0 +1,15 @@
+name = "capnp"
+version = "1.6.1"
+description = "Cap'n Proto is an insanely fast data interchange format and capability-based RPC system"
+homepage = "https://capnproto.org"
+license = "MIT"
+kind = "app"
+bin = ["capnproto-tools-win32-1.6.1/capnp.exe", "capnproto-tools-win32-1.6.1/capnpc-c++.exe", "capnproto-tools-win32-1.6.1/capnpc-capnp.exe"]
+
+[source.x64]
+url = "https://capnproto.org/capnproto-c++-win32-1.6.1.zip"
+sha256 = "42f1ef68d315a7ddb0514f5916acd384516b51a54a193636efd8b022a11caf62"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/capnproto/capnproto/tags\",\"jsonpath\":\"$..name\",\"regex\":\"v([\\\\d.]+)\"}"
+url_template = "https://capnproto.org/capnproto-c++-win32-$version.zip"

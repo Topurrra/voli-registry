@@ -1,0 +1,15 @@
+name = "dos2unix"
+version = "7.5.8"
+description = "Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa."
+homepage = "https://waterlander.net/dos2unix/"
+license = "BSD-2-Clause"
+kind = "app"
+bin = ["bin\\dos2unix.exe", "bin\\mac2unix.exe", "bin\\unix2dos.exe", "bin\\unix2mac.exe"]
+
+[source.x64]
+url = "https://waterlander.net/dos2unix/files/dos2unix-7.5.8-win64.zip"
+sha256 = "fcfd9131403d6e870f5d1d0f19b8ea63182535564fb14cfd191795eb78db0f56"
+
+[autoupdate]
+checkver = "Stable version:\\s+([\\d.]+)"
+url_template = { x64 = "https://waterlander.net/dos2unix/files/dos2unix-$version-win64.zip" }

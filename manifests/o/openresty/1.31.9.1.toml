@@ -1,0 +1,17 @@
+name = "openresty"
+version = "1.31.9.1"
+description = "Dynamic web platform based on NGINX and LuaJIT."
+homepage = "https://openresty.org"
+license = "BSD-2-Clause"
+kind = "app"
+extract_dir = "openresty-1.31.9.1"
+bin = [{ name = "openresty", path = "nginx.exe" }]
+persist = ["conf", "html", "logs"]
+
+[source.x64]
+url = "https://github.com/openresty/openresty/releases/download/v1.31.9.1/openresty-windows-x86_64.zip"
+sha256 = "cb02a7034f3d483e8b90a49194618158d3fb7af5350703b1610f34361ec09603"
+
+[autoupdate]
+checkver = { github = "openresty/openresty" }
+url_template = { x64 = "https://github.com/openresty/openresty/releases/download/v$version/openresty-windows-x86_64.zip" }

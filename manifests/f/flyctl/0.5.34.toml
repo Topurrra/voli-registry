@@ -1,0 +1,19 @@
+name = "flyctl"
+version = "0.5.34"
+description = "Command line deployment/management client for fly.io services"
+homepage = "https://fly.io"
+license = " Apache-2.0"
+kind = "app"
+bin = ["flyctl.exe", { name = "fly", path = "flyctl.exe" }]
+
+[source.x64]
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Windows_x86_64.zip"
+sha256 = "dc2120e389ef21d3de0c64154758344b2ba4fe4c4714de25a5bd6915e260b8c6"
+
+[source.arm64]
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Windows_arm64.zip"
+sha256 = "4ae61e7a5479ee90f56317805d7d029bd7aa8313242c0a0b1c76e08e25237d1c"
+
+[autoupdate]
+checkver = { github = "superfly/flyctl" }
+url_template = { x64 = "https://github.com/superfly/flyctl/releases/download/v$version/flyctl_$version_Windows_x86_64.zip", arm64 = "https://github.com/superfly/flyctl/releases/download/v$version/flyctl_$version_Windows_arm64.zip" }

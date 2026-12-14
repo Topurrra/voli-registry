@@ -1,0 +1,16 @@
+name = "smolvm"
+version = "1.41.1"
+description = "Manage and run custom Linux virtual machines locally by using a portable, lightweight, self-contained virtual machine."
+homepage = "https://smolmachines.com"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "smolvm-1.41.1-windows-x86_64"
+bin = ["smolvm.exe"]
+
+[source.x64]
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-windows-x86_64.zip"
+sha256 = "c84c440e1a981836cddc4c0339dcd89f7f4222c0f3b41f4748cec7889a91d2df"
+
+[autoupdate]
+checkver = { github = "smol-machines/smolvm" }
+url_template = { x64 = "https://github.com/smol-machines/smolvm/releases/download/v$version/smolvm-$version-windows-x86_64.zip" }

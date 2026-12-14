@@ -1,0 +1,18 @@
+name = "sqlite"
+version = "3.55.0"
+description = "A small, fast, self-contained, high-reliability and full-featured SQL database engine"
+homepage = "https://www.sqlite.org/"
+license = "Public Domain"
+kind = "app"
+bin = ["sqlite3.exe", "sqldiff.exe", "sqlite3_rsync.exe"]
+
+[source.x64]
+url = "https://www.sqlite.org/2026/sqlite-tools-win-x64-3550000.zip"
+sha256 = "dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe"
+
+[source.arm64]
+url = "https://www.sqlite.org/2026/sqlite-tools-win-arm64-3550000.zip"
+sha256 = "dc60af97fc2ce758519a5a41fae033078e32270dba915da2f01454d3b5cada83"
+
+[autoupdate]
+checkver = { url = "https://www.sqlite.org/download.html", regex = "PRODUCT,([\\d.]+),(?<year>\\d+)/sqlite-tools-win-x64-(?<clean>\\d+)\\.zip" }

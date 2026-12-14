@@ -1,0 +1,19 @@
+name = "air"
+version = "1.67.6"
+description = "A live-reloading command line utility for developing Go applications."
+homepage = "https://github.com/air-verse/air"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["air.exe"]
+
+[source.x64]
+url = "https://github.com/air-verse/air/releases/download/v1.67.6/air_1.67.6_windows_amd64.tar.gz"
+sha256 = "56f8d5ead00071bdcec0a98ff897f7aa98ece070d25d1881df1fd38333cb668c"
+
+[source.arm64]
+url = "https://github.com/air-verse/air/releases/download/v1.67.6/air_1.67.6_windows_arm64.tar.gz"
+sha256 = "66d520c52d8c4729f7b4f4fc9a8ea49b17ec13f782a19fcffb38655dc87725d4"
+
+[autoupdate]
+checkver = { github = "air-verse/air" }
+url_template = { x64 = "https://github.com/air-verse/air/releases/download/v$version/air_$version_windows_amd64.tar.gz", arm64 = "https://github.com/air-verse/air/releases/download/v$version/air_$version_windows_arm64.tar.gz" }

@@ -1,0 +1,15 @@
+name = "suanpan"
+version = "4.4"
+description = "Finite element analysis framework"
+homepage = "https://tlcfem.github.io/suanPan/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["suanPan.exe"]
+
+[source.x64]
+url = "https://github.com/TLCFEM/suanPan/releases/download/suanPan-v4.4/suanPan-win-mkl-vtk.zip"
+sha256 = "5a83a852586b28ab84328371a63aa23e1be83152431c87ce5aa8f0bb4fc5037d"
+
+[autoupdate]
+checkver = { github = "TLCFEM/suanPan" }
+url_template = { x64 = "https://github.com/TLCFEM/suanPan/releases/download/suanPan-v$version/suanPan-win-mkl-vtk.zip" }

@@ -1,0 +1,20 @@
+name = "c3"
+version = "0.8.7"
+description = "The Ergonomic, Safe and Familiar Evolution of C"
+homepage = "https://c3-lang.org"
+license = "LGPL-3.0-or-later,MIT"
+kind = "app"
+extract_dir = "c3"
+bin = ["c3c.exe"]
+
+[source.x64]
+url = "https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows.zip"
+sha256 = "e468785a513925577faa07b34856e3aea0cee7021820ab4f35b220c98722ec63"
+
+[source.arm64]
+url = "https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows-aarch64.zip"
+sha256 = "269dd0d44f0372664f7da62f5ee7f71eb84f4fa4bc2a9cf1627c5340e1e5430c"
+
+[autoupdate]
+checkver = { github = "c3lang/c3c" }
+url_template = { x64 = "https://github.com/c3lang/c3c/releases/download/v$version/c3-windows.zip", arm64 = "https://github.com/c3lang/c3c/releases/download/v$version/c3-windows-aarch64.zip" }

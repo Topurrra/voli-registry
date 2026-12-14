@@ -1,0 +1,15 @@
+name = "ktlint"
+version = "2.0.0"
+description = "An anti-bikeshedding Kotlin linter with built-in formatter"
+homepage = "https://ktlint.github.io/ktlint/"
+license = "MIT"
+kind = "app"
+bin = ["ktlint.jar"]
+
+[source.x64]
+url = "https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint#/ktlint.jar"
+sha256 = "863fb449dff3d682a28eef9d00efec86e7da80228a413a11d235eda7472478e5"
+
+[autoupdate]
+checkver = { github = "ktlint/ktlint" }
+url_template = "https://github.com/ktlint/ktlint/releases/download/$version/ktlint#/ktlint.jar"

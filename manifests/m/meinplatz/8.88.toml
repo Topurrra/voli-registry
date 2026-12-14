@@ -1,0 +1,17 @@
+name = "meinplatz"
+version = "8.88"
+description = "Hard disk scan and folder size tool"
+homepage = "http://www.softwareok.com/?seite=Freeware/MeinPlatz"
+license = "Freeware"
+kind = "app"
+extract_dir = "MeinPlatz"
+bin = ["MeinPlatz.exe"]
+shortcuts = [{ target = "MeinPlatz.exe", name = "MeinPlatz" }]
+persist = ["MeinPlatz.ini"]
+
+[source.x64]
+url = "https://www.softwareok.com/Download/MeinPlatz_Portable_x64.zip"
+sha256 = "99ea0de5a6cb90603b21058847c83e88168ba5805d16911703482ff91ccb9351"
+
+[autoupdate]
+checkver = { url = "https://www.softwareok.com/?seite=Microsoft/MeinPlatz/History", regex = "New in version ([\\d.]+)" }

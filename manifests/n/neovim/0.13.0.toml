@@ -1,0 +1,21 @@
+name = "neovim"
+version = "0.13.0"
+description = "Vim-fork focused on extensibility and usability"
+homepage = "https://neovim.io/"
+license = "Apache-2.0,Vim"
+kind = "app"
+bin = ["bin\\nvim.exe", "bin\\xxd.exe"]
+
+[source.x64]
+url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip"
+sha256 = "9d740f043722c2c400d36d8ca3fd2e56b8b4438c2dc52e4070111a91194537b8"
+extract_dir = "nvim-win64"
+
+[source.arm64]
+url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.zip"
+sha256 = "51a78c5ea1efeeb1b2a4c2251f5816dbe59c69aac2579c383e68fe7cc5c20de8"
+extract_dir = "nvim-win-arm64"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/neovim/neovim/releases/latest\",\"jsonpath\":\"$.body\",\"regex\":\"NVIM v(?<majorVersion>[\\\\w.-]+)\\\\.(?<minorVersion>[\\\\w.-]+)\\\\.(?<patchVersion>[\\\\w.-]+)\",\"replace\":\"${majorVersion}.${minorVersion}.${patchVersion}\"}"
+url_template = { x64 = "https://github.com/neovim/neovim/releases/download/v$version/nvim-win64.zip", arm64 = "https://github.com/neovim/neovim/releases/download/v$version/nvim-win-arm64.zip" }

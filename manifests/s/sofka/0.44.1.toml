@@ -1,0 +1,19 @@
+name = "sofka"
+version = "0.44.1"
+description = "A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up."
+homepage = "https://sofka.rs"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["sofka.exe"]
+
+[source.x64]
+url = "https://github.com/nklmilojevic/sofka/releases/download/v0.44.1/sofka-v0.44.1-x86_64-pc-windows-msvc.zip"
+sha256 = "48bdc8f648686bcc63ca49efc3317a3418a1a1a23ff023c55eda8dbc7362d0f8"
+
+[source.arm64]
+url = "https://github.com/nklmilojevic/sofka/releases/download/v0.44.1/sofka-v0.44.1-aarch64-pc-windows-msvc.zip"
+sha256 = "de7cfa0978aad53948d5b08fa334d5f17639e62dc52d8e267024a7a78cf767ea"
+
+[autoupdate]
+checkver = { github = "nklmilojevic/sofka" }
+url_template = { x64 = "https://github.com/nklmilojevic/sofka/releases/download/v$version/sofka-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/nklmilojevic/sofka/releases/download/v$version/sofka-v$version-aarch64-pc-windows-msvc.zip" }

@@ -1,0 +1,17 @@
+name = "lunacy"
+version = "16.0"
+description = "Free Graphic Design Software"
+homepage = "https://icons8.com/lunacy"
+license = "Freeware"
+kind = "app"
+bin = ["Lunacy.exe"]
+shortcuts = [{ target = "Lunacy.exe", name = "Lunacy" }]
+
+[source.x64]
+url = "https://lun-eu.icons8.com/s/setup/LunacySetup_16.0.exe"
+sha256 = "808bb71012bc07437b33ae0d2d3cc36b8a6ae33107e2e20df2078f8d26b7c0e9"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://docs.icons8.com/release-notes/", regex = "setup/LunacySetup_([\\d.]+)\\.exe" }
+url_template = { x64 = "https://lun-eu.icons8.com/s/setup/LunacySetup_$version.exe" }

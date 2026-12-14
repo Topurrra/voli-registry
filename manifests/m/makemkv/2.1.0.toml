@@ -1,0 +1,15 @@
+name = "makemkv"
+version = "2.1.0"
+description = "One-click solution to convert video that you own into a set of MKV files."
+homepage = "https://www.makemkv.com/"
+license = "Shareware"
+kind = "app"
+shortcuts = [{ target = "makemkv.exe", name = "MakeMKV" }]
+
+[source.x64]
+url = "https://www.makemkv.com/download/Setup_MakeMKV_v2.1.0.exe#/dl.7z"
+sha256 = "909a02f46f5189d548573b13b12131e2343d02ceeba06f456b2dbf09abafe3dc"
+
+[autoupdate]
+checkver = "{\"regex\":\"Setup_MakeMKV_v([\\\\d.]+)\\\\.exe\"}"
+url_template = { x64 = "https://www.makemkv.com/download/Setup_MakeMKV_v$version.exe#/dl.7z" }

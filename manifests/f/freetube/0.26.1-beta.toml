@@ -1,0 +1,19 @@
+name = "freetube"
+version = "0.26.1-beta"
+description = "The private YouTube client"
+homepage = "https://freetubeapp.io"
+license = "AGPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "FreeTube.exe", name = "FreeTube" }]
+
+[source.x64]
+url = "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-win-x64-portable.7z"
+sha256 = "50ecef0e90ace8a7a45b54017282f197f97f61a124959cedd336a04344cbe690"
+
+[source.arm64]
+url = "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-win-arm64-portable.7z"
+sha256 = "f32d940b183a12f35348221491d284ab5d0dad734863d82e192d9d554889634d"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/FreeTubeApp/FreeTube/tags\",\"jsonpath\":\"$[0].name\",\"regex\":\"v([\\\\w.-]+)\"}"
+url_template = { x64 = "https://github.com/FreeTubeApp/FreeTube/releases/download/v$version/freetube-$version-win-x64-portable.7z", arm64 = "https://github.com/FreeTubeApp/FreeTube/releases/download/v$version/freetube-$version-win-arm64-portable.7z" }

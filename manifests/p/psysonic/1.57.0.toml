@@ -1,0 +1,16 @@
+name = "psysonic"
+version = "1.57.0"
+description = "A lean desktop music player for Subsonic-compatible servers."
+homepage = "https://www.psysonic.de/"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "psysonic.exe", name = "Psysonic" }]
+
+[source.x64]
+url = "https://github.com/Psysonic/psysonic/releases/download/app-v1.57.0/Psysonic_1.57.0_x64-setup.exe"
+sha256 = "30baf93583270e59a25904cd0d530765f24862be4724e39382b7ac06125686ca"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "Psysonic/psysonic" }
+url_template = "https://github.com/Psysonic/psysonic/releases/download/app-v$version/Psysonic_$version_x64-setup.exe"

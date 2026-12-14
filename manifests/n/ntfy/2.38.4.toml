@@ -1,0 +1,16 @@
+name = "ntfy"
+version = "2.38.4"
+description = "Send push notifications to your phone or desktop via PUT/POST"
+homepage = "https://ntfy.sh"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "ntfy_2.38.4_windows_amd64"
+bin = ["ntfy.exe"]
+
+[source.x64]
+url = "https://github.com/binwiederhier/ntfy/releases/download/v2.38.4/ntfy_2.38.4_windows_amd64.zip"
+sha256 = "49ff1a154945c7440d8502bc75a1db18ca08151a5a94dd2909a7c69e5508d201"
+
+[autoupdate]
+checkver = { github = "binwiederhier/ntfy" }
+url_template = { x64 = "https://github.com/binwiederhier/ntfy/releases/download/v$version/ntfy_$version_windows_amd64.zip" }

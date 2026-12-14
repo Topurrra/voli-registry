@@ -1,0 +1,15 @@
+name = "camel-k"
+version = "2.12.0"
+description = "A lightweight integration platform, born on Kubernetes, with serverless superpowers"
+homepage = "https://camel.apache.org/camel-k"
+license = "Apache-2.0"
+kind = "app"
+bin = ["kamel.exe"]
+
+[source.x64]
+url = "https://github.com/apache/camel-k/releases/download/v2.12.0/camel-k-client-2.12.0-windows-amd64.tar.gz"
+sha256 = "c6bb99e23907eb7d60e5703e17d70989aa213ec6c6a892183f50652064ca74a9"
+
+[autoupdate]
+checkver = { github = "apache/camel-k" }
+url_template = { x64 = "https://github.com/apache/camel-k/releases/download/v$version/camel-k-client-$version-windows-amd64.tar.gz" }

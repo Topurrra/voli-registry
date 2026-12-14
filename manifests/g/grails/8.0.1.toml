@@ -1,0 +1,19 @@
+name = "grails"
+version = "8.0.1"
+description = "A powerful Groovy-based web application framework for the JVM built on top of Spring Boot."
+homepage = "https://grails.org"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "apache-grails-8.0.1-bin"
+bin = ["bin\\grails.bat"]
+
+[source.x64]
+url = "https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-bin.zip"
+sha512 = "638ceed6828b0064d5cd3dc233a7e71cf36995f1e8428b705f998842e3034d8a851bf6efd2b323e34a395866aad18bac349f1a521c6909e250fff16472ea5585"
+
+[env]
+GRAILS_HOME = "{dir}"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/apache/grails-core/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].assets[?(@.name =~ /apache-grails-[\\\\d.]+-bin/i)].browser_download_url\",\"regex\":\"apache-grails-([\\\\d.]+)-bin\\\\.zip\"}"
+url_template = "https://github.com/apache/grails-core/releases/download/v$version/apache-grails-$version-bin.zip"

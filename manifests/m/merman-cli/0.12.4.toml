@@ -1,0 +1,15 @@
+name = "merman-cli"
+version = "0.12.4"
+description = "Headless Mermaid-compatible diagram renderer for SVG, PNG, JPEG, PDF, ASCII, and Unicode output."
+homepage = "https://frankorz.com/merman/"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["merman-cli.exe"]
+
+[source.x64]
+url = "https://github.com/Latias94/merman/releases/download/v0.12.4/merman-cli-x86_64-pc-windows-msvc.zip"
+sha256 = "a2cc650d02f5557bcc34afa716a3834f1a1a4dd693a132599b5b31b312467b0a"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/Latias94/merman/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v?(\\\\d+(?:\\\\.\\\\d+)+)\\\"\"}"
+url_template = { x64 = "https://github.com/Latias94/merman/releases/download/v$version/merman-cli-x86_64-pc-windows-msvc.zip" }

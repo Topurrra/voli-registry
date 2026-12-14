@@ -1,0 +1,16 @@
+name = "llamafile"
+version = "0.10.7"
+description = "Distribute and run LLMs with a single file."
+homepage = "https://docs.mozilla.ai/llamafile"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "home\\mala\\releases\\0.10.7\\llamafile-0.10.7"
+bin = [{ name = "diffusionfile", path = "bin\\diffusionfile" }, { name = "llamafile", path = "bin\\llamafile" }, { name = "whisperfile", path = "bin\\whisperfile" }, { name = "zipalign", path = "bin\\zipalign" }]
+
+[source.x64]
+url = "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip"
+sha256 = "72fee218c3d3a439b255fb9d1cf0ae9eed2326798699fcfe73f274ff8f1e1d4d"
+
+[autoupdate]
+checkver = { github = "mozilla-ai/llamafile" }
+url_template = { x64 = "https://github.com/mozilla-ai/llamafile/releases/download/$version/llamafile-$version.zip" }

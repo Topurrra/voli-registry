@@ -1,0 +1,19 @@
+name = "listmonk"
+version = "7.0.0-beta.3"
+description = "Self-hosted newsletter and mailing list manager"
+homepage = "https://listmonk.app"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = ["listmonk.exe"]
+
+[source.x64]
+url = "https://github.com/knadh/listmonk/releases/download/v7.0.0-beta.3/listmonk_7.0.0-beta.3_windows_amd64.tar.gz"
+sha256 = "1017e772bcd24a3369b7edd68e982f0d0af563e0058091e9ef7f735c6dc3b6e3"
+
+[source.arm64]
+url = "https://github.com/knadh/listmonk/releases/download/v7.0.0-beta.3/listmonk_7.0.0-beta.3_windows_arm64.tar.gz"
+sha256 = "a1f5a8788c90db65c243ae962ef3dfbfd2a829b070fc57eebfe5c699e38a1941"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/knadh/listmonk/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v?(\\\\d+(?:\\\\.\\\\d+)+)\\\"\"}"
+url_template = { x64 = "https://github.com/knadh/listmonk/releases/download/v$version/listmonk_$version_windows_amd64.tar.gz", arm64 = "https://github.com/knadh/listmonk/releases/download/v$version/listmonk_$version_windows_arm64.tar.gz" }

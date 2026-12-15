@@ -1,0 +1,19 @@
+name = "auth0"
+version = "1.41.0"
+description = "Build, manage and test your Auth0 integrations from the command-line."
+homepage = "https://auth0.github.io/auth0-cli"
+license = "MIT"
+kind = "app"
+bin = ["auth0.exe"]
+
+[source.x64]
+url = "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_x86_64.zip"
+sha256 = "0adcc57627035b503633740d338473a85ec3753ddb65a59e4d4d1b0ccce5f590"
+
+[source.arm64]
+url = "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_arm64.zip"
+sha256 = "6b08d7237a14183dffdb2a4fd9cde2ff68054560678827cb0948e92b2782998c"
+
+[autoupdate]
+checkver = { github = "auth0/auth0-cli" }
+url_template = { x64 = "https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_x86_64.zip", arm64 = "https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_arm64.zip" }

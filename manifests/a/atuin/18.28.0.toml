@@ -1,0 +1,35 @@
+name = "atuin"
+version = "18.28.0"
+description = "Shell history tool featuring advanced context-aware search, along with secure sync and backup."
+homepage = "https://atuin.sh"
+license = "MIT"
+kind = "app"
+bin = ["atuin.exe"]
+
+[source.x64]
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip"
+sha256 = "5b1a9e2f726201a734c462a812f41c50525dacda4750c39635816777e68d5ab0"
+
+[source.linux-x64]
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119"
+extract_dir = "atuin-x86_64-unknown-linux-musl"
+
+[source.linux-arm64]
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba"
+extract_dir = "atuin-aarch64-unknown-linux-musl"
+
+[source.macos-x64]
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-apple-darwin.tar.gz"
+sha256 = "0ac4b1ffcb82154043eee3a45e037b257daccf8ceaa951b21f188cb092546755"
+extract_dir = "atuin-x86_64-apple-darwin"
+
+[source.macos-arm64]
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz"
+sha256 = "5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34"
+extract_dir = "atuin-aarch64-apple-darwin"
+
+[autoupdate]
+checkver = { github = "atuinsh/atuin" }
+url_template = { x64 = "https://github.com/atuinsh/atuin/releases/download/v$version/atuin-x86_64-pc-windows-msvc.zip" }

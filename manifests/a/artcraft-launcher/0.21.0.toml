@@ -1,0 +1,22 @@
+name = "artcraft-launcher"
+version = "0.21.0"
+description = "One place to install, update and open every app in the Craft App Suite"
+homepage = "https://github.com/storytold/craft-launcher"
+license = "MIT|Apache-2.0"
+kind = "app"
+shortcuts = [{ target = "artcraft-launcher.exe", name = "ArtCraft Launcher" }]
+persist = ["ArtCraftLauncherData"]
+
+[source.x64]
+url = "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64-portable.zip"
+sha256 = "fcec1c481101fb308a935d6a55cb99ce359b85d9054eaf84e68cc094f7a4aa18"
+extract_dir = "artcraft-launcher-0.21.0-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64-portable.zip"
+sha256 = "0370b40013222197d5b729b192eb842a0442a55e5efd2f25c89ceda6069a9525"
+extract_dir = "artcraft-launcher-0.21.0-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/craft-launcher" }
+url_template = { x64 = "https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-arm64-portable.zip" }

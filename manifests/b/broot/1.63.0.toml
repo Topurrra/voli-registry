@@ -1,0 +1,16 @@
+name = "broot"
+version = "1.63.0"
+description = "A new way to see and navigate directory trees"
+homepage = "https://dystroy.org/broot/"
+license = "MIT"
+kind = "app"
+extract_dir = "x86_64-pc-windows-gnu"
+bin = ["broot.exe"]
+
+[source.x64]
+url = "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip"
+sha256 = "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e"
+
+[autoupdate]
+checkver = { github = "Canop/broot" }
+url_template = { x64 = "https://github.com/Canop/broot/releases/download/v$version/broot_$version.zip" }

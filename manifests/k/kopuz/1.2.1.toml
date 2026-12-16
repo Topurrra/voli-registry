@@ -1,0 +1,18 @@
+name = "kopuz"
+version = "1.2.1"
+description = "A modern, lightweight, music player"
+homepage = "https://kopuz.moe/"
+license = "EUPL-1.2"
+kind = "app"
+extract_dir = "PFiles\\Kopuz"
+bin = ["kopuz.exe", "kopuzd.exe", "kopuzctl.exe"]
+shortcuts = [{ target = "kopuz.exe", name = "Kopuz" }]
+
+[source.x64]
+url = "https://github.com/Kopuz-org/kopuz/releases/download/v1.2.1/Kopuz_1.2.1_x64.msi"
+sha256 = "5f33f8197c59f4af88a3cb6aa33edbc52a891dda4d497753ffcc7be89e4abbc2"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "Kopuz-org/kopuz" }
+url_template = { x64 = "https://github.com/Kopuz-org/kopuz/releases/download/v$version/Kopuz_$version_x64.msi" }

@@ -1,0 +1,19 @@
+name = "jqp"
+version = "0.9.0"
+description = "A TUI playground to experiment with jq"
+homepage = "https://github.com/noahgorstein/jqp"
+license = "MIT"
+kind = "app"
+bin = ["jqp.exe"]
+
+[source.x64]
+url = "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_x86_64.tar.gz"
+sha256 = "926a509b9fb5fd8d5876a1db42a79baf46de2e14948bc2b19e3d1069fdd42476"
+
+[source.arm64]
+url = "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_arm64.tar.gz"
+sha256 = "db325a718d9c584bca02bf751e81ddf587f1295d072ca99c5ded4969471850c0"
+
+[autoupdate]
+checkver = { github = "noahgorstein/jqp" }
+url_template = { x64 = "https://github.com/noahgorstein/jqp/releases/download/v$version/jqp_Windows_x86_64.tar.gz", arm64 = "https://github.com/noahgorstein/jqp/releases/download/v$version/jqp_Windows_arm64.tar.gz" }

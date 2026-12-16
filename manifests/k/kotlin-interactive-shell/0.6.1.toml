@@ -1,0 +1,16 @@
+name = "kotlin-interactive-shell"
+version = "0.6.1"
+description = "This shell is an extensible implementation of Kotlin REPL."
+homepage = "https://github.com/Kotlin/kotlin-interactive-shell"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "ki"
+bin = ["bin\\ki.bat"]
+
+[source.x64]
+url = "https://github.com/Kotlin/kotlin-interactive-shell/releases/download/v0.6.1/ki-archive.zip"
+sha256 = "f6e16453ce74301d6df057ba835905d189bce06dc476f114a3442695ff850d1c"
+
+[autoupdate]
+checkver = { github = "Kotlin/kotlin-interactive-shell" }
+url_template = "https://github.com/Kotlin/kotlin-interactive-shell/releases/download/v$version/ki-archive.zip"

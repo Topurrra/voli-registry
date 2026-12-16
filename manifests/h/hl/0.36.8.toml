@@ -1,0 +1,19 @@
+name = "hl"
+version = "0.36.8"
+description = "A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format."
+homepage = "https://github.com/pamburus/hl"
+license = "MIT"
+kind = "app"
+bin = ["hl.exe"]
+
+[source.x64]
+url = "https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip"
+sha256 = "0bf48757988d03f70d31ec1372f236f694f709482e66d01e12fc512c802d0efd"
+
+[source.arm64]
+url = "https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip"
+sha256 = "28cfcbe8fa9b867df90bd8b218530e729cdda12f01e4080ac82af522faf87c37"
+
+[autoupdate]
+checkver = { github = "pamburus/hl" }
+url_template = { x64 = "https://github.com/pamburus/hl/releases/download/v$version/hl-windows.zip", arm64 = "https://github.com/pamburus/hl/releases/download/v$version/hl-windows-arm64.zip" }

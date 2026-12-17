@@ -1,0 +1,19 @@
+name = "resvg"
+version = "0.51.0"
+description = "An SVG rendering library."
+homepage = "https://github.com/linebender/resvg"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["resvg.exe"]
+
+[source.x64]
+url = "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-x86_64.zip"
+sha256 = "a8cf69ee6452141d1014db2474de27bdcbcc7c2c3f0985c30006282bce580762"
+
+[source.arm64]
+url = "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-aarch64.zip"
+sha256 = "78814927982412274e0f26367a29c7e725cdf2c8c7da67dfb969bc8208172a41"
+
+[autoupdate]
+checkver = { github = "linebender/resvg" }
+url_template = { x64 = "https://github.com/linebender/resvg/releases/download/v$version/resvg-win-x86_64.zip", arm64 = "https://github.com/linebender/resvg/releases/download/v$version/resvg-win-aarch64.zip" }

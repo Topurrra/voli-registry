@@ -1,0 +1,16 @@
+name = "rancher-cli"
+version = "2.16.1"
+description = "Unified tool for interacting with Rancher Server"
+homepage = "https://github.com/rancher/cli"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "rancher-v2.16.1"
+bin = ["rancher.exe"]
+
+[source.x64]
+url = "https://github.com/rancher/cli/releases/download/v2.16.1/rancher-windows-amd64-v2.16.1.zip"
+sha256 = "d5a87a21cc59e76650097853758ee84830947e6c91cf0f90c99e5e2044b2c982"
+
+[autoupdate]
+checkver = { github = "rancher/cli" }
+url_template = { x64 = "https://github.com/rancher/cli/releases/download/v$version/rancher-windows-amd64-v$version.zip" }

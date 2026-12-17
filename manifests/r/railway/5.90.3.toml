@@ -1,0 +1,19 @@
+name = "railway"
+version = "5.90.3"
+description = "The command line interface for Railway. Use it to connect your code to Railways infrastructure."
+homepage = "https://railway.com"
+license = "MIT"
+kind = "app"
+bin = ["railway.exe"]
+
+[source.x64]
+url = "https://github.com/railwayapp/cli/releases/download/v5.90.3/railway-v5.90.3-x86_64-pc-windows-msvc.zip"
+sha256 = "d1a2ad9c6aee3411736ec762c9c42a0d3f38d1638132a6a6ac7554841b2ac799"
+
+[source.arm64]
+url = "https://github.com/railwayapp/cli/releases/download/v5.90.3/railway-v5.90.3-aarch64-pc-windows-msvc.zip"
+sha256 = "2f3645144b52d4e5df8f45c555211b0f0c100cf73843f8428381150bd4ebe15f"
+
+[autoupdate]
+checkver = { github = "railwayapp/cli" }
+url_template = { x64 = "https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-aarch64-pc-windows-msvc.zip" }

@@ -1,0 +1,21 @@
+name = "redumper"
+version = "b780"
+description = "Command-line tool for creating accurate optical disc dumps."
+homepage = "https://github.com/superg/redumper"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["redumper.exe"]
+
+[source.x64]
+url = "https://github.com/superg/redumper/releases/download/b780/redumper-b780-windows-x64.zip"
+sha256 = "ffc74f9cbb77b4b58beb895cfb414e42b6aafa47e8d7fed761b97fdd907262ec"
+extract_dir = "redumper-b780-windows-x64\\bin"
+
+[source.arm64]
+url = "https://github.com/superg/redumper/releases/download/b780/redumper-b780-windows-arm64.zip"
+sha256 = "9aeeb91bd541513b9f052a647ce08f602a9cd0f33473c1cfd3400e6fb63f6551"
+extract_dir = "redumper-b780-windows-arm64\\bin"
+
+[autoupdate]
+checkver = { github = "superg/redumper" }
+url_template = { x64 = "https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x64.zip", arm64 = "https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-arm64.zip" }

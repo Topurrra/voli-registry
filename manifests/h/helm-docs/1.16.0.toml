@@ -1,0 +1,19 @@
+name = "helm-docs"
+version = "1.16.0"
+description = "Generates Helm charts documentation as markdown files."
+homepage = "https://github.com/norwoodj/helm-docs"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["helm-docs.exe"]
+
+[source.x64]
+url = "https://github.com/norwoodj/helm-docs/releases/download/v1.16.0/helm-docs_1.16.0_Windows_x86_64.tar.gz"
+sha256 = "3abeadb90e0518463ea2083303d4ea55de0b4f92d3f859af300520a6aab8d982"
+
+[source.arm64]
+url = "https://github.com/norwoodj/helm-docs/releases/download/v1.16.0/helm-docs_1.16.0_Windows_arm64.tar.gz"
+sha256 = "6853fd80f52eaf3ec1fc2e2eba57bea6baff66954ddb8ccb02330db73acdafdb"
+
+[autoupdate]
+checkver = { github = "norwoodj/helm-docs" }
+url_template = { x64 = "https://github.com/norwoodj/helm-docs/releases/download/v$version/helm-docs_$version_Windows_x86_64.tar.gz", arm64 = "https://github.com/norwoodj/helm-docs/releases/download/v$version/helm-docs_$version_Windows_arm64.tar.gz" }

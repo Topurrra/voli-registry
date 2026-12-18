@@ -1,0 +1,22 @@
+name = "prometheus"
+version = "3.17.0"
+description = "Systems monitoring and alerting toolkit"
+homepage = "https://prometheus.io"
+license = "Apache-2.0"
+kind = "app"
+bin = [{ name = "prometheus", path = "prometheus.exe", args = "--config.file \"$persist_dir\\prometheus.yml\"" }, "promtool.exe"]
+persist = ["data", "prometheus.yml"]
+
+[source.x64]
+url = "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.windows-amd64.tar.gz"
+sha256 = "08fe5229eb2feb58c0ae898c96b6fa74288924ae3f92db139fecbe3bd47c7e19"
+extract_dir = "prometheus-3.17.0.windows-amd64"
+
+[source.arm64]
+url = "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.windows-arm64.tar.gz"
+sha256 = "aca59a2702df78225f64b685fda6c5b6be2d09e751340fa272433d5b7bfc4677"
+extract_dir = "prometheus-3.17.0.windows-arm64"
+
+[autoupdate]
+checkver = { github = "prometheus/prometheus" }
+url_template = { x64 = "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.windows-amd64.tar.gz", arm64 = "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.windows-arm64.tar.gz" }

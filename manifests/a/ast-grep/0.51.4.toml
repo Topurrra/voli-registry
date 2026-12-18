@@ -1,0 +1,19 @@
+name = "ast-grep"
+version = "0.51.4"
+description = "A fast and polyglot tool for code searching, linting, rewriting at large scale."
+homepage = "https://ast-grep.github.io"
+license = "MIT"
+kind = "app"
+bin = ["ast-grep.exe", "sg.exe"]
+
+[source.x64]
+url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip"
+sha256 = "815abb95d923b4468dc5cae419b8e5af337de2622711cff51545539294114295"
+
+[source.arm64]
+url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-pc-windows-msvc.zip"
+sha256 = "6b7802e86c7a954222471320ddcceea1937d8f1932667bec2e0a0dbd815d9de5"
+
+[autoupdate]
+checkver = { github = "ast-grep/ast-grep" }
+url_template = { x64 = "https://github.com/ast-grep/ast-grep/releases/download/$version/app-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/ast-grep/ast-grep/releases/download/$version/app-aarch64-pc-windows-msvc.zip" }

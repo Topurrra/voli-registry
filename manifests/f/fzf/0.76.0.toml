@@ -1,0 +1,35 @@
+name = "fzf"
+version = "0.76.0"
+description = "A general-purpose command-line fuzzy finder"
+homepage = "https://junegunn.github.io/fzf/"
+license = "MIT"
+kind = "app"
+bin = ["fzf.exe"]
+
+[source.x64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
+sha256 = "5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42"
+
+[source.arm64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.zip"
+sha256 = "5d72b6b1678d49466dc694ac4f6937bdbf92abbcb6dbc7671c2c93d9ec912ca6"
+
+[source.linux-x64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
+sha256 = "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
+
+[source.linux-arm64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
+sha256 = "1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
+
+[source.macos-x64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz"
+sha256 = "bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba"
+
+[source.macos-arm64]
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
+sha256 = "f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
+
+[autoupdate]
+checkver = { github = "junegunn/fzf" }
+url_template = { x64 = "https://github.com/junegunn/fzf/releases/download/v$version/fzf-$version-windows_amd64.zip", arm64 = "https://github.com/junegunn/fzf/releases/download/v$version/fzf-$version-windows_arm64.zip" }

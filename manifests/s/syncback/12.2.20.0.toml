@@ -1,0 +1,16 @@
+name = "syncback"
+version = "12.2.20.0"
+description = "Data backup and synchronization software"
+homepage = "https://www.2brightsparks.com/download-syncbackfree.html"
+license = "Freeware"
+kind = "app"
+bin = ["SyncBackFree.exe"]
+shortcuts = [{ target = "SyncBackFree.exe", name = "SyncBackFree" }]
+
+[source.x64]
+url = "https://www.2brightsparks.com/assets/software/SyncBack_Setup.exe"
+sha256 = "aaba1ddf0778e47834d20b859cdffd53987a3092dbc0b8694a0a8c9af01e554e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "(?sm)SyncBackFree.*?Version.*?([\\d.]+)"

@@ -1,0 +1,16 @@
+name = "asciidoctorj"
+version = "3.1.0"
+description = "Asciidoctor integration & API for Java and other JVM languages"
+homepage = "https://asciidoctor.org/docs/asciidoctorj"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "asciidoctorj-3.1.0"
+bin = ["bin\\asciidoctorj.bat"]
+
+[source.x64]
+url = "https://repo1.maven.org/maven2/org/asciidoctor/asciidoctorj/3.1.0/asciidoctorj-3.1.0-bin.zip"
+sha256 = "d9d654a18060c556afff4cd56cd3d199e6668c862e6d30b48d382a6be87f0fc3"
+
+[autoupdate]
+checkver = "{\"url\":\"https://repo1.maven.org/maven2/org/asciidoctor/asciidoctorj/maven-metadata.xml\",\"xpath\":\"/metadata/versioning/latest\"}"
+url_template = "https://repo1.maven.org/maven2/org/asciidoctor/asciidoctorj/$version/asciidoctorj-$version-bin.zip"

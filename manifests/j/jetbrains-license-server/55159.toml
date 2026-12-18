@@ -1,0 +1,16 @@
+name = "jetbrains-license-server"
+version = "55159"
+description = "JetBrains Floating License Server for centralized license management and usage reporting."
+homepage = "https://www.jetbrains.com/license-server/"
+license = "Unknown"
+kind = "app"
+extract_dir = "LicenseService"
+bin = ["bin\\license-server.bat"]
+
+[source.x64]
+url = "https://download.jetbrains.com/lcsrv/license-server-installer.msi"
+sha256 = "4ecdfbce19e294ed490b4bf563a330c640bec53c3dc27c844d6d46f44833fa2c"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://www.jetbrains.com/help/license_server/release_notes.html", regex = "Build\\s+#([\\d.]+)" }

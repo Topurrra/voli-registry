@@ -1,0 +1,23 @@
+name = "xdman"
+version = "9.0.12"
+description = "Fast, resumable download accelerator and streaming video downloader."
+homepage = "https://xtremedownloadmanager.com/"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "PFiles64\\XDM"
+bin = ["xdm-app.exe"]
+shortcuts = [{ target = "xdm-app.exe", name = "Xtreme Download Manager" }]
+
+[source.x64]
+url = "https://github.com/subhra74/xdm/releases/download/9.0.12/xdm-9.0.12-x64.msi"
+sha256 = "6e536338bd3ace9880b5343d7a5b7c88f9bfeddf3e124bce13ea2e2c26cee284"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/subhra74/xdm/releases/download/9.0.12/xdm-9.0.12-arm64.msi"
+sha256 = "7b83cdb4a09e70eda0b084cd11f6d3ea5248f76d3c43823ae4fe89c9f4f55e5a"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/subhra74/xdm/releases/latest\",\"jsonpath\":\"$.tag_name\",\"regex\":\"^(?<tag>v?([\\\\d.]+))$\"}"
+url_template = { x64 = "https://github.com/subhra74/xdm/releases/download/$matchTag/xdm-$version-x64.msi", arm64 = "https://github.com/subhra74/xdm/releases/download/$matchTag/xdm-$version-arm64.msi" }

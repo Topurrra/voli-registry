@@ -1,0 +1,15 @@
+name = "nextai-translator"
+version = "0.6.84"
+description = "Browser extension and cross-platform desktop application for translation based on ChatGPT API."
+homepage = "https://github.com/nextai-translator/nextai-translator"
+license = "AGPL-3.0"
+kind = "app"
+shortcuts = [{ target = "app.exe", name = "NextAI Translator" }]
+
+[source.x64]
+url = "https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.84/NextAI.Translator_0.6.84_x64-setup.exe#/dl.7z"
+sha256 = "d9ef6c052a00b2fc633eb4334eaaa56f3c3e8d72f007c705e764477902769acb"
+
+[autoupdate]
+checkver = { github = "nextai-translator/nextai-translator" }
+url_template = { x64 = "https://github.com/nextai-translator/nextai-translator/releases/download/v$version/NextAI.Translator_$version_x64-setup.exe#/dl.7z" }

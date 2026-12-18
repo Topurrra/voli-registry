@@ -1,0 +1,20 @@
+name = "uniclipboard"
+version = "2.4.0.6"
+description = "Cross-device clipboard synchronization"
+homepage = "https://uniclipboard.app"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = ["unic.exe", "unicd.exe"]
+shortcuts = [{ target = "unic-desktop.exe", name = "Unic" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/UniClipboard/UniClipboard/releases/download/desktop%2Fv2.4.0-build.6/uniclipboard-2.4.0-build.6-windows-amd64-portable.zip"
+sha256 = "2d63b92f9291a3a303aaf2f7e3c7b3eeaa612abfe22e97f923ac5469fdd7699d"
+
+[source.arm64]
+url = "https://github.com/UniClipboard/UniClipboard/releases/download/desktop%2Fv2.4.0-build.6/uniclipboard-2.4.0-build.6-windows-arm64-portable.zip"
+sha256 = "e2ba1583e98624871d8a01aab9d5b22b93fcf4083edd8acb86e9f69d4fc2da02"
+
+[autoupdate]
+checkver = { url = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/latest", regex = "desktop/v(?<product>[\\d.]+)-build\\.(?<build>\\d+)" }

@@ -1,0 +1,16 @@
+name = "markdown-monster"
+version = "5.0.0.2"
+description = "Markdown editing and weblog publishing tool"
+homepage = "https://markdownmonster.west-wind.com"
+license = "Proprietary"
+kind = "app"
+bin = ["mmcli.exe"]
+shortcuts = [{ target = "MarkdownMonster.exe", name = "Markdown Monster" }]
+persist = ["PortableSettings"]
+
+[source.x64]
+url = "https://github.com/RickStrahl/MarkdownMonsterReleases/raw/master/CurrentRelease/MarkdownMonsterPortable.zip"
+sha256 = "4dc63495671e3e88f5119e74589bf16260f5139d4616d8abdcf63d7ddfc15e7b"
+
+[autoupdate]
+checkver = { url = "https://raw.githubusercontent.com/RickStrahl/MarkdownMonsterReleases/master/CurrentRelease/MarkdownMonster_Version.xml", regex = "<Version>([\\d.]+)</Version>" }

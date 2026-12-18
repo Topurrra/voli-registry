@@ -1,0 +1,24 @@
+name = "chatgpt"
+version = "26.1209.5187.0"
+description = "Desktop application for ChatGPT"
+homepage = "https://chatgpt.com/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "app"
+shortcuts = [{ target = "ChatGPT.exe", name = "ChatGPT" }]
+
+[source.x64]
+url = "https://persistent.oaistatic.com/codex-app-prod/releases/26.1209.5187.0/ChatGPT-x64.msix#/dl.zip"
+sha256 = "71ed42793810effecee37660219e158c6ae9b8fbf1233ec30185015cc4d28d8f"
+
+[source.arm64]
+url = "https://persistent.oaistatic.com/codex-app-prod/releases/26.1209.5187.0/ChatGPT-arm64.msix#/dl.zip"
+sha256 = "186b3598cf83bf9084f8baf0f707a62c9270816a2d695df072fbde7bbc342728"
+
+[env]
+CODEX_CLI_PATH = "{dir}\\resources\\codex.exe"
+CODEX_SPARKLE_ENABLED = "false"
+
+[autoupdate]
+checkver = "{\"regex\":\"([\\\\d.]+)\",\"script\":\"(Invoke-WebRequest 'https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix' -Method Head -UseBasicParsing).Headers['x-ms-meta-package_version']\"}"
+url_template = { x64 = "https://persistent.oaistatic.com/codex-app-prod/releases/$version/ChatGPT-x64.msix#/dl.zip", arm64 = "https://persistent.oaistatic.com/codex-app-prod/releases/$version/ChatGPT-arm64.msix#/dl.zip" }

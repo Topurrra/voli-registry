@@ -1,0 +1,15 @@
+name = "zrok"
+version = "2.0.12"
+description = "Geo-scale, next-generation sharing platform built on top of OpenZiti"
+homepage = "https://zrok.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["zrok2.exe"]
+
+[source.x64]
+url = "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz"
+sha256 = "139eb5c3cdadb960fedd45210ce87d7f9cdd60c325a2ce6e253b2e1231d8ab83"
+
+[autoupdate]
+checkver = { github = "openziti/zrok" }
+url_template = { x64 = "https://github.com/openziti/zrok/releases/download/v$version/zrok_$version_windows_amd64.tar.gz" }

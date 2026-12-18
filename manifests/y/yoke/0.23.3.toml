@@ -1,0 +1,15 @@
+name = "yoke"
+version = "0.23.3"
+description = "A Helm-inspired infrastructure-as-code (IaC) package deployer"
+homepage = "https://github.com/yokecd/yoke"
+license = "MIT"
+kind = "app"
+bin = ["yoke.exe"]
+
+[source.x64]
+url = "https://github.com/yokecd/yoke/releases/download/v0.23.3/yoke_v0.23.3_windows_amd64.exe.gz#/yoke.exe.gz"
+sha256 = "5bb410f7347176236c5a6a88d3dd27de415069894bff58de9af6a72a280ee0bf"
+
+[autoupdate]
+checkver = { github = "yokecd/yoke" }
+url_template = { x64 = "https://github.com/yokecd/yoke/releases/download/v$version/yoke_v$version_windows_amd64.exe.gz#/yoke.exe.gz" }

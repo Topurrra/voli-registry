@@ -1,0 +1,15 @@
+name = "goose-acp"
+version = "1.63.0"
+description = "Agent Client Protocol (ACP) server for the goose AI agent."
+homepage = "https://goose-docs.ai/docs/oi-kit/acp/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["goose-acp.exe"]
+
+[source.x64]
+url = "https://github.com/aaif-goose/goose/releases/download/v1.63.0/goose-acp-x86_64-pc-windows-msvc.zip"
+sha256 = "5fcbc6ad7b5d026c75c7f836ac238c342fc7fbb2bf6b11ced43378dbba9a3d66"
+
+[autoupdate]
+checkver = { github = "aaif-goose/goose" }
+url_template = { x64 = "https://github.com/aaif-goose/goose/releases/download/v$version/goose-acp-x86_64-pc-windows-msvc.zip" }

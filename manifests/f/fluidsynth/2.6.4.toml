@@ -1,0 +1,17 @@
+name = "fluidsynth"
+version = "2.6.4"
+description = "Software synthesizer based on the SoundFont 2 specifications."
+homepage = "https://www.fluidsynth.org"
+license = "LGPL-2.1-only"
+kind = "app"
+extract_dir = "fluidsynth-v2.6.4-win10-x64-cpp11"
+
+[source.x64]
+url = "https://github.com/FluidSynth/fluidsynth/releases/download/v2.6.4/fluidsynth-v2.6.4-win10-x64-cpp11.zip"
+sha256 = "c61d0a5df1228b67efed6d7265ca51075153f6d7edb5d38bbb5fc4b806282ac4"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/FluidSynth/fluidsynth/releases\",\"jsonpath\":\"$..assets[?(@.name =~ /win(?!.+glib).+\\\\.zip$/i)].browser_download_url\",\"regex\":\"(?i)download/(?<tag>v?([\\\\d.]+))/(?<prefix>[^\\\"]+)-x(?:64|86)(?<suffix>-[^\\\"]+)?\\\\.zip\"}"

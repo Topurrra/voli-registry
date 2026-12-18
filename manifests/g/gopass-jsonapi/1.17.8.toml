@@ -1,0 +1,22 @@
+name = "gopass-jsonapi"
+version = "1.17.8"
+description = "Gopass Browser Bindings"
+homepage = "https://www.gopass.pw/"
+license = "MIT"
+kind = "app"
+bin = ["gopass-jsonapi.exe"]
+
+[source.x64]
+url = "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.8/gopass-jsonapi-1.17.8-windows-amd64.zip"
+sha256 = "f7bb8c0985e132cce793e249a5077cfe047ad61465cd849acffd8c2cf79ecac0"
+
+[source.arm64]
+url = "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.8/gopass-jsonapi-1.17.8-windows-arm64.zip"
+sha256 = "2c10e043053e9036ed4fc1bc5a9bdd97a766640e62a5aeb0fa56f8bda360e373"
+
+[depends]
+gopass = "*"
+
+[autoupdate]
+checkver = { github = "gopasspw/gopass-jsonapi" }
+url_template = { x64 = "https://github.com/gopasspw/gopass-jsonapi/releases/download/v$version/gopass-jsonapi-$version-windows-amd64.zip", arm64 = "https://github.com/gopasspw/gopass-jsonapi/releases/download/v$version/gopass-jsonapi-$version-windows-arm64.zip" }

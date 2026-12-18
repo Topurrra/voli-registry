@@ -1,0 +1,40 @@
+name = "mise"
+version = "2026.12.8"
+description = "Polyglot tool version manager and task runner"
+homepage = "https://mise.jdx.dev/"
+license = "MIT"
+kind = "app"
+extract_dir = "mise"
+bin = ["bin/mise.exe"]
+
+[source.x64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-windows-x64.zip"
+sha256 = "6775c66b8e07314433dc4bf85850d042a6cd8177c9062a5952d319b748f9f823"
+
+[source.arm64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-windows-arm64.zip"
+sha256 = "eeabab0a14d996666417685b417bf54eed561e07ec6d1de46ffb1d1f6faa08a6"
+
+[source.linux-x64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-linux-x64.tar.gz"
+sha256 = "b0f0dc658641dce5fad063ede414ce040a5c2be4d4355c6f0635df882464abbe"
+extract_dir = "mise"
+
+[source.linux-arm64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-linux-arm64.tar.gz"
+sha256 = "15068f25d579d688ed2a80e5a7488074c3119b62ac626d76de634938791b10a8"
+extract_dir = "mise"
+
+[source.macos-x64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-macos-x64.tar.gz"
+sha256 = "c5dc231c9c4a28ba5784b7492e158fec193db125ea3e3bec595efb42ceae8d1e"
+extract_dir = "mise"
+
+[source.macos-arm64]
+url = "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-macos-arm64.tar.gz"
+sha256 = "4f6c7f7afdbf5286cf3a7c53b36be38012b9f84094611a24b40fc24e83ab617b"
+extract_dir = "mise"
+
+[autoupdate]
+checkver = { github = "jdx/mise" }
+url_template = { x64 = "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.zip", arm64 = "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.zip" }

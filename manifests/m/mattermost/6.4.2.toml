@@ -1,0 +1,20 @@
+name = "mattermost"
+version = "6.4.2"
+description = "Team communication client"
+homepage = "https://mattermost.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["Mattermost.exe"]
+shortcuts = [{ target = "Mattermost.exe", name = "Mattermost" }]
+
+[source.x64]
+url = "https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-win-x64.zip"
+sha256 = "1ecf7c4d2ab52645a3799e118b3803da06d2d4dc691f2a92720cef5bbbe5287c"
+
+[source.arm64]
+url = "https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-win-arm64.zip"
+sha256 = "ddfbd3b1849c28349963b3e53ef48bc735fc94b2e070cf965013bc32b7acb5c7"
+
+[autoupdate]
+checkver = { github = "mattermost/desktop" }
+url_template = { x64 = "https://releases.mattermost.com/desktop/$version/mattermost-desktop-$version-win-x64.zip", arm64 = "https://releases.mattermost.com/desktop/$version/mattermost-desktop-$version-win-arm64.zip" }

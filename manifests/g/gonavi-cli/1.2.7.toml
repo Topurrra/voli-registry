@@ -1,0 +1,19 @@
+name = "gonavi-cli"
+version = "1.2.7"
+description = "A modern lightweight database client built with Wails and React. (CLI)"
+homepage = "https://gonavi.org"
+license = "Apache-2.0"
+kind = "app"
+bin = ["gonavi.exe"]
+
+[source.x64]
+url = "https://github.com/Syngnat/GoNavi/releases/download/v1.2.7/gonavi-cli_1.2.7_windows_amd64.zip"
+sha256 = "3356d7dacaaeb5fa7bcde582303d2fd7cef88267bfce2127f49be8aef47823dc"
+
+[source.arm64]
+url = "https://github.com/Syngnat/GoNavi/releases/download/v1.2.7/gonavi-cli_1.2.7_windows_arm64.zip"
+sha256 = "78da12036cdecd7c646b8c8130d3df2e76205a3689c394f12c6ef2e2312a1622"
+
+[autoupdate]
+checkver = { github = "Syngnat/GoNavi" }
+url_template = { x64 = "https://github.com/Syngnat/GoNavi/releases/download/v$version/gonavi-cli_$version_windows_amd64.zip", arm64 = "https://github.com/Syngnat/GoNavi/releases/download/v$version/gonavi-cli_$version_windows_arm64.zip" }

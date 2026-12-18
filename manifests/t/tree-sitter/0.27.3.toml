@@ -1,0 +1,19 @@
+name = "tree-sitter"
+version = "0.27.3"
+description = "An incremental parsing system for programming tools"
+homepage = "https://tree-sitter.github.io/tree-sitter/"
+license = "MIT"
+kind = "app"
+bin = ["tree-sitter.exe"]
+
+[source.x64]
+url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x64.gz"
+sha256 = "a4f2bfb505eb1eb0bbf77fcc18201208f29eda3302c33d0177e19e990e2efbf6"
+
+[source.arm64]
+url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-arm64.gz"
+sha256 = "97c3da7a3039136e4e92c22dc1c3bf1a1dc6739e5b0cfe45b28ed623241df589"
+
+[autoupdate]
+checkver = { github = "tree-sitter/tree-sitter" }
+url_template = { x64 = "https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-x64.gz", arm64 = "https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-arm64.gz" }

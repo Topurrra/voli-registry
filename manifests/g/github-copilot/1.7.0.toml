@@ -1,0 +1,22 @@
+name = "github-copilot"
+version = "1.7.0"
+description = "GitHub Copilot, an agent-native desktop development environment."
+homepage = "https://github.com/github/app"
+license = "Proprietary"
+kind = "app"
+extract_dir = "PFiles\\GitHub Copilot"
+shortcuts = [{ target = "github.exe", name = "GitHub Copilot" }]
+
+[source.x64]
+url = "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-x64.msi"
+sha256 = "567ef8163a87f3112018e611b29035c576dd6641353dcbbdea5cca0146d9a505"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-arm64.msi"
+sha256 = "f4cc8bf7693b05ca941e7f55fcbdab21efd2ce9215fba473df5a3f83a095d24b"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "github/app" }
+url_template = { x64 = "https://github.com/github/app/releases/download/v$version/GitHub-Copilot-windows-x64.msi", arm64 = "https://github.com/github/app/releases/download/v$version/GitHub-Copilot-windows-arm64.msi" }

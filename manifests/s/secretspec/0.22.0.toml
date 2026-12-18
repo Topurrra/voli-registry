@@ -1,0 +1,19 @@
+name = "secretspec"
+version = "0.22.0"
+description = "A declarative interface for every secret provider."
+homepage = "https://secretspec.dev"
+license = "Apache-2.0"
+kind = "app"
+bin = ["secretspec.exe"]
+
+[source.x64]
+url = "https://github.com/cachix/secretspec/releases/download/v0.22.0/secretspec-x86_64-pc-windows-msvc.zip"
+sha256 = "53f02e909bd07ba508ee51958336e51999e9885370321507a46b22c09022df5e"
+
+[source.arm64]
+url = "https://github.com/cachix/secretspec/releases/download/v0.22.0/secretspec-aarch64-pc-windows-msvc.zip"
+sha256 = "ab1a6df3cce23e123696f15d542976435200587788a33feb7a5880c8daa26aa2"
+
+[autoupdate]
+checkver = { github = "cachix/secretspec" }
+url_template = { x64 = "https://github.com/cachix/secretspec/releases/download/v$version/secretspec-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/cachix/secretspec/releases/download/v$version/secretspec-aarch64-pc-windows-msvc.zip" }

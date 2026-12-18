@@ -1,0 +1,16 @@
+name = "moneymanagerex"
+version = "1.9.5"
+description = "A free, cross-platform personal finance software"
+homepage = "https://moneymanagerex.org/"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "mmex-1.9.5-win64"
+shortcuts = [{ target = "bin\\mmex.exe", name = "Money Manager Ex" }]
+
+[source.x64]
+url = "https://github.com/moneymanagerex/moneymanagerex/releases/download/v1.9.5/mmex-1.9.5-win64-portable.zip"
+sha256 = "835d086d5d0ee97ae7d474ed18ddcbfec92c5a558af0249f9d97b1086e182b40"
+
+[autoupdate]
+checkver = { github = "moneymanagerex/moneymanagerex" }
+url_template = { x64 = "https://github.com/moneymanagerex/moneymanagerex/releases/download/v$version/mmex-$version-win64-portable.zip" }

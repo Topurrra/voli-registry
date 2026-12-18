@@ -1,0 +1,15 @@
+name = "rv"
+version = "0.24.0"
+description = "A declarative R package manager, allowing you to quickly create reproducible projects."
+homepage = "https://a2-ai.github.io/rv-docs/"
+license = "MIT"
+kind = "app"
+bin = ["rv.exe"]
+
+[source.x64]
+url = "https://github.com/A2-ai/rv/releases/download/v0.24.0/rv-v0.24.0-x86_64-pc-windows-msvc.zip"
+sha256 = "79402cc87a5784a0843411db21cdd9438efd6b94191513a2a72a85d5f5d72713"
+
+[autoupdate]
+checkver = { github = "A2-ai/rv" }
+url_template = { x64 = "https://github.com/A2-ai/rv/releases/download/v$version/rv-v$version-x86_64-pc-windows-msvc.zip" }

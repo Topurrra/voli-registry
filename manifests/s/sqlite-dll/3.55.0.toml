@@ -1,0 +1,17 @@
+name = "sqlite-dll"
+version = "3.55.0"
+description = "Precompiled DLLs for SQLite, a small, fast, self-contained, high-reliability and full-featured SQL database engine"
+homepage = "https://www.sqlite.org/"
+license = "Public Domain"
+kind = "app"
+
+[source.x64]
+url = "https://www.sqlite.org/2026/sqlite-dll-win-x64-3550000.zip"
+sha256 = "7a33322371a02704554eace07eeb93d05f424533bd58ca4208c982d944e5e046"
+
+[source.arm64]
+url = "https://www.sqlite.org/2026/sqlite-dll-win-arm64-3550000.zip"
+sha256 = "d8efcd03a9307bfffa1073484436bdab49c2f16d8c5c0a0f0d4c1cbdd6c45ae3"
+
+[autoupdate]
+checkver = { url = "https://www.sqlite.org/download.html", regex = "PRODUCT,([\\d.]+),(?<year>\\d+)/sqlite-dll-win-x64-(?<clean>\\d+)\\.zip" }

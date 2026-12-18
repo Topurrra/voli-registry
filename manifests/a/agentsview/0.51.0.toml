@@ -1,0 +1,19 @@
+name = "agentsview"
+version = "0.51.0"
+description = "Local-first session search, analytics, insights, and token use statistics for coding agents."
+homepage = "https://agentsview.io"
+license = "MIT"
+kind = "app"
+bin = ["agentsview.exe"]
+
+[source.x64]
+url = "https://github.com/kenn-io/agentsview/releases/download/v0.51.0/agentsview_0.51.0_windows_amd64.zip"
+sha256 = "fef906e107204db08022dc397460cdb2b764100ffeb043a4741885aa4c296ffa"
+
+[source.arm64]
+url = "https://github.com/kenn-io/agentsview/releases/download/v0.51.0/agentsview_0.51.0_windows_arm64.zip"
+sha256 = "4bd0b8e77cdad067709cc227a28d942c9f3b9061053866ecaa831654a30c151d"
+
+[autoupdate]
+checkver = { github = "kenn-io/agentsview" }
+url_template = { x64 = "https://github.com/kenn-io/agentsview/releases/download/v$version/agentsview_$version_windows_amd64.zip", arm64 = "https://github.com/kenn-io/agentsview/releases/download/v$version/agentsview_$version_windows_arm64.zip" }

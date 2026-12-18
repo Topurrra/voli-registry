@@ -1,0 +1,16 @@
+name = "cliamp"
+version = "3.0.0"
+description = "A retro terminal music player inspired by Winamp."
+homepage = "https://www.cliamp.stream"
+license = "MIT"
+kind = "app"
+extract_dir = "cliamp-windows-amd64"
+bin = ["cliamp.exe"]
+
+[source.x64]
+url = "https://github.com/bjarneo/cliamp/releases/download/v3.0.0/cliamp-windows-amd64.zip"
+sha256 = "96d254d7fa8bbfc4d865b16304aa19129fbbb193fd6c8082f57891e2ececfaa9"
+
+[autoupdate]
+checkver = { github = "bjarneo/cliamp" }
+url_template = { x64 = "https://github.com/bjarneo/cliamp/releases/download/v$version/cliamp-windows-amd64.zip" }

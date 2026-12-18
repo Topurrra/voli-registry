@@ -1,0 +1,16 @@
+name = "ghostscript"
+version = "10.08.1"
+description = "An interpreter for the PostScript language and for PDF"
+homepage = "https://www.ghostscript.com"
+license = "AGPL-3.0-or-later|Freeware"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/gs10081w64.exe#/dl.7z"
+sha512 = "495f06bd98760fc35eb37fc95c1e5934780bed8934cc0180cac58e66464aa09c92b020ff3d3e622a3ac5db792284444967a59b263c54d5fd364f221295e8852f"
+
+[env]
+PATH = "{dir}\\lib"
+
+[autoupdate]
+checkver = { url = "https://www.ghostscript.com/releases/index.html", regex = "latest release is Ghostscript ([\\d.]+)" }

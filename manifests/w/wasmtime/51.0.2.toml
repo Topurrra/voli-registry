@@ -1,0 +1,21 @@
+name = "wasmtime"
+version = "51.0.2"
+description = "Standalone JIT-style runtime for WebAssembly, using Cranelift"
+homepage = "https://wasmtime.dev"
+license = "Apache-2.0"
+kind = "app"
+bin = ["wasmtime.exe"]
+
+[source.x64]
+url = "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-windows.zip"
+sha256 = "a6f7ecb37e22c52475e2a42577cb3b6ddc6ed5e87647db59a871f18ecb5675bf"
+extract_dir = "wasmtime-v51.0.2-x86_64-windows"
+
+[source.arm64]
+url = "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-aarch64-windows.zip"
+sha256 = "f64ac635056b4fdad01b18780ac88801729acfa1d2b4d4f6634d48bd7d4efea8"
+extract_dir = "wasmtime-v51.0.2-aarch64-windows"
+
+[autoupdate]
+checkver = { github = "bytecodealliance/wasmtime" }
+url_template = { x64 = "https://github.com/bytecodealliance/wasmtime/releases/download/v$version/wasmtime-v$version-x86_64-windows.zip", arm64 = "https://github.com/bytecodealliance/wasmtime/releases/download/v$version/wasmtime-v$version-aarch64-windows.zip" }

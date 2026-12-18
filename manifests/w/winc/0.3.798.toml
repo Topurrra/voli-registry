@@ -1,0 +1,17 @@
+name = "winc"
+version = "0.3.798"
+description = "A lighter, faster, more comfortable desktop editor"
+homepage = "https://winc.si"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = [{ name = "winc", path = "winc.exe", args = "--launcher" }]
+shortcuts = [{ target = "winc.exe", name = "Winc" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.798/Winc-0.3.798-windows-x64-portable.zip"
+sha256 = "1ca4efbbb4508044ae22f017fdebefec851cd6193cc0aab224d3d508ad676e90"
+
+[autoupdate]
+checkver = { github = "DEEIX-AI/Winc" }
+url_template = { x64 = "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-x64-portable.zip" }

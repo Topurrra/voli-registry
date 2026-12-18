@@ -1,0 +1,15 @@
+name = "yt-dlp"
+version = "2026.12.12"
+description = "Command-line audio/video downloader for YouTube and thousands of other sites."
+homepage = "https://github.com/yt-dlp/yt-dlp"
+license = "Unlicense"
+kind = "app"
+bin = ["yt-dlp.exe"]
+
+[source.x64]
+url = "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip"
+sha256 = "838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7"
+
+[autoupdate]
+checkver = { github = "yt-dlp/yt-dlp" }
+url_template = { x64 = "https://github.com/yt-dlp/yt-dlp/releases/download/$version/yt-dlp_win.zip" }

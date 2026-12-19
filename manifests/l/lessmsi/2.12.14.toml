@@ -1,0 +1,16 @@
+name = "lessmsi"
+version = "2.12.14"
+description = "Windows Installer (.msi) files content viewer and extractor."
+homepage = "https://lessmsi.activescott.com"
+license = "MIT"
+kind = "app"
+bin = ["lessmsi.exe"]
+shortcuts = [{ target = "lessmsi-gui.exe", name = "Less MSIérables" }]
+
+[source.x64]
+url = "https://github.com/activescott/lessmsi/releases/download/v2.12.14/lessmsi-v2.12.14.zip"
+sha256 = "450e99a0b081f12385a4543fbb3a59a2410822fee88979a7f59ced2cf52f823e"
+
+[autoupdate]
+checkver = { github = "activescott/lessmsi" }
+url_template = "https://github.com/activescott/lessmsi/releases/download/v$version/lessmsi-v$version.zip"

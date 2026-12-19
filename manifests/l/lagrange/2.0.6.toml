@@ -1,0 +1,17 @@
+name = "lagrange"
+version = "2.0.6"
+description = "A Beautiful Gemini Client"
+homepage = "https://gmi.skyjake.fi/lagrange"
+license = "BSD-2-Clause"
+kind = "app"
+bin = ["lagrange.exe"]
+shortcuts = [{ target = "lagrange.exe", name = "Lagrange" }]
+persist = ["userdata"]
+
+[source.x64]
+url = "https://github.com/skyjake/lagrange/releases/download/v2.0.6/lagrange_v2.0.6_windows-x64_portable.zip"
+sha256 = "d6c8853be00844bf1de285672edd58bb7deec938dd5b46d9ad824e38be2ed24a"
+
+[autoupdate]
+checkver = { github = "skyjake/lagrange" }
+url_template = { x64 = "https://github.com/skyjake/lagrange/releases/download/v$version/lagrange_v$version_windows-x64_portable.zip" }

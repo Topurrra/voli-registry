@@ -1,0 +1,15 @@
+name = "longbridge"
+version = "0.34.1"
+description = "An AI-native command-line tool with 130+ commands covering every Longbridge OpenAPI endpoint, including real-time market data, fundamentals, account management, and trading."
+homepage = "https://open.longbridge.com/docs/cli"
+license = "Apache-2.0"
+kind = "app"
+bin = ["longbridge.exe"]
+
+[source.x64]
+url = "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-windows-amd64.zip"
+sha256 = "39768ba1f6cb53f2243cd92de92fa473018c406953644ec05870f401839dd878"
+
+[autoupdate]
+checkver = { github = "longbridge/longbridge-terminal" }
+url_template = { x64 = "https://github.com/longbridge/longbridge-terminal/releases/download/v$version/longbridge-terminal-windows-amd64.zip" }

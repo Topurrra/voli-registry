@@ -1,0 +1,19 @@
+name = "langsmith-cli"
+version = "0.8.0"
+description = "A coding agent-first CLI for interacting with LangSmith."
+homepage = "https://github.com/langchain-ai/langsmith-cli"
+license = "MIT"
+kind = "app"
+bin = ["langsmith.exe"]
+
+[source.x64]
+url = "https://github.com/langchain-ai/langsmith-cli/releases/download/v0.8.0/langsmith_windows_amd64.zip"
+sha256 = "ce5177f6c577f17fa984d7c42e9a750ed0f00593344e35814bbb77814a533d29"
+
+[source.arm64]
+url = "https://github.com/langchain-ai/langsmith-cli/releases/download/v0.8.0/langsmith_windows_arm64.zip"
+sha256 = "cc723810abcf21c87c894a0236e95d1815205470313803d1a9ef54384742e606"
+
+[autoupdate]
+checkver = { github = "langchain-ai/langsmith-cli" }
+url_template = { x64 = "https://github.com/langchain-ai/langsmith-cli/releases/download/v$version/langsmith_windows_amd64.zip", arm64 = "https://github.com/langchain-ai/langsmith-cli/releases/download/v$version/langsmith_windows_arm64.zip" }

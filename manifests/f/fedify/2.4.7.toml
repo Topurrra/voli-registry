@@ -1,0 +1,15 @@
+name = "fedify"
+version = "2.4.7"
+description = "CLI toolchain for Fedify and debugging ActivityPub"
+homepage = "https://fedify.dev/cli"
+license = "MIT"
+kind = "app"
+bin = ["fedify.exe"]
+
+[source.x64]
+url = "https://github.com/fedify-dev/fedify/releases/download/2.4.7/fedify-cli-2.4.7-windows-x86_64.zip"
+sha256 = "d7ac5e457ecf2d5ddc68c55b8b585c163e05918d2282c5fb920b27a39f1c96ed"
+
+[autoupdate]
+checkver = { github = "fedify-dev/fedify" }
+url_template = { x64 = "https://github.com/fedify-dev/fedify/releases/download/$version/fedify-cli-$version-windows-x86_64.zip" }

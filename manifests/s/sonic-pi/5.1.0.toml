@@ -1,0 +1,22 @@
+name = "sonic-pi"
+version = "5.1.0"
+description = "A code-based music creation and performance tool."
+homepage = "https://sonic-pi.net/"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles64\\Sonic Pi"
+shortcuts = [{ target = "app\\gui\\build\\Release\\sonic-pi.exe", name = "Sonic Pi" }]
+
+[source.x64]
+url = "https://sonic-pi.net/files/releases/v5.1.0/Sonic-Pi-for-Win-x64-v5.1.0.msi"
+sha256 = "1344e2e2316d232ffddb129d7b521f396231e7795558ed1ef051df4919c947ba"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://sonic-pi.net/files/releases/v5.1.0/Sonic-Pi-for-Win-arm64-v5.1.0.msi"
+sha256 = "5fc11e11ffbe474f3df2fb57012b86bd47f4fb001e2c1e96691dcfdee47398cd"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/sonic-pi-net/sonic-pi/releases/latest\",\"regex\":\"^(?<tag>(?:desktop-)?v(?<version>[\\\\d.]+))$\"}"
+url_template = { x64 = "https://sonic-pi.net/files/releases/v$version/Sonic-Pi-for-Win-x64-v$version.msi", arm64 = "https://sonic-pi.net/files/releases/v$version/Sonic-Pi-for-Win-arm64-v$version.msi" }

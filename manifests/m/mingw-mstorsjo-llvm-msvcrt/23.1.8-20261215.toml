@@ -1,0 +1,17 @@
+name = "mingw-mstorsjo-llvm-msvcrt"
+version = "23.1.8-20261215"
+description = "LLVM toolchain based on mingw-w64. (MSVCRT, mstorsjo build)"
+homepage = "https://github.com/mstorsjo/llvm-mingw/"
+license = "GPL-3.0-or-later,ZPL-2.1,Apache-2.0 WITH LLVM-exception,ISC"
+kind = "app"
+extract_dir = "llvm-mingw-20261215-msvcrt-x86_64"
+
+[source.x64]
+url = "https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-msvcrt-x86_64.zip"
+sha256 = "e390be04258b2d8b18d9c62b4cbdca0e91cc590201f4a3ecf0572a14d5c14278"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { github = "mstorsjo/llvm-mingw" }

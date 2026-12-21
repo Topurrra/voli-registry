@@ -1,0 +1,23 @@
+name = "gstreamer"
+version = "1.28.10"
+description = "Open-source library for constructing graphs of media-handling components."
+homepage = "https://gstreamer.freedesktop.org"
+license = "LGPL-2.1-only"
+kind = "app"
+
+[source.x64]
+url = "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.10/msvc/gstreamer-1.0-msvc-x86_64-1.28.10.exe"
+sha256 = "7c43ad886d746267f818e84aeaddafca1f7d41099a35ef0762b7bef181d3df11"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.10/msvc/gstreamer-1.0-msvc-arm64-1.28.10.exe"
+sha256 = "661c3954b81a86036ba988c5b387e9feeaec31920387a6a7d47f4408be92e69d"
+kind = "installer-archive"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { url = "https://gstreamer.freedesktop.org/data/pkg/windows/", regex = "href=\"(?<version>1\\.\\d*[02468]\\.\\d+)/\"" }
+url_template = { x64 = "https://gstreamer.freedesktop.org/data/pkg/windows/$version/msvc/gstreamer-1.0-msvc-x86_64-$version.exe", arm64 = "https://gstreamer.freedesktop.org/data/pkg/windows/$version/msvc/gstreamer-1.0-msvc-arm64-$version.exe" }

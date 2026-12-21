@@ -1,0 +1,19 @@
+name = "beads"
+version = "1.4.1"
+description = "Distributed graph issue tracker for AI agents, powered by Dolt."
+homepage = "https://gastownhall.github.io/beads"
+license = "MIT"
+kind = "app"
+bin = ["bd.exe"]
+
+[source.x64]
+url = "https://github.com/gastownhall/beads/releases/download/v1.4.1/beads_1.4.1_windows_amd64.zip"
+sha256 = "8948e26ecfce22377f80acdb38e0ccba8800edb5b70189dce321c0c31b7f1768"
+
+[source.arm64]
+url = "https://github.com/gastownhall/beads/releases/download/v1.4.1/beads_1.4.1_windows_arm64.zip"
+sha256 = "0f0e60018fc15fb02935654c2040496c1cdedd3507e736a8c7009e29427eeacc"
+
+[autoupdate]
+checkver = { github = "gastownhall/beads" }
+url_template = { x64 = "https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_amd64.zip", arm64 = "https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_arm64.zip" }

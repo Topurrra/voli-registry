@@ -1,0 +1,19 @@
+name = "yesplaymusic"
+version = "3.2.0"
+description = "A better-looking desktop music player for local files, media servers, and plugins."
+homepage = "https://yesplaymusic.0xtangerine.com"
+license = "GPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "YesPlayMusic.exe", name = "YesPlayMusic" }]
+
+[source.x64]
+url = "https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-x64-portable.zip"
+sha256 = "b3a90ebe75d6c1524defab916c96abba9f9297b315b1930aed487df53ef623f2"
+
+[source.arm64]
+url = "https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-arm64-portable.zip"
+sha256 = "721c30b6c78001843f9af41460373ac1f2c91ddefb1386f21e6f39a205500652"
+
+[autoupdate]
+checkver = { github = "qier222/YesPlayMusic" }
+url_template = { x64 = "https://github.com/qier222/YesPlayMusic/releases/download/v$version/YesPlayMusic-$version-windows-x64-portable.zip", arm64 = "https://github.com/qier222/YesPlayMusic/releases/download/v$version/YesPlayMusic-$version-windows-arm64-portable.zip" }

@@ -1,0 +1,16 @@
+name = "basilisk"
+version = "2026.12.20"
+description = "A XUL-based web-browser demonstrating the Unified XUL Platform (UXP). This browser is a close twin to pre-Servo Firefox in how it operates."
+homepage = "https://basilisk-browser.org/"
+license = "MPL-2.0"
+kind = "app"
+extract_dir = "basilisk"
+bin = ["basilisk.exe"]
+shortcuts = [{ target = "basilisk.exe", name = "Basilisk" }]
+
+[source.x64]
+url = "https://dl.basilisk-browser.org/basilisk-20261218230007.win64.7z"
+sha256 = "6dd7081525ad501b49005484ecd7db6e7f6a9a34f6001c17e030bf5de844e7cb"
+
+[autoupdate]
+checkver = { url = "https://basilisk-browser.org/download.html", regex = "(?sm)https://dl.basilisk-browser.org/basilisk-(?<win64>\\d+).win64.7z.*https://dl.basilisk-browser.org/basilisk-(?<win32>\\d+).win32.7z.*basilisk-([\\d.]+)-source" }

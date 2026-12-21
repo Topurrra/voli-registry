@@ -1,0 +1,20 @@
+name = "euro-office"
+version = "9.3.10"
+description = "Office suite that combines text, spreadsheet, presentation and PDF editors allowing to create, view and edit documents."
+homepage = "https://github.com/Euro-Office/DesktopEditors"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = ["DesktopEditors.exe"]
+shortcuts = [{ target = "DesktopEditors.exe", name = "Euro-Office" }]
+
+[source.x64]
+url = "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.10/Euro-Office-DesktopEditors-9.3.10-0-windows-x64.zip"
+sha256 = "770d0476aeb075ace4ae3aed200ce422192ee5cb84dc32ff2b0355db9b93a82a"
+
+[source.arm64]
+url = "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.10/Euro-Office-DesktopEditors-9.3.10-0-windows-arm64.zip"
+sha256 = "40cd2c40ef87c301dcad686c43d4f1dbf7c1d4d178f0a43b39524c5a99f10157"
+
+[autoupdate]
+checkver = { github = "Euro-Office/DesktopEditors" }
+url_template = { x64 = "https://github.com/Euro-Office/DesktopEditors/releases/download/v$version/Euro-Office-DesktopEditors-$matchFileversion-windows-x64.zip", arm64 = "https://github.com/Euro-Office/DesktopEditors/releases/download/v$version/Euro-Office-DesktopEditors-$matchFileversion-windows-arm64.zip" }

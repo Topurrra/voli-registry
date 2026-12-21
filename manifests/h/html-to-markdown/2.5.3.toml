@@ -1,0 +1,19 @@
+name = "html-to-markdown"
+version = "2.5.3"
+description = "A robust html-to-markdown converter that transforms HTML (even entire websites) into clean, readable Markdown."
+homepage = "https://html-to-markdown.com"
+license = "MIT"
+kind = "app"
+bin = ["html2markdown.exe"]
+
+[source.x64]
+url = "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.3/html-to-markdown_Windows_x86_64.zip"
+sha256 = "f6e31dbf614eee3359a81b5bcbe7c7a34e4f3d2c574bee596552d5a2508baa53"
+
+[source.arm64]
+url = "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.3/html-to-markdown_Windows_arm64.zip"
+sha256 = "50b863ac0b4dcac519c6c9fffb42fe8e24b499e8ad513e4bfa9b9a2bdd85021d"
+
+[autoupdate]
+checkver = { github = "JohannesKaufmann/html-to-markdown" }
+url_template = { x64 = "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v$version/html-to-markdown_Windows_x86_64.zip", arm64 = "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v$version/html-to-markdown_Windows_arm64.zip" }

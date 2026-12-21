@@ -1,0 +1,16 @@
+name = "executor"
+version = "2.5.5"
+description = "Multipurpose launcher and more advanced and customizable freeware Windows run replacement and more."
+homepage = "https://executor.dk/"
+license = "MIT"
+kind = "app"
+extract_dir = "Executor64bit"
+bin = ["Executor.exe"]
+
+[source.x64]
+url = "https://github.com/executordk/executor-community/releases/download/v2.5.5/Executor_v2.5.5_64bit.zip"
+sha256 = "ccb4a4a07bac94c79b5a25b38df99a412512ed7c4fe0e9288c81030d1b569639"
+
+[autoupdate]
+checkver = { github = "executordk/executor-community" }
+url_template = { x64 = "https://github.com/executordk/executor-community/releases/download/v$version/Executor_v$version_64bit.zip" }

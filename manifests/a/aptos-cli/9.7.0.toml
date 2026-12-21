@@ -1,0 +1,15 @@
+name = "aptos-cli"
+version = "9.7.0"
+description = "Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. (CLI)"
+homepage = "https://aptosnetwork.com"
+license = "Apache-2.0"
+kind = "app"
+bin = ["aptos.exe"]
+
+[source.x64]
+url = "https://github.com/aptos-labs/aptos-core/releases/download/aptos-cli-v9.7.0/aptos-cli-9.7.0-Windows-x86_64.zip"
+sha256 = "d1121f414f1718fe8e68e12d2d8ead4b88b3c956b1528c4a1648c096e15ebedc"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/aptos-labs/aptos-core/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].assets[?(@.name =~ /aptos-cli/i)].browser_download_url\",\"regex\":\"(?i)download/aptos-cli-v([\\\\d.]+)/aptos-cli\"}"
+url_template = { x64 = "https://github.com/aptos-labs/aptos-core/releases/download/aptos-cli-v$version/aptos-cli-$version-Windows-x86_64.zip" }

@@ -1,0 +1,17 @@
+name = "mixxx"
+version = "2.5.7"
+description = "A free, open-source digital DJ software built for live mixing."
+homepage = "https://mixxx.org/"
+license = "GPL-2.0-or-later"
+kind = "app"
+extract_dir = "Mixxx"
+shortcuts = [{ target = "mixxx.exe", name = "Mixxx" }]
+
+[source.x64]
+url = "https://downloads.mixxx.org/releases/2.5.7/mixxx-2.5.7-win64.msi"
+sha256 = "48c27cc2724134e52f76384afb50daa69c91cdc0c27668b3b7e222cb5ce0fe26"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://mixxx.org/download/", regex = "releases/([\\d.]+)/mixxx-[\\d.]+-win64\\.msi" }
+url_template = { x64 = "https://downloads.mixxx.org/releases/$version/mixxx-$version-win64.msi" }

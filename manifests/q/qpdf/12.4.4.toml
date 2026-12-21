@@ -1,0 +1,21 @@
+name = "qpdf"
+version = "12.4.4"
+description = "A command-line program that does structural, content-preserving transformations on PDF files."
+homepage = "https://qpdf.sourceforge.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["bin\\qpdf.exe", "bin\\fix-qdf.exe"]
+
+[source.x64]
+url = "https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc64.zip"
+sha256 = "1923ff288877af3ed67dcf3cfa2ef17eebb7e7b230f6775beeb2aa85dbd6cdad"
+extract_dir = "qpdf-12.4.4-msvc64"
+
+[source.arm64]
+url = "https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc-arm64.zip"
+sha256 = "8352ba7b6769ffdeadb8750b32d7e4a40003a92f4d88df995a4d8aaf92937ca0"
+extract_dir = "qpdf-12.4.4-msvc-arm64"
+
+[autoupdate]
+checkver = { github = "qpdf/qpdf" }
+url_template = { x64 = "https://github.com/qpdf/qpdf/releases/download/v$version/qpdf-$version-msvc64.zip", arm64 = "https://github.com/qpdf/qpdf/releases/download/v$version/qpdf-$version-msvc-arm64.zip" }

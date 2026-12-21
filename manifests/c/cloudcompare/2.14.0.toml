@@ -4,7 +4,7 @@ description = "3D point cloud and mesh processing software"
 homepage = "https://cloudcompare.org/"
 license = "GPL-2.0-or-later,LGPL-2.0-only"
 kind = "app"
-extract_dir = "CloudCompare_v2.14.0_bin_x64"
+extract_dir = "CloudCompare_v2.14.0.bin_x64"
 bin = ["CloudCompare.exe"]
 shortcuts = [{ target = "CloudCompare.exe", name = "CloudCompare" }]
 

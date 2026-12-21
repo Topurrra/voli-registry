@@ -1,0 +1,22 @@
+name = "cmake"
+version = "4.5.2"
+description = "Family of tools designed to build, test and package software"
+homepage = "https://cmake.org"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["bin\\cmake.exe", "bin\\cmcldeps.exe", "bin\\cpack.exe", "bin\\ctest.exe", "bin\\cmake-gui.exe"]
+shortcuts = [{ target = "bin\\cmake-gui.exe", name = "cmake-gui" }]
+
+[source.x64]
+url = "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip"
+sha256 = "146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d"
+extract_dir = "cmake-4.5.2-windows-x86_64"
+
+[source.arm64]
+url = "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.zip"
+sha256 = "696fd67ef8458fa2884e2f04062045d042be4cd6eff7340bb1103dda5cdeca81"
+extract_dir = "cmake-4.5.2-windows-arm64"
+
+[autoupdate]
+checkver = { url = "https://cmake.org/download/", regex = "Latest Release \\(([\\d.]+)\\)" }
+url_template = { x64 = "https://github.com/Kitware/CMake/releases/download/v$version/cmake-$version-windows-x86_64.zip", arm64 = "https://github.com/Kitware/CMake/releases/download/v$version/cmake-$version-windows-arm64.zip" }

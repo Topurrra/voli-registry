@@ -1,0 +1,21 @@
+name = "sophia-script"
+version = "8.2.0"
+description = "Sophia Script for Windows (Windows 11, PowerShell 5.1). The most advanced PowerShell module on GitHub for fine-tuning Windows and automating routine tasks."
+homepage = "https://github.com/farag2/Sophia-Script-for-Windows"
+license = "MIT"
+kind = "app"
+bin = [{ name = "Sophia", path = "powershell.exe", args = "-NoProfile -ExecutionPolicy Bypass -File \"$dir\\Sophia.ps1\"" }, { name = "SophiaScript", path = "powershell.exe", args = "-NoProfile -ExecutionPolicy Bypass -File \"$dir\\Sophia.ps1\"" }]
+
+[source.x64]
+url = "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.2.0/Sophia.Script.for.Windows.11.v8.2.0.zip"
+sha256 = "e231c582f1d0e46cea184efcc3edcc3b52b344c14d322bcc52594a1d7c33aad7"
+extract_dir = "Sophia_Script_for_Windows_11_v8.2.0"
+
+[source.arm64]
+url = "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.2.0/Sophia.Script.for.Windows.11.Arm.v8.2.0.zip"
+sha256 = "7a124f5ea3e31623c2f9624d4d0087facd170f4a98ef04e282fa0f43a536a584"
+extract_dir = "Sophia_Script_for_Windows_11_Arm_v8.2.0"
+
+[autoupdate]
+checkver = { github = "farag2/Sophia-Script-for-Windows" }
+url_template = { x64 = "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$version/Sophia.Script.for.Windows.11.v$version.zip", arm64 = "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$version/Sophia.Script.for.Windows.11.Arm.v$version.zip" }

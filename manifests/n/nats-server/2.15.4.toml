@@ -1,0 +1,21 @@
+name = "nats-server"
+version = "2.15.4"
+description = "High-Performance server for NATS.io, the cloud and edge native messaging system"
+homepage = "https://nats.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["nats-server.exe"]
+
+[source.x64]
+url = "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-windows-amd64.zip"
+sha256 = "77775b4a249eaceb3c582c3332cd8861ad0588fbdfaef07107cacb8ab601530e"
+extract_dir = "nats-server-v2.15.4-windows-amd64"
+
+[source.arm64]
+url = "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-windows-arm64.zip"
+sha256 = "62d476b06dcb4ee9504d6607b71ee74cd5485afc3c2203fcf55667f189696074"
+extract_dir = "nats-server-v2.15.4-windows-arm64"
+
+[autoupdate]
+checkver = { github = "nats-io/nats-server" }
+url_template = { x64 = "https://github.com/nats-io/nats-server/releases/download/v$version/nats-server-v$version-windows-amd64.zip", arm64 = "https://github.com/nats-io/nats-server/releases/download/v$version/nats-server-v$version-windows-arm64.zip" }

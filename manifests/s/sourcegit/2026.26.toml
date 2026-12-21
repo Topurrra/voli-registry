@@ -1,0 +1,22 @@
+name = "sourcegit"
+version = "2026.26"
+description = "Open-source GUI client for git users."
+homepage = "https://github.com/sourcegit-org/sourcegit"
+license = "MIT"
+kind = "app"
+extract_dir = "SourceGit"
+bin = ["SourceGit.exe"]
+shortcuts = [{ target = "SourceGit.exe", name = "SourceGit" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/sourcegit-org/sourcegit/releases/download/v2026.26/sourcegit_2026.26.win-x64.zip"
+sha256 = "3323805241ae95bad2da6ff0e4a60f03e9d3b1aea8a7afa7142c05e294c2f766"
+
+[source.arm64]
+url = "https://github.com/sourcegit-org/sourcegit/releases/download/v2026.26/sourcegit_2026.26.win-arm64.zip"
+sha256 = "58c06dc559f34ddb1e77c92134c6a6a950187ad20eff5a3c9d320702fda239a7"
+
+[autoupdate]
+checkver = { github = "sourcegit-org/sourcegit" }
+url_template = { x64 = "https://github.com/sourcegit-org/sourcegit/releases/download/v$version/sourcegit_$version.win-x64.zip", arm64 = "https://github.com/sourcegit-org/sourcegit/releases/download/v$version/sourcegit_$version.win-arm64.zip" }

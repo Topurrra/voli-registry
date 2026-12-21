@@ -1,0 +1,22 @@
+name = "oxideterm"
+version = "2.5.6"
+description = "AI-native workspace for local shells and remote machines."
+homepage = "https://oxideterm.app"
+license = "GPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "oxideterm-native.exe", name = "OxideTerm" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_x64_portable.zip"
+sha256 = "0344bfc2de5d9c58b225c28f440d59188163dd8180416d1752632f56a6be3287"
+extract_dir = "OxideTerm_2.5.6_windows_x64_portable"
+
+[source.arm64]
+url = "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_arm64_portable.zip"
+sha256 = "8139d7a9fbf5668274a6b8024d9e0af96e6897e65be4f8198102e004343c7f28"
+extract_dir = "OxideTerm_2.5.6_windows_arm64_portable"
+
+[autoupdate]
+checkver = { github = "AnalyseDeCircuit/oxideterm" }
+url_template = { x64 = "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v$version/OxideTerm_$version_windows_x64_portable.zip", arm64 = "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v$version/OxideTerm_$version_windows_arm64_portable.zip" }

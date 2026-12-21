@@ -1,0 +1,19 @@
+name = "skillshare"
+version = "0.38.8"
+description = "Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+homepage = "https://skillshare.runkids.cc"
+license = "MIT"
+kind = "app"
+bin = ["skillshare.exe"]
+
+[source.x64]
+url = "https://github.com/runkids/skillshare/releases/download/v0.38.8/skillshare_0.38.8_windows_amd64.zip"
+sha256 = "a145de3020d4ac58ecbe0ee9f59cde22aebf0851cd821ef1017b71051b74f7a6"
+
+[source.arm64]
+url = "https://github.com/runkids/skillshare/releases/download/v0.38.8/skillshare_0.38.8_windows_arm64.zip"
+sha256 = "43beb672a7b46c0bc86608222bb3eeb7eaee1ea675a86735f033d2cf1d639392"
+
+[autoupdate]
+checkver = { github = "runkids/skillshare" }
+url_template = { x64 = "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_amd64.zip", arm64 = "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_arm64.zip" }

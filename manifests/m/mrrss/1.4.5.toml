@@ -1,0 +1,20 @@
+name = "mrrss"
+version = "1.4.5"
+description = "A modern, cross-platform desktop RSS reader."
+homepage = "https://github.com/WCY-dt/MrRSS"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "MrRSS.exe", name = "MrRSS" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-amd64-portable.zip"
+sha256 = "48119535378d33f1ec724bd6a41e0f58111cea2ad9a29bdb488034bd2ae6f40d"
+
+[source.arm64]
+url = "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-arm64-portable.zip"
+sha256 = "912802c4119cfe3b4441ed1e5ea85cdd0a938654f0639a93a3fac7d53b711bee"
+
+[autoupdate]
+checkver = { github = "WCY-dt/MrRSS" }
+url_template = { x64 = "https://github.com/WCY-dt/MrRSS/releases/download/v$version/MrRSS-$version-windows-amd64-portable.zip", arm64 = "https://github.com/WCY-dt/MrRSS/releases/download/v$version/MrRSS-$version-windows-arm64-portable.zip" }

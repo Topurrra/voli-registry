@@ -1,0 +1,17 @@
+name = "github"
+version = "4.0.1"
+description = "Extend your GitHub workflow beyond your browser."
+homepage = "https://desktop.github.com/"
+license = "MIT"
+kind = "app"
+extract_dir = "lib\\net45"
+bin = ["GitHubDesktop.exe"]
+shortcuts = [{ target = "GitHubDesktop.exe", name = "GitHub Desktop" }]
+
+[source.x64]
+url = "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktop-4.0.1-x64-full.nupkg"
+sha256 = "358b7fd6fbb3733996b0bddf96e54b42e4bacc9d21d9de31dd8afa1851d660b3"
+
+[autoupdate]
+checkver = { github = "desktop/desktop" }
+url_template = { x64 = "https://github.com/desktop/desktop/releases/download/release-$version/GitHubDesktop-$version-x64-full.nupkg" }

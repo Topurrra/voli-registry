@@ -1,0 +1,24 @@
+name = "gonavi"
+version = "1.2.8"
+description = "A modern lightweight database client built with Wails and React."
+homepage = "https://gonavi.org"
+license = "Apache-2.0"
+kind = "app"
+shortcuts = [{ target = "GoNavi.exe", name = "GoNavi" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Amd64-Portable.zip"
+sha256 = "3d1ceadf2fa5aacc23287529279ca8c3bc579ca22880d8240d6e2770639a3d88"
+
+[source.arm64]
+url = "https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Arm64-Portable.zip"
+sha256 = "c42ece129ec697bbf8b6dd5644c9d486dc1b5e5a7119441db5eac58ee1e5406d"
+
+[env]
+GONAVI_DATA_ROOT = "{dir}\\data"
+GONAVI_LOG_DIR = "{dir}\\data\\logs"
+
+[autoupdate]
+checkver = { github = "Syngnat/GoNavi" }
+url_template = { x64 = "https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Amd64-Portable.zip", arm64 = "https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Arm64-Portable.zip" }

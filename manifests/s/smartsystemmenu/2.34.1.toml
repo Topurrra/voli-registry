@@ -1,0 +1,17 @@
+name = "smartsystemmenu"
+version = "2.34.1"
+description = "A tool extends system menu of all windows in the system."
+homepage = "https://github.com/AlexanderPro/SmartSystemMenu"
+license = "MIT"
+kind = "app"
+bin = ["SmartSystemMenu.exe"]
+shortcuts = [{ target = "SmartSystemMenu.exe", name = "SmartSystemMenu" }]
+persist = ["SmartSystemMenu.xml"]
+
+[source.x64]
+url = "https://github.com/AlexanderPro/SmartSystemMenu/releases/download/v2.34.1/SmartSystemMenu_v2.34.1.zip"
+sha256 = "d468493abfa98564ceb78e0911e1c10d0b32459eeb8d60aae3800d00db69d502"
+
+[autoupdate]
+checkver = { github = "AlexanderPro/SmartSystemMenu" }
+url_template = "https://github.com/AlexanderPro/SmartSystemMenu/releases/download/v$version/SmartSystemMenu_v$version.zip"

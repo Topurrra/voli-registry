@@ -1,0 +1,15 @@
+name = "opencodex"
+version = "2.100.30"
+description = "Universal provider proxy for OpenAI Codex and Claude Code"
+homepage = "https://opencodex.me"
+license = "MIT"
+kind = "app"
+bin = ["ocx.exe", { name = "opencodex", path = "ocx.exe" }]
+
+[source.x64]
+url = "https://github.com/lidge-jun/opencodex/releases/download/v2.100.30/ocx-2.100.30-bun-windows-x64.zip"
+sha256 = "fc81ec33f1d2217cf7a339234aa7679932cb79f57b4147f489a7b54bbdccb0d1"
+
+[autoupdate]
+checkver = { github = "lidge-jun/opencodex" }
+url_template = { x64 = "https://github.com/lidge-jun/opencodex/releases/download/v$version/ocx-$version-bun-windows-x64.zip" }

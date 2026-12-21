@@ -1,0 +1,15 @@
+name = "kaf"
+version = "1.0.0"
+description = "Modern CLI for Apache Kafka"
+homepage = "https://github.com/birdayz/kaf"
+license = "Apache-2.0"
+kind = "app"
+bin = ["kaf.exe"]
+
+[source.x64]
+url = "https://github.com/birdayz/kaf/releases/download/v1.0.0/kaf_v1.0.0_windows_amd64.zip"
+sha256 = "c008c1a3cd9c4ea67b2c58b7d92a7db33347e116632d5b75405849566d6522e0"
+
+[autoupdate]
+checkver = { github = "birdayz/kaf" }
+url_template = { x64 = "https://github.com/birdayz/kaf/releases/download/v$version/kaf_v$version_windows_amd64.zip" }

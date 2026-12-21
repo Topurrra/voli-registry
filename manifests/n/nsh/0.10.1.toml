@@ -1,0 +1,20 @@
+name = "nsh"
+version = "0.10.1"
+description = "Command-line tools and runtimes for building Native Shell apps with TSX and Rust."
+homepage = "https://nsh.dev"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "nsh"
+bin = ["bin\\nsh.exe"]
+
+[source.x64]
+url = "https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-x86_64.zip"
+sha256 = "85f8fd4be215834b92863a0fe882bab6fd4a35873017730331e6d3f253d0b896"
+
+[source.arm64]
+url = "https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-arm64.zip"
+sha256 = "925eee18999207fdc5fec95db7b54af9003e67ba26c4bd89baf33cb0905fac76"
+
+[autoupdate]
+checkver = { github = "longbridge/nsh" }
+url_template = { x64 = "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-x86_64.zip", arm64 = "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-arm64.zip" }

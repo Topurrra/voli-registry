@@ -1,0 +1,19 @@
+name = "ngrok"
+version = "3.39.16"
+description = "ngrok is your app's front door. ngrok is a globally distributed reverse proxy that secures, protects and accelerates your applications and network services, no matter where you run them. ngrok supports delivering HTTP, TLS or TCP-based applications."
+homepage = "https://ngrok.com/"
+license = "Freeware"
+kind = "app"
+bin = ["ngrok.exe"]
+
+[source.x64]
+url = "https://bin.ngrok.com/a/5k3NJ8XX4kD/ngrok-v3-3.39.16-windows-amd64.zip"
+sha256 = "7e052306819823e3412099d5250ac43f07c2caf5059b7416c9884528f6468834"
+
+[source.arm64]
+url = "https://bin.ngrok.com/a/aLAhns9rYb2/ngrok-v3-3.39.16-windows-arm64.zip"
+sha256 = "9b257e306da6c95ef25f0c69e5dbc9b073a5e037dab8e37e1bf9f67b57b3d4c1"
+
+[autoupdate]
+checkver = { url = "https://ngrok.com/download/archive/ngrok/ngrok-v3/stable/ngrok_archive", regex = "/a/(?<hash64bit>\\w+)/ngrok-v[\\d.]+-([\\d.]+)-windows-amd64.zip(?:.|\\n)+?/a/(?<hashArm64>\\w+)/ngrok-v[\\d.]+-[\\d.]+-windows-arm64.zip(?:.|\\n)+?/a/(?<hash32bit>\\w+)/ngrok-v[\\d.]+-[\\d.]+-windows-386.zip" }
+url_template = { x64 = "https://bin.ngrok.com/a/$matchHash64bit/ngrok-v$majorVersion-$version-windows-amd64.zip", arm64 = "https://bin.ngrok.com/a/$matchHasharm64/ngrok-v$majorVersion-$version-windows-arm64.zip" }

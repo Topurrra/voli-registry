@@ -1,0 +1,18 @@
+name = "azure-kubelogin"
+version = "0.2.23"
+description = "A client-go credential (exec) plugin implementing Azure authentication."
+homepage = "https://azure.github.io/kubelogin/"
+license = "MIT"
+kind = "app"
+
+[source.x64]
+url = "https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip"
+sha256 = "5a2e51d41e0ea8107c959d35d42ff2ac9cdb22b0586faddee34186bac2ee6342"
+
+[source.arm64]
+url = "https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-arm64.zip"
+sha256 = "1844de8f18925d3dec5917f15f5a1f1ae2624994a31aeca1996339813b99ecd7"
+
+[autoupdate]
+checkver = { github = "Azure/kubelogin" }
+url_template = { x64 = "https://github.com/Azure/kubelogin/releases/download/v$version/kubelogin-win-amd64.zip", arm64 = "https://github.com/Azure/kubelogin/releases/download/v$version/kubelogin-win-arm64.zip" }

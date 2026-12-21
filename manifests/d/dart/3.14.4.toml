@@ -1,0 +1,22 @@
+name = "dart"
+version = "3.14.4"
+description = "SDK for the Dart programming language"
+homepage = "https://dart.dev/"
+license = "BSD-3-Clause"
+kind = "app"
+extract_dir = "dart-sdk"
+
+[source.x64]
+url = "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-windows-x64-release.zip"
+sha256 = "b57628aae2e7c0a98c158365fab4d1dd48be9c1000aae15913d3d577c7bee7f2"
+
+[source.arm64]
+url = "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-windows-arm64-release.zip"
+sha256 = "94bf1dd3d54be1e47aa2338faa0779aef8d332810fac03c2461b051d2b9332a3"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.version\",\"url\":\"https://storage.googleapis.com/dart-archive/channels/stable/release/latest/VERSION\"}"
+url_template = { x64 = "https://storage.googleapis.com/dart-archive/channels/stable/release/$version/sdk/dartsdk-windows-x64-release.zip", arm64 = "https://storage.googleapis.com/dart-archive/channels/stable/release/$version/sdk/dartsdk-windows-arm64-release.zip" }

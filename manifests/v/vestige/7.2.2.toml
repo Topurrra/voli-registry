@@ -1,0 +1,19 @@
+name = "vestige"
+version = "7.2.2"
+description = "A local-first guardrail and causal memory ledger for AI coding agents."
+homepage = "https://samvallad33.github.io/vestige/"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = ["vestige.exe", "vestige-mcp.exe", "vestige-hook.exe", "vestige-restore.exe", "vestige-upgrade.exe"]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/samvallad33/vestige/releases/download/v7.2.2/vestige-mcp-x86_64-pc-windows-msvc.zip"
+sha256 = "707006c2de27b59764723db71f118e5d7432dba5bd64c5cf611e003d98eb1fb9"
+
+[env]
+VESTIGE_DATA_DIR = "{dir}\\data"
+
+[autoupdate]
+checkver = { github = "samvallad33/vestige" }
+url_template = { x64 = "https://github.com/samvallad33/vestige/releases/download/v$version/vestige-mcp-x86_64-pc-windows-msvc.zip" }

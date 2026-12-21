@@ -1,0 +1,15 @@
+name = "onefetch"
+version = "3.5.0"
+description = "Git repository summary on terminal"
+homepage = "https://github.com/o2sh/onefetch"
+license = "MIT"
+kind = "app"
+bin = ["onefetch.exe"]
+
+[source.x64]
+url = "https://github.com/o2sh/onefetch/releases/download/3.5.0/onefetch-win.tar.gz"
+sha256 = "4ac9964438cda4ba473313307499dd08ea97da8ce38ab8fd0a1b3bcf231b1630"
+
+[autoupdate]
+checkver = { github = "o2sh/onefetch" }
+url_template = { x64 = "https://github.com/o2sh/onefetch/releases/download/$version/onefetch-win.tar.gz" }

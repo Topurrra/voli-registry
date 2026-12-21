@@ -1,0 +1,19 @@
+name = "vsd"
+version = "0.6.0"
+description = "A command-line utility for downloading streams from DASH .mpd manifests and HLS .m3u8 playlists."
+homepage = "https://clitic.github.io/vsd/"
+license = "Apache-2.0|MIT"
+kind = "app"
+bin = ["vsd.exe"]
+
+[source.x64]
+url = "https://github.com/clitic/vsd/releases/download/vsd-0.6.0/vsd-0.6.0-x86_64-pc-windows-msvc.zip"
+sha256 = "50ee7ba3dbbff2f709131b5d35ba3ac1c8fc4332136e3549f94ac64f8089b5e0"
+
+[source.arm64]
+url = "https://github.com/clitic/vsd/releases/download/vsd-0.6.0/vsd-0.6.0-aarch64-pc-windows-msvc.zip"
+sha256 = "9c84444330b0e72a0ea4a85d9cfe4d1303b7f2d132f90e121032928c20e62517"
+
+[autoupdate]
+checkver = { github = "clitic/vsd" }
+url_template = { x64 = "https://github.com/clitic/vsd/releases/download/vsd-$version/vsd-$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/clitic/vsd/releases/download/vsd-$version/vsd-$version-aarch64-pc-windows-msvc.zip" }

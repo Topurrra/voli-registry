@@ -1,0 +1,16 @@
+name = "mujoco"
+version = "4.2.0"
+description = "Multi-Joint dynamics with Contact. A general purpose physics simulator."
+homepage = "https://mujoco.org/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["bin\\simulate.exe"]
+shortcuts = [{ target = "bin\\simulate.exe", name = "MuJoCo Simulate" }]
+
+[source.x64]
+url = "https://github.com/google-deepmind/mujoco/releases/download/4.2.0/mujoco-4.2.0-windows-x86_64.zip"
+sha256 = "3e423ba77687a34cdca54d25db443542708c746a46373e7e0673006c699872ff"
+
+[autoupdate]
+checkver = { github = "google-deepmind/mujoco" }
+url_template = { x64 = "https://github.com/google-deepmind/mujoco/releases/download/$version/mujoco-$version-windows-x86_64.zip" }

@@ -1,0 +1,16 @@
+name = "mina-sshd"
+version = "2.21.0"
+description = "A 100% pure java library to support the SSH protocols on both the client and server side."
+homepage = "https://mina.apache.org/sshd-project/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "apache-sshd-2.21.0"
+bin = ["bin\\scp.bat", "bin\\sftp.bat", "bin\\ssh-keyscan.bat", "bin\\ssh.bat", "bin\\sshd.bat"]
+
+[source.x64]
+url = "https://dlcdn.apache.org/mina/sshd/2.21.0/apache-sshd-2.21.0.tar.gz"
+sha512 = "41e9e6e24b2cc6c078a6c34d331e5d5ef460bcd2d22081e6b3860d175b02f8ba48402cd33530598bbd0376c63405c42be4a3da2bb0513d2c2a21a040d79f6d2a"
+
+[autoupdate]
+checkver = { url = "https://mina.apache.org/sshd-project/downloads.html", regex = "Latest SSHD Release: (\\d+(?:\\.\\d+)+)" }
+url_template = "https://dlcdn.apache.org/mina/sshd/$version/apache-sshd-$version.tar.gz"

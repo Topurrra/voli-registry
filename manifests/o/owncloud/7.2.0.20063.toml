@@ -1,0 +1,18 @@
+name = "owncloud"
+version = "7.2.0.20063"
+description = "The ownCloud Desktop Client is a tool to synchronize files from ownCloud Server with your computer."
+homepage = "https://owncloud.com/"
+license = "GPL-2.0"
+kind = "app"
+extract_dir = "PFiles\\ownCloud"
+bin = ["owncloudcmd.exe", { name = "owncloud", path = "owncloudcmd.exe" }]
+shortcuts = [{ target = "owncloud.exe", name = "ownCloud" }]
+
+[source.x64]
+url = "https://download.owncloud.com/desktop/ownCloud/stable/7.2.0.20063/win/ownCloud-7.2.0.20063.x64.msi"
+sha256 = "633054823376fa1590ed467dc45e44ab8c70b3ea60004727b4849ef61eaa190c"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { url = "https://owncloud.com/desktop-app/", regex = "ownCloud-([\\d.]+).x64.msi" }
+url_template = { x64 = "https://download.owncloud.com/desktop/ownCloud/stable/$version/win/ownCloud-$version.x64.msi" }

@@ -1,0 +1,20 @@
+name = "pocketbase"
+version = "0.43.3"
+description = "Open Source realtime backend in 1 file"
+homepage = "https://pocketbase.io"
+license = "MIT"
+kind = "app"
+bin = ["pocketbase.exe"]
+persist = ["pb_data", "pb_migrations"]
+
+[source.x64]
+url = "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.43.3/pocketbase_0.43.3_windows_amd64.zip"
+sha256 = "803d660b16799070b7fcc5198dd1fb2223c92cce4700afd443968952a119a687"
+
+[source.arm64]
+url = "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.43.3/pocketbase_0.43.3_windows_arm64.zip"
+sha256 = "21729941251997f0217ee5b9680d99ba57d02f09a475fd198bc5a37c5d7ac516"
+
+[autoupdate]
+checkver = { url = "https://ganigeorgiev.com/api/collections/releases/records?page=1&perPage=30&filter=(channel.repository%3D%22zp5ouhdxhh8k2o0%22)&sort=-created&skipTotal=1&expand=channel", regex = "^v?(\\d+(?:\\.\\d+)+)$" }
+url_template = { x64 = "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v$version/pocketbase_$version_windows_amd64.zip", arm64 = "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v$version/pocketbase_$version_windows_arm64.zip" }

@@ -1,0 +1,15 @@
+name = "aztfexport"
+version = "0.21.1"
+description = "A tool to bring your existing Azure resources under the management of Terraform."
+homepage = "https://azure.github.io/aztfexport/"
+license = "MIT"
+kind = "app"
+bin = ["aztfexport.exe"]
+
+[source.x64]
+url = "https://github.com/Azure/aztfexport/releases/download/v0.21.1/aztfexport_v0.21.1_windows_amd64.zip"
+sha256 = "4d50ec83f3031b5afac1d94a32c61510a09ba86d15102b76da2064b64fc2806b"
+
+[autoupdate]
+checkver = { github = "Azure/aztfexport" }
+url_template = { x64 = "https://github.com/Azure/aztfexport/releases/download/v$version/aztfexport_v$version_windows_amd64.zip" }

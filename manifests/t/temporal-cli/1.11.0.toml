@@ -1,0 +1,19 @@
+name = "temporal-cli"
+version = "1.11.0"
+description = "Command-line interface for running Temporal Server and interacting with Workflows, Activities, Namespaces, and other parts of Temporal"
+homepage = "https://docs.temporal.io/cli"
+license = "MIT"
+kind = "app"
+bin = ["temporal.exe"]
+
+[source.x64]
+url = "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_windows_amd64.zip"
+sha256 = "73d53064380794bf3e411bc5e378be64988314114c0c09bcf4bdd637bf57e8cb"
+
+[source.arm64]
+url = "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_windows_arm64.zip"
+sha256 = "2ce4f9975776016adc2dc7a7b3ccfa6b70cfb7d532ede3315f36329639eb6f27"
+
+[autoupdate]
+checkver = { github = "temporalio/cli" }
+url_template = { x64 = "https://github.com/temporalio/cli/releases/download/v$version/temporal_cli_$version_windows_amd64.zip", arm64 = "https://github.com/temporalio/cli/releases/download/v$version/temporal_cli_$version_windows_arm64.zip" }

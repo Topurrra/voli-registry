@@ -1,0 +1,15 @@
+name = "arduino-cli"
+version = "1.6.1"
+description = "Arduino command line interface"
+homepage = "https://arduino.github.io/arduino-cli/latest/"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["arduino-cli.exe"]
+
+[source.x64]
+url = "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.zip"
+sha256 = "af2575009a30a0e7963985322857c8ec2439f8ed026c06f293219ee314f99d87"
+
+[autoupdate]
+checkver = { github = "arduino/arduino-cli" }
+url_template = { x64 = "https://github.com/arduino/arduino-cli/releases/download/v$version/arduino-cli_$version_Windows_64bit.zip" }

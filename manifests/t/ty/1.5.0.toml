@@ -1,0 +1,19 @@
+name = "ty"
+version = "1.5.0"
+description = "An extremely fast Python type checker and language server, written in Rust."
+homepage = "https://docs.astral.sh/ty/"
+license = "MIT"
+kind = "app"
+bin = ["ty.exe"]
+
+[source.x64]
+url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-x86_64-pc-windows-msvc.zip"
+sha256 = "6178f2e7631fff8021a6cdcb89a0720ea5139c73a90c765988e75d6fbba5da41"
+
+[source.arm64]
+url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-aarch64-pc-windows-msvc.zip"
+sha256 = "2a5545b2275ccaaff7e77967090c321ca4473c6005e1e7eb0f936e36aa7c86d0"
+
+[autoupdate]
+checkver = { github = "astral-sh/ty" }
+url_template = { x64 = "https://github.com/astral-sh/ty/releases/download/$version/ty-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/astral-sh/ty/releases/download/$version/ty-aarch64-pc-windows-msvc.zip" }

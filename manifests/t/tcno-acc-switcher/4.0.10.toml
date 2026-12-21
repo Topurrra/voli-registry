@@ -1,0 +1,15 @@
+name = "tcno-acc-switcher"
+version = "4.0.10"
+description = "A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!"
+homepage = "https://github.com/TCNOco/TcNo-Acc-Switcher"
+license = "GPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "TcNo-Acc-Switcher.exe", name = "TcNo Account Switcher" }]
+
+[source.x64]
+url = "https://github.com/TCNOco/TcNo-Acc-Switcher/releases/download/v4.0.10/TcNo-Acc-Switcher.7z"
+sha256 = "b9099363ac9945633b09a1d059dbc6d62c8482d08903a9d4c7710fecfeb6251f"
+
+[autoupdate]
+checkver = { github = "TCNOco/TcNo-Acc-Switcher" }
+url_template = { x64 = "https://github.com/TCNOco/TcNo-Acc-Switcher/releases/download/v$version/TcNo-Acc-Switcher.7z" }

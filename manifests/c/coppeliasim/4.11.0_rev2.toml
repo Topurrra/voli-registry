@@ -1,0 +1,15 @@
+name = "coppeliasim"
+version = "4.11.0_rev2"
+description = "Create, compose and simulate any robot."
+homepage = "https://www.coppeliarobotics.com"
+license = "CoppeliaSim Educational License"
+kind = "app"
+bin = ["coppeliaSim.exe"]
+shortcuts = [{ target = "coppeliaSim.exe", name = "CoppeliaSim Edu" }]
+
+[source.x64]
+url = "https://downloads.coppeliarobotics.com/V4_11_0_rev2/CoppeliaSim_Edu_V4_11_0_rev2_Win.zip"
+sha256 = "928a364b0a93c4c7333dd2131308fde7b0ab4edf639462212cf226b1d9f73a81"
+
+[autoupdate]
+checkver = { url = "https://www.coppeliarobotics.com/downloads?flavor=edu&platform=win-x86_64-zip", regex = "CoppeliaSim_Edu_V(\\d+)_(\\d+)_(\\d+)?(_rev[\\d]+)?_?Win\\.zip" }

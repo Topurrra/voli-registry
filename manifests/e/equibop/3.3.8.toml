@@ -1,0 +1,21 @@
+name = "equibop"
+version = "3.3.8"
+description = "A Vesktop fork aiming to give you a snappier Discord experience with additional plugins, custom splashes, and extra features."
+homepage = "https://github.com/Equicord/Equibop"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["Equibop.exe"]
+shortcuts = [{ target = "Equibop.exe", name = "Equicord Desktop" }]
+persist = ["Data"]
+
+[source.x64]
+url = "https://github.com/Equicord/Equibop/releases/download/v3.3.8/Equibop-3.3.8-win.zip"
+sha256 = "8b435e49d6f4b7d6f616d0fd247ce499ca04d1c8482d0ab4ba8aebbce1c474fc"
+
+[source.arm64]
+url = "https://github.com/Equicord/Equibop/releases/download/v3.3.8/Equibop-3.3.8-arm64-win.zip"
+sha256 = "731b4057d96ef6a39a41b25baf3adc4bb453546cc7143ffe498b9d7d92121e95"
+
+[autoupdate]
+checkver = { github = "Equicord/Equibop" }
+url_template = { x64 = "https://github.com/Equicord/Equibop/releases/download/v$version/Equibop-$version-win.zip", arm64 = "https://github.com/Equicord/Equibop/releases/download/v$version/Equibop-$version-arm64-win.zip" }

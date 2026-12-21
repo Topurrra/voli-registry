@@ -1,0 +1,15 @@
+name = "speedtest-cli"
+version = "1.3.0"
+description = "Internet connection speed and performance tester"
+homepage = "https://www.speedtest.net/apps/cli"
+license = "Freeware"
+kind = "app"
+bin = ["speedtest.exe"]
+
+[source.x64]
+url = "https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-win64.zip"
+sha256 = "6607af8f02d293e735b96d0eb25275f990bd28e8a847a3719d72decc9bf8f10f"
+
+[autoupdate]
+checkver = "speedtest-([\\d.]+)-win64\\.zip"
+url_template = { x64 = "https://install.speedtest.net/app/cli/ookla-speedtest-$version-win64.zip" }

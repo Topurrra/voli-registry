@@ -1,0 +1,16 @@
+name = "nconvert"
+version = "7.315"
+description = "A command line batch image processor that is compatible with several image formats."
+homepage = "https://www.xnview.com/en/nconvert/"
+license = "Freeware"
+kind = "app"
+extract_dir = "NConvert"
+bin = ["nconvert.exe"]
+
+[source.x64]
+url = "https://download.xnview.com/versions/NConvert/NConvert-7.315-win64.zip"
+sha256 = "f68b2663b69acbea3d27023fa17e81a06915d8d811c6e2b9d82c04848c570a8a"
+
+[autoupdate]
+checkver = { url = "https://download.xnview.com/versions/NConvert/NConvert-CHECKSUMS.txt", regex = "NConvert-([\\d.]+)-win64\\.zip" }
+url_template = { x64 = "https://download.xnview.com/versions/NConvert/NConvert-$version-win64.zip" }

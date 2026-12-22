@@ -1,0 +1,17 @@
+name = "x-anylabeling"
+version = "4.3.5"
+description = "AI-assisted desktop annotation tool for image, video, text and 3D point cloud data, with built-in YOLO, SAM and other models (CPU build)"
+homepage = "https://xanylabeling.com/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = [{ name = "xanylabeling", path = "X-AnyLabeling.exe" }]
+shortcuts = [{ target = "X-AnyLabeling.exe", name = "X-AnyLabeling" }]
+
+[source.x64]
+url = "https://github.com/CVHub520/X-AnyLabeling/releases/download/v4.3.5/X-AnyLabeling-v4.3.5-Windows-CPU-Setup.exe"
+sha256 = "f073a5c1e10ca8b05fc6d684b1ee15d1f8369114083c34a98496609f839c12f3"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "CVHub520/X-AnyLabeling" }
+url_template = { x64 = "https://github.com/CVHub520/X-AnyLabeling/releases/download/v$version/X-AnyLabeling-v$version-Windows-CPU-Setup.exe" }

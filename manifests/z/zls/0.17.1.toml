@@ -1,0 +1,19 @@
+name = "zls"
+version = "0.17.1"
+description = "Zig language LSP server"
+homepage = "https://zigtools.org/zls/install/"
+license = "MIT"
+kind = "app"
+bin = ["zls.exe"]
+
+[source.x64]
+url = "https://github.com/zigtools/zls/releases/download/0.17.1/zls-x86_64-windows.zip"
+sha256 = "4944ca5a49d77f9728ed3e30eb052e91e102daab4f70c8a2399e12fabe86533f"
+
+[source.arm64]
+url = "https://github.com/zigtools/zls/releases/download/0.17.1/zls-aarch64-windows.zip"
+sha256 = "771b36aafadad3ce756b7c58e622b8ecbb04700e39f8b9a86a7e65ee2be6d4f5"
+
+[autoupdate]
+checkver = { github = "zigtools/zls" }
+url_template = { x64 = "https://github.com/zigtools/zls/releases/download/$version/zls-x86_64-windows.zip", arm64 = "https://github.com/zigtools/zls/releases/download/$version/zls-aarch64-windows.zip" }

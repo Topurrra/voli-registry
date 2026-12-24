@@ -1,0 +1,15 @@
+name = "wsl2-distro-manager"
+version = "2.8.3"
+description = "A quick way to manage your WSL instances with a GUI."
+homepage = "https://github.com/bostrot/wsl2-distro-manager"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "wsl2distromanager.exe", name = "WSL Manager" }]
+
+[source.x64]
+url = "https://github.com/bostrot/wsl2-distro-manager/releases/download/v2.8.3/wsl2-distro-manager-v2.8.3.zip"
+sha256 = "f004f673c0beb949d9a22a34d1ff8dcb7f2b1bbd8e289464f8e278983772ba3c"
+
+[autoupdate]
+checkver = { github = "bostrot/wsl2-distro-manager" }
+url_template = { x64 = "https://github.com/bostrot/wsl2-distro-manager/releases/download/v$version/wsl2-distro-manager-v$version.zip" }

@@ -1,0 +1,19 @@
+name = "webcord"
+version = "5.0.3"
+description = "A Discord and Fosscord web-based client."
+homepage = "https://github.com/SpacingBat3/WebCord"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "webcord.exe", name = "WebCord" }]
+
+[source.x64]
+url = "https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-win32-x64-5.0.3.zip"
+sha256 = "845e5a4bbead9a4d42de7809b7c9c6a6fbdcace3313f475baf9f354d71f74cb3"
+
+[source.arm64]
+url = "https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-win32-arm64-5.0.3.zip"
+sha256 = "0a1d13645611f0e5d41574c931f41959f7a0279ffd6b213afa33a9bb37d8f1ab"
+
+[autoupdate]
+checkver = { github = "SpacingBat3/WebCord" }
+url_template = { x64 = "https://github.com/SpacingBat3/WebCord/releases/download/v$version/WebCord-win32-x64-$version.zip", arm64 = "https://github.com/SpacingBat3/WebCord/releases/download/v$version/WebCord-win32-arm64-$version.zip" }

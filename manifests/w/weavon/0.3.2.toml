@@ -1,0 +1,16 @@
+name = "weavon"
+version = "0.3.2"
+description = "A fast, single-binary document converter and publishing tool."
+homepage = "https://weavon.org"
+license = "MIT|Apache-2.0"
+kind = "app"
+extract_dir = "weavon-v0.3.2-x86_64-pc-windows-msvc"
+bin = ["weavon.exe"]
+
+[source.x64]
+url = "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-pc-windows-msvc.zip"
+sha256 = "92f5db52bcf80481eea0c924f81c9cc408882e97c93b972f79776dee196345d9"
+
+[autoupdate]
+checkver = { github = "weavon/weavon" }
+url_template = { x64 = "https://github.com/weavon/weavon/releases/download/v$version/weavon-v$version-x86_64-pc-windows-msvc.zip" }

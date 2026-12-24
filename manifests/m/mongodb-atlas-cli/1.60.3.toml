@@ -1,0 +1,16 @@
+name = "mongodb-atlas-cli"
+version = "1.60.3"
+description = "Command line interface for MongoDB Atlas"
+homepage = "https://www.mongodb.com/docs/atlas/cli/stable/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "bin"
+bin = ["atlas.exe"]
+
+[source.x64]
+url = "https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_1.60.3_windows_x86_64.zip"
+sha256 = "397194b034123c427bd828cae2f1f2eb61b5a9b7c0da73f3644a13def6dedca1"
+
+[autoupdate]
+checkver = { url = "https://www.mongodb.com/try/download/atlascli", regex = "mongodb-atlas-cli_([\\d.]+)_windows_x86_64" }
+url_template = { x64 = "https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_$version_windows_x86_64.zip" }

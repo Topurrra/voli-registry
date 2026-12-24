@@ -1,0 +1,17 @@
+name = "reach"
+version = "0.9.4"
+description = "A modern, cross-platform SSH client and remote server management tool."
+homepage = "https://reachssh.com"
+license = "MIT"
+kind = "app"
+extract_dir = "PFiles\\Reach"
+shortcuts = [{ target = "reach.exe", name = "Reach" }]
+
+[source.x64]
+url = "https://github.com/alexandrosnt/Reach/releases/download/v0.9.4/Reach_0.9.4_x64_en-US.msi"
+sha256 = "e79bd6c6df88b080d9907e890e577f40e80a731edc9c2f437eb5a4f7fc8ecea8"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "alexandrosnt/Reach" }
+url_template = { x64 = "https://github.com/alexandrosnt/Reach/releases/download/v$version/Reach_$version_x64_en-US.msi" }

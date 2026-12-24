@@ -1,0 +1,17 @@
+name = "smartsvn"
+version = "14.6.0"
+description = "Subversion client"
+homepage = "https://www.smartsvn.com/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "SmartSVN"
+bin = ["bin\\smartsvnc.exe", { name = "smartsvn", path = "bin\\smartsvnc.exe" }]
+shortcuts = [{ target = "bin\\smartsvn.exe", name = "SmartSVN" }]
+persist = [".settings"]
+
+[source.x64]
+url = "https://download.syntevo.com/smartsvn/smartsvn-14_6_0-win-portable.7z"
+sha256 = "ac13a6c7121e8b53e93a532a4938f0876cea1ee1108405be13484de4d4166620"
+
+[autoupdate]
+checkver = { url = "https://www.smartsvn.com/download/", regex = "smartsvn-([\\d]+)_([\\d]+)_([\\d]+)-win-portable.7z" }

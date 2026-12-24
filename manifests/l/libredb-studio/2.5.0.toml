@@ -1,0 +1,15 @@
+name = "libredb-studio"
+version = "2.5.0"
+description = "Self-hosted, browser-based SQL IDE for cloud-native teams, covering sixteen database engines with AI-assisted query writing and ER diagrams."
+homepage = "https://libredb.org"
+license = "MIT"
+kind = "app"
+bin = ["libredb-studio.exe"]
+
+[source.x64]
+url = "https://github.com/libredb/libredb-studio/releases/download/2.5.0/libredb-studio-standalone-2.5.0-win32-x64.zip"
+sha256 = "6fb797758f1d816b6f7f829684423001ec2af2687e64ac287c71c70acf75e71a"
+
+[autoupdate]
+checkver = { url = "https://github.com/libredb/libredb-studio/releases.atom", regex = "releases/tag/([\\d.]+)\"" }
+url_template = { x64 = "https://github.com/libredb/libredb-studio/releases/download/$version/libredb-studio-standalone-$version-win32-x64.zip" }

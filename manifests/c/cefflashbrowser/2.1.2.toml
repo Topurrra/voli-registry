@@ -1,0 +1,17 @@
+name = "cefflashbrowser"
+version = "2.1.2"
+description = "Flash Browser"
+homepage = "https://github.com/Mzying2001/CefFlashBrowser"
+license = "MIT"
+kind = "app"
+bin = ["CefFlashBrowser.exe"]
+shortcuts = [{ target = "CefFlashBrowser.exe", name = "CefFlashBrowser" }]
+persist = ["Caches"]
+
+[source.x64]
+url = "https://github.com/Mzying2001/CefFlashBrowser/releases/download/2.1.2/FlashBrowser_x64_v2.1.2.zip"
+sha256 = "03b181cd9f85c26a3ec27b7a3808b65839493f7d1fa7659c1e40fb453ffcbcd9"
+
+[autoupdate]
+checkver = { github = "Mzying2001/CefFlashBrowser" }
+url_template = { x64 = "https://github.com/Mzying2001/CefFlashBrowser/releases/download/$matchTag/FlashBrowser_x64_v$version.zip" }

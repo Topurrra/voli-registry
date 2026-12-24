@@ -1,0 +1,20 @@
+name = "natural-docs"
+version = "2.4"
+description = "Readable source code documentation for 20 programming languages."
+homepage = "https://www.naturaldocs.org/"
+license = "AGPL-3.0-only"
+kind = "app"
+extract_dir = "Natural Docs"
+bin = ["NaturalDocs.exe"]
+
+[source.x64]
+url = "https://www.naturaldocs.org/download/natural_docs/2.4/NaturalDocs_2.4_Win_x64.zip"
+sha256 = "96ef925d449a60a0fe90bf5b59a1a76029f56285fef516574ad0cb4dbc46c9a9"
+
+[source.arm64]
+url = "https://www.naturaldocs.org/download/natural_docs/2.4/NaturalDocs_2.4_Win_ARM64.zip"
+sha256 = "eac0f65f05ed95d0b6f01b3d1452b56cafa091491a21575cb35586ba7b616524"
+
+[autoupdate]
+checkver = { url = "https://www.naturaldocs.org/download/", regex = "(?sm)Current Release:.*?Natural Docs ([\\d+.]+)" }
+url_template = { x64 = "https://www.naturaldocs.org/download/natural_docs/$version/NaturalDocs_$version_Win_x64.zip", arm64 = "https://www.naturaldocs.org/download/natural_docs/$version/NaturalDocs_$version_Win_ARM64.zip" }

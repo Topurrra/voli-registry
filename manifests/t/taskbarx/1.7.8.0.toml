@@ -1,7 +1,7 @@
 name = "taskbarx"
 version = "1.7.8.0"
 description = "Center Windows taskbar icons with a variety of animations and options."
-homepage = "https://chrisandriessen.nl/taskbarx"
+homepage = "https://chrisandriessen.nl/projects/taskbarx"
 license = "MIT"
 kind = "app"
 bin = ["TaskbarX.exe"]

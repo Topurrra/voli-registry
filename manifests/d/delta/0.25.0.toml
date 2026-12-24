@@ -1,0 +1,31 @@
+name = "delta"
+version = "0.25.0"
+description = "A syntax-highlighter for git and diff output"
+homepage = "https://dandavison.github.io/delta/"
+license = "MIT"
+kind = "app"
+extract_dir = "delta-0.25.0-x86_64-pc-windows-msvc"
+bin = ["delta.exe"]
+
+[source.x64]
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip"
+sha256 = "5f5a533507d1e201eff1653a08201a7abd2b04d7467cbf28531bca7520457dac"
+
+[source.linux-x64]
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "40a419159a6edcc8f8e23cdb68c7cbc6bb3648410e3d0261f680894ce57e9960"
+extract_dir = "delta-0.25.0-x86_64-unknown-linux-musl"
+
+[source.linux-arm64]
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "116f1fc17f8eb68a41c2fb80222b6a5ff6c864403b224b7da71eb98264df6db8"
+extract_dir = "delta-0.25.0-aarch64-unknown-linux-gnu"
+
+[source.macos-arm64]
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz"
+sha256 = "a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d"
+extract_dir = "delta-0.25.0-aarch64-apple-darwin"
+
+[autoupdate]
+checkver = { github = "dandavison/delta" }
+url_template = { x64 = "https://github.com/dandavison/delta/releases/download/$version/delta-$version-x86_64-pc-windows-msvc.zip" }

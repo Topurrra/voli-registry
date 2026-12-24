@@ -1,0 +1,16 @@
+name = "proton-pass"
+version = "1.46.0"
+description = "Free password manager with identity protection by Proton."
+homepage = "https://proton.me/pass"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "app"
+shortcuts = [{ target = "ProtonPass.exe", name = "Proton\\Proton Pass" }]
+
+[source.x64]
+url = "https://proton.me/download/pass/windows/ProtonPass_1.46.0.msix#/dl.zip"
+sha256 = "7deeb77b6d056386e25551e1717c5910d002ade9804c2f77d873b9504fdfe4aa"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.Releases[?(@.CategoryName == 'Stable')].Version\",\"url\":\"https://proton.me/download/pass/windows/version.json\"}"
+url_template = { x64 = "https://proton.me/download/pass/windows/ProtonPass_$version.msix#/dl.zip" }

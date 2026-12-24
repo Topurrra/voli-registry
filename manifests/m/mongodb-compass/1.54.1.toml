@@ -1,0 +1,15 @@
+name = "mongodb-compass"
+version = "1.54.1"
+description = "An interactive tool for querying, optimizing, and analyzing MongoDB data"
+homepage = "https://www.mongodb.com/products/compass"
+license = "SSPL-1.0"
+kind = "app"
+shortcuts = [{ target = "MongoDBCompass.exe", name = "MongoDB Compass" }]
+
+[source.x64]
+url = "https://downloads.mongodb.com/compass/mongodb-compass-1.54.1-win32-x64.zip"
+sha256 = "2022e2a354ace60f1158ba871bfd7fb732505f7027e081c2bdcd9154f60d58f9"
+
+[autoupdate]
+checkver = { url = "https://www.mongodb.com/try/download/compass", regex = "mongodb-compass-([\\d.]+)-win32-x64.zip" }
+url_template = { x64 = "https://downloads.mongodb.com/compass/mongodb-compass-$version-win32-x64.zip" }

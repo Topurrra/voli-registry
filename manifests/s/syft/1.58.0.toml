@@ -1,0 +1,35 @@
+name = "syft"
+version = "1.58.0"
+description = "A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems."
+homepage = "https://github.com/anchore/syft"
+license = "Apache-2.0"
+kind = "app"
+bin = ["syft.exe"]
+
+[source.x64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.zip"
+sha256 = "ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f"
+
+[source.arm64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip"
+sha256 = "3e22ca65ced65243dcad2002f8e2b80b705aa8666c80d22fde418c83fe179254"
+
+[source.linux-x64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz"
+sha256 = "8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8"
+
+[source.linux-arm64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.tar.gz"
+sha256 = "3d9c44f7ce58599d3bd81461dfec1db79d0df5590485376831b079896448b1e2"
+
+[source.macos-x64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.tar.gz"
+sha256 = "2c9a9b71cc4437e3cf32a4f1ff05867cb4afc8a8f7fa93ee1dc4dcd6de632cc4"
+
+[source.macos-arm64]
+url = "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz"
+sha256 = "24818be31c9473ad791e80802412e0942da8a2747facb53432b0c3053a699053"
+
+[autoupdate]
+checkver = { github = "anchore/syft" }
+url_template = { x64 = "https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_amd64.zip", arm64 = "https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_arm64.zip" }

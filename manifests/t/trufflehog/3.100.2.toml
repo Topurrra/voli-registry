@@ -1,0 +1,19 @@
+name = "trufflehog"
+version = "3.100.2"
+description = "Find leaked credentials"
+homepage = "https://trufflesecurity.com"
+license = "AGPL-3.0-only"
+kind = "app"
+bin = ["trufflehog.exe"]
+
+[source.x64]
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_amd64.tar.gz"
+sha256 = "f36a5a58cb39741ada5f0d972a947a1efc5c9574bde2e0a6b4e4de609eee3e6c"
+
+[source.arm64]
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_arm64.tar.gz"
+sha256 = "cbf2b19eecc334aa4de536a50ba182d85cdbffade2421e1b8e1d65d378c1aa63"
+
+[autoupdate]
+checkver = { github = "trufflesecurity/trufflehog" }
+url_template = { x64 = "https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_amd64.tar.gz", arm64 = "https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_arm64.tar.gz" }

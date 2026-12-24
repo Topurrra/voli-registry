@@ -1,0 +1,21 @@
+name = "zxc"
+version = "1.1.0"
+description = "Asymmetric lossless compressor built for fast decompression"
+homepage = "https://libzxc.org"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["bin\\zxc.exe", { name = "unzxc", path = "bin\\zxc.exe", args = "-d" }, { name = "zxccat", path = "bin\\zxc.exe", args = "-dcf" }]
+
+[source.x64]
+url = "https://github.com/hellobertrand/zxc/releases/download/v1.1.0/zxc-1.1.0-windows-x86_64.zip"
+sha256 = "69dfa61a07d036abbda22c2cecec0403299b3bfd23c92480f3c7681f36d066f2"
+extract_dir = "zxc-1.1.0-windows-x86_64"
+
+[source.arm64]
+url = "https://github.com/hellobertrand/zxc/releases/download/v1.1.0/zxc-1.1.0-windows-arm64.zip"
+sha256 = "8f6863949df21f30b1a8445f2b31c2a0ee64d5e6e004df9334fc2d7a5330abd2"
+extract_dir = "zxc-1.1.0-windows-arm64"
+
+[autoupdate]
+checkver = { github = "hellobertrand/zxc" }
+url_template = { x64 = "https://github.com/hellobertrand/zxc/releases/download/v$version/zxc-$version-windows-x86_64.zip", arm64 = "https://github.com/hellobertrand/zxc/releases/download/v$version/zxc-$version-windows-arm64.zip" }

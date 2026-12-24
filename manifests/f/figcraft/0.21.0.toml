@@ -1,0 +1,23 @@
+name = "figcraft"
+version = "0.21.0"
+description = "Interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust"
+homepage = "https://github.com/storytold/figcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["figcraft-cli.exe"]
+shortcuts = [{ target = "figcraft.exe", name = "FigCraft" }]
+persist = ["config"]
+
+[source.x64]
+url = "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64-portable.zip"
+sha256 = "a0ba90562c0c6da8fed9af85f46ecf089701b22d29655f084de6756af457b109"
+extract_dir = "figcraft-0.21.0-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-arm64-portable.zip"
+sha256 = "a8750976bcbec70f668fe59d2e666ce3a68b09e589c1ee3d655f72ce1f3afcd9"
+extract_dir = "figcraft-0.21.0-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/figcraft" }
+url_template = { x64 = "https://github.com/storytold/figcraft/releases/download/v$version/figcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/figcraft/releases/download/v$version/figcraft-$version-windows-arm64-portable.zip" }

@@ -1,0 +1,17 @@
+name = "sonic-visualiser"
+version = "5.2.3"
+description = "Visualisation, analysis, and annotation of music audio recordings."
+homepage = "https://www.sonicvisualiser.org"
+license = "GPL-2.0"
+kind = "app"
+extract_dir = "PFiles64\\Sonic Visualiser"
+shortcuts = [{ target = "Sonic Visualiser.exe", name = "Sonic Visualiser" }]
+
+[source.x64]
+url = "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.3/sonic-visualiser-5.2.3-win64.msi"
+sha256 = "56ca839c6df94860fe654f4689b5468ce58f5763720b1289dcef085662d79f57"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/sonic-visualiser/sonic-visualiser/releases/latest\",\"regex\":\"^sv_(?:v|V)?([\\\\d.]+)$\"}"
+url_template = { x64 = "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v$version/sonic-visualiser-$version-win64.msi" }

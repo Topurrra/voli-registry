@@ -8,7 +8,7 @@ bin = ["lame.exe"]
 
 [source.x64]
 url = "https://www.rarewares.org/files/mp3/lame-4.1-x64.zip"
-sha256 = "d5a0865c2e7b252dc5203e00f62a9616119c5d9dff3d82683e3c1a1dae498dfe"
+sha256 = "4886be3ead4f5532d7dfaf221ef25c21056957a73750a782f88bece776bcff19"
 
 [autoupdate]
 checkver = "{\"regex\":\"(?<version>[\\\\d.]+)(?<patch>-[-\\\\w]+)?\",\"replace\":\"${version}${patch}\",\"script\":[\"$versions = [regex]::Matches(\",\"    $page,\",\"    '/files/mp3/lame-(?<version>[\\\\d.]+)-x64(?<patch>-[-\\\\w]+)?\\\\.zip',\",\"    [System.Text.RegularExpressions.RegexOptions]::IgnoreCase\",\") | ForEach-Object {\",\"    $version = $_.Groups['version'].Value\",\"    $patch   = $_.Groups['patch'].Value\",\"\",\"    [PSCustomObject]@{\",\"        Version     = [version]$version\",\"        Patch       = $patch\",\"        FullVersion = \\\"${version}${patch}\\\"\",\"        Url         = \\\"https://www.rarewares.org$($_.Value)\\\"\",\"    }\",\"} | Sort-Object -Property `\",\"    @{ Expression = 'Version'; Descending = $true },\",\"    @{ Expression = { -not [string]::IsNullOrEmpty($_.Patch) }; Descending = $true },\",\"    @{ Expression = 'Patch'; Descending = $true } `\",\"  | Select-Object -First 1\",\"\",\"$versions.FullVersion\"],\"url\":\"https://www.rarewares.org/mp3-lame-bundle.php\"}"

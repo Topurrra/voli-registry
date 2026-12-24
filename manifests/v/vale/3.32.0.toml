@@ -1,0 +1,19 @@
+name = "vale"
+version = "3.32.0"
+description = "A syntax-aware linter for prose"
+homepage = "https://vale.sh"
+license = "MIT"
+kind = "app"
+bin = ["vale.exe"]
+
+[source.x64]
+url = "https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_64-bit.zip"
+sha256 = "7d2015ac2e57b0b603b9d2ff36f4b8c6dbca082196902885cb4b926a29a93cb7"
+
+[source.arm64]
+url = "https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_arm64.zip"
+sha256 = "a91ac7db32227334fa98d0be0873e6b0d96b153c08c55cc0a20b3b9593a68ab9"
+
+[autoupdate]
+checkver = { github = "vale-cli/vale" }
+url_template = { x64 = "https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_64-bit.zip", arm64 = "https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_arm64.zip" }

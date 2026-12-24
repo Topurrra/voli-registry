@@ -1,0 +1,19 @@
+name = "edgedriver"
+version = "159.0.4402.72"
+description = "Close the loop on your developer cycle by automating testing of your website in Microsoft Edge (Chromium)."
+homepage = "https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver"
+license = "Freeware"
+kind = "app"
+bin = ["msedgedriver.exe"]
+
+[source.x64]
+url = "https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_win64.zip"
+sha256 = "4e9a4be8ea9aa455c3558bba8c9cf436d1b5ce72a01747d542b9671c6ab5a54b"
+
+[source.arm64]
+url = "https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_arm64.zip"
+sha256 = "5d577113791d10e74c72f951972e1899164cefb0afab8a089a4c625a2a580993"
+
+[autoupdate]
+checkver = "{\"regex\":\"([\\\\d.]+)\",\"script\":\"Write-Output $([System.Text.Encoding]::Unicode.GetString((Invoke-WebRequest -URI https://msedgedriver.microsoft.com/LATEST_STABLE).Content))\"}"
+url_template = { x64 = "https://msedgedriver.microsoft.com/$version/edgedriver_win64.zip", arm64 = "https://msedgedriver.microsoft.com/$version/edgedriver_arm64.zip" }

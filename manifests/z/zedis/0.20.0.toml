@@ -1,0 +1,19 @@
+name = "zedis"
+version = "0.20.0"
+description = "A blazing-fast, native Redis GUI built with Rust and GPUI."
+homepage = "https://github.com/vicanso/zedis"
+license = "Apache-2.0"
+kind = "app"
+shortcuts = [{ target = "zedis.exe", name = "Zedis" }]
+
+[source.x64]
+url = "https://github.com/vicanso/zedis/releases/download/v0.20.0/zedis-windows-x86_64.zip"
+sha256 = "80f88d407605c48637912794c6002eb50dd4d85d1c67975ecb9876a0d4390761"
+
+[source.arm64]
+url = "https://github.com/vicanso/zedis/releases/download/v0.20.0/zedis-windows-aarch64.zip"
+sha256 = "bceb1baa99a98b4f19ee50a6b3157fd38cfe930c72a674f70a201c3da3fdc35d"
+
+[autoupdate]
+checkver = { github = "vicanso/zedis" }
+url_template = { x64 = "https://github.com/vicanso/zedis/releases/download/v$version/zedis-windows-x86_64.zip", arm64 = "https://github.com/vicanso/zedis/releases/download/v$version/zedis-windows-aarch64.zip" }

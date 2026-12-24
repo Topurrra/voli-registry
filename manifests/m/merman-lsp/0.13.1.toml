@@ -1,0 +1,15 @@
+name = "merman-lsp"
+version = "0.13.1"
+description = "Local Mermaid language intelligence for .mmd, .mermaid, Markdown, and MDX documents."
+homepage = "https://frankorz.com/merman/"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["merman-lsp.exe"]
+
+[source.x64]
+url = "https://github.com/Latias94/merman/releases/download/v0.13.1/merman-lsp-x86_64-pc-windows-msvc.zip"
+sha256 = "a4ac60a2eb2b1ef9855e4930be4cd04335744aa9e28dbaeb2ff2e4eb7c51c603"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/Latias94/merman/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v?(\\\\d+(?:\\\\.\\\\d+)+)\\\"\"}"
+url_template = { x64 = "https://github.com/Latias94/merman/releases/download/v$version/merman-lsp-x86_64-pc-windows-msvc.zip" }

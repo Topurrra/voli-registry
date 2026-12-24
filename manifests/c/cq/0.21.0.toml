@@ -1,0 +1,19 @@
+name = "cq"
+version = "0.21.0"
+description = "An open standard for shared agent learning that lets AI agents persist, share, and query collective knowledge so they stop rediscovering the same failures."
+homepage = "https://docs.mozilla.ai/cq"
+license = "Apache-2.0"
+kind = "app"
+bin = ["cq.exe"]
+
+[source.x64]
+url = "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Windows_x86_64.zip"
+sha256 = "8ed3bace8fba267ed5d4b269edd88f75e54bb6691c282ca799ca8cb8fc75f427"
+
+[source.arm64]
+url = "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Windows_arm64.zip"
+sha256 = "87e5ba7e76742d77a5e4db9b4d94b616f9f69f384c10d62b6180fa52458bc904"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/mozilla-ai/cq/releases\",\"jsonpath\":\"$[*].tag_name\",\"regex\":\"\\\"cli/v([\\\\d.]+)\\\"\"}"
+url_template = { x64 = "https://github.com/mozilla-ai/cq/releases/download/cli/v$version/cq_Windows_x86_64.zip", arm64 = "https://github.com/mozilla-ai/cq/releases/download/cli/v$version/cq_Windows_arm64.zip" }

@@ -1,0 +1,19 @@
+name = "vals"
+version = "0.54.0"
+description = "Helm-like configuration values loader with support for various sources"
+homepage = "https://github.com/helmfile/vals"
+license = "Apache-2.0"
+kind = "app"
+bin = ["vals.exe"]
+
+[source.x64]
+url = "https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_amd64.tar.gz"
+sha256 = "2b0533a6e640c10ea2c38f92ecac99983d3b81febfbe4df1a122372fce96e673"
+
+[source.arm64]
+url = "https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_arm64.tar.gz"
+sha256 = "4d6733620a38825ef99f816c3d6ac3a6394a699fcf455bcf25c1390ae9291e51"
+
+[autoupdate]
+checkver = { github = "helmfile/vals" }
+url_template = { x64 = "https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_amd64.tar.gz", arm64 = "https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_arm64.tar.gz" }

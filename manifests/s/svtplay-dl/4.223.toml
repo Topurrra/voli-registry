@@ -1,0 +1,16 @@
+name = "svtplay-dl"
+version = "4.223"
+description = "Video downloader from various sites"
+homepage = "https://svtplay-dl.se"
+license = "MIT"
+kind = "app"
+extract_dir = "svtplay-dl"
+bin = ["svtplay-dl.exe"]
+
+[source.x64]
+url = "https://svtplay-dl.se/download/4.223/svtplay-dl-amd64.zip"
+sha256 = "65645ac0fae90c7807cbb9e19a024e72fe69359cb0a0b0deee3c4275af5e7a40"
+
+[autoupdate]
+checkver = "Currently\\s+<a[^>]+>v([\\d.]+)<"
+url_template = { x64 = "https://svtplay-dl.se/download/$version/svtplay-dl-amd64.zip" }

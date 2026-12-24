@@ -1,0 +1,19 @@
+name = "ghorg"
+version = "1.11.19"
+description = "Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Bitbucket, and more"
+homepage = "https://github.com/gabrie30/ghorg"
+license = "Apache-2.0"
+kind = "app"
+bin = ["ghorg.exe"]
+
+[source.x64]
+url = "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Windows_x86_64.tar.gz"
+sha256 = "a855770a4f3fe9e3abf4de6d48f7ec87f6c940ce754ed15f472d4ed3d55ba28d"
+
+[source.arm64]
+url = "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Windows_arm64.tar.gz"
+sha256 = "cd4b787194e2c584ad8c300ec5671fd7e0ed5c17d2aec25367f415449c61c7f8"
+
+[autoupdate]
+checkver = { github = "gabrie30/ghorg" }
+url_template = { x64 = "https://github.com/gabrie30/ghorg/releases/download/v$version/ghorg_$version_Windows_x86_64.tar.gz", arm64 = "https://github.com/gabrie30/ghorg/releases/download/v$version/ghorg_$version_Windows_arm64.tar.gz" }

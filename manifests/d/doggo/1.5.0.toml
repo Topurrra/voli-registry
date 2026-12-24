@@ -10,6 +10,10 @@ bin = ["doggo.exe"]
 url = "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-x86_64.zip"
 sha256 = "be0131bf37382c3bd2ee66f27d4ae58d70906e8d3724f1bd4533676403e53307"
 
+[source.arm64]
+url = "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-aarch64.zip"
+sha256 = "5f5fad0e3f158da5effe8dd8920faf5424cab69c46d4a586a00e4732baf34e62"
+
 [autoupdate]
 checkver = { github = "mr-karan/doggo" }
-url_template = { x64 = "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-x86_64.zip" }
+url_template = { x64 = "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-x86_64.zip", arm64 = "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-aarch64.zip" }

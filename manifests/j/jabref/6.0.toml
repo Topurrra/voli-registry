@@ -1,0 +1,17 @@
+name = "jabref"
+version = "6.0"
+description = "Citation and reference management software that uses BibTeX and BibLaTeX as its native formats"
+homepage = "https://www.jabref.org"
+license = "MIT"
+kind = "app"
+extract_dir = "JabRef"
+bin = ["runtime\\bin\\JabRef.bat"]
+shortcuts = [{ target = "JabRef.exe", name = "JabRef" }]
+
+[source.x64]
+url = "https://github.com/JabRef/jabref/releases/download/v6.0/JabRef-portable_windows.zip"
+sha256 = "0f1b104759fdd6eca118fe9b5dd216fb7c8a74f481863431d27731dbbf269768"
+
+[autoupdate]
+checkver = { github = "JabRef/jabref" }
+url_template = { x64 = "https://github.com/JabRef/jabref/releases/download/v$version/JabRef-portable_windows.zip" }

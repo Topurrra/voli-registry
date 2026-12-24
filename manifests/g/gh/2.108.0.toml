@@ -1,0 +1,39 @@
+name = "gh"
+version = "2.108.0"
+description = "Official GitHub CLI"
+homepage = "https://cli.github.com"
+license = "MIT"
+kind = "app"
+bin = ["bin\\gh.exe"]
+
+[source.x64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip"
+sha256 = "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
+
+[source.arm64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.zip"
+sha256 = "b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e"
+
+[source.linux-x64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
+sha256 = "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+extract_dir = "gh_2.108.0_linux_amd64"
+
+[source.linux-arm64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
+sha256 = "46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+extract_dir = "gh_2.108.0_linux_arm64"
+
+[source.macos-x64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
+sha256 = "6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4"
+extract_dir = "gh_2.108.0_macOS_amd64"
+
+[source.macos-arm64]
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
+sha256 = "1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
+extract_dir = "gh_2.108.0_macOS_arm64"
+
+[autoupdate]
+checkver = { github = "cli/cli" }
+url_template = { x64 = "https://github.com/cli/cli/releases/download/v$version/gh_$version_windows_amd64.zip", arm64 = "https://github.com/cli/cli/releases/download/v$version/gh_$version_windows_arm64.zip" }

@@ -1,0 +1,20 @@
+name = "typescript"
+version = "7.1.2"
+description = "A language for application scale JavaScript development"
+homepage = "https://www.typescriptlang.org/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "package\\lib"
+bin = ["tsc.exe"]
+
+[source.x64]
+url = "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-win32-x64.tgz"
+sha256 = "8b337c0f12bdd65c6377bee8a9457e0f9ad5684d738601af0557de550f4b6b66"
+
+[source.arm64]
+url = "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-win32-arm64.tgz"
+sha256 = "48b913856b0a9dc61c41e755db47c19b41d32b39eb07200617aee8ee173b4646"
+
+[autoupdate]
+checkver = { github = "microsoft/TypeScript" }
+url_template = { x64 = "https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-win32-x64.tgz", arm64 = "https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-win32-arm64.tgz" }

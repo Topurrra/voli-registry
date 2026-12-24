@@ -1,0 +1,20 @@
+name = "vhs"
+version = "2.0.1"
+description = "A cli application that allows you to create terminal GIFs as code for integration testing and demoing your CLI tools (ex. neofetch/winfetch)."
+homepage = "https://github.com/charmbracelet/vhs"
+license = "MIT"
+kind = "app"
+extract_dir = "vhs_2.0.1_Windows_x86_64"
+bin = ["vhs.exe"]
+
+[source.x64]
+url = "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip"
+sha256 = "b2177702508861425704e7ee8d1bc815f6f4dbd98267030ad06fa0491cedd077"
+
+[depends]
+ffmpeg = "*"
+ttyd = "*"
+
+[autoupdate]
+checkver = { github = "charmbracelet/vhs" }
+url_template = { x64 = "https://github.com/charmbracelet/vhs/releases/download/v$version/vhs_$version_Windows_x86_64.zip" }

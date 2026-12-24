@@ -1,0 +1,24 @@
+name = "pebrel"
+version = "2.7.0"
+description = "AI-native, GPU-accelerated terminal emulator for Windows"
+homepage = "https://github.com/Kuddev/pebrel"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["Pebrel.exe"]
+shortcuts = [{ target = "Pebrel.exe", name = "Pebrel" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/Kuddev/pebrel/releases/download/v2.7.0/Pebrel-v2.7.0-windows-x64.zip"
+sha256 = "ec3637430c39138c5a737d207b757611881d8eabfa1e194e101131297048caad"
+
+[source.arm64]
+url = "https://github.com/Kuddev/pebrel/releases/download/v2.7.0/Pebrel-v2.7.0-windows-arm64.zip"
+sha256 = "8e8a2150dbe1978f096e50fd5c95a5cebd95f979c7bd8cc5015ee9b7d90ec405"
+
+[env]
+PEBREL_CONFIG_DIR = "{dir}\\data"
+
+[autoupdate]
+checkver = { github = "Kuddev/pebrel" }
+url_template = { x64 = "https://github.com/Kuddev/pebrel/releases/download/v$version/Pebrel-v$version-windows-x64.zip", arm64 = "https://github.com/Kuddev/pebrel/releases/download/v$version/Pebrel-v$version-windows-arm64.zip" }

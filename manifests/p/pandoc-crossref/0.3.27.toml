@@ -1,0 +1,18 @@
+name = "pandoc-crossref"
+version = "0.3.27"
+description = "Pandoc filter for cross-references"
+homepage = "https://hackage.haskell.org/package/pandoc-crossref"
+license = "GPL-2.0-or-later"
+kind = "app"
+bin = ["pandoc-crossref.exe"]
+
+[source.x64]
+url = "https://github.com/lierdakil/pandoc-crossref/releases/download/v0.3.27/pandoc-crossref-Windows-X64.7z"
+sha256 = "a44cff2a5e8ce124cde1b92e9598641398b0cf44a187c786a116dbd56404db8e"
+
+[depends]
+pandoc = "*"
+
+[autoupdate]
+checkver = { github = "lierdakil/pandoc-crossref" }
+url_template = { x64 = "https://github.com/lierdakil/pandoc-crossref/releases/download/v$version/pandoc-crossref-Windows-X64.7z" }

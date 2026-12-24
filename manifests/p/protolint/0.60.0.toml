@@ -1,0 +1,19 @@
+name = "protolint"
+version = "0.60.0"
+description = "A pluggable linter and fixer to enforce Protocol Buffer style and conventions"
+homepage = "https://github.com/yoheimuta/protolint"
+license = "MIT"
+kind = "app"
+bin = ["protolint.exe", "protoc-gen-protolint.exe"]
+
+[source.x64]
+url = "https://github.com/yoheimuta/protolint/releases/download/v0.60.0/protolint_0.60.0_windows_amd64.tar.gz"
+sha256 = "1f1178acf6e3cadcc8c0e7bfa3528146000fd171b853ad78da0214db7ca2f8f5"
+
+[source.arm64]
+url = "https://github.com/yoheimuta/protolint/releases/download/v0.60.0/protolint_0.60.0_windows_arm64.tar.gz"
+sha256 = "38dbb6e0f1ff732fc4426dac50d1f91f5ee94aa98fb826a2725f6e6f8e1af278"
+
+[autoupdate]
+checkver = { github = "yoheimuta/protolint" }
+url_template = { x64 = "https://github.com/yoheimuta/protolint/releases/download/v$version/protolint_$version_windows_amd64.tar.gz", arm64 = "https://github.com/yoheimuta/protolint/releases/download/v$version/protolint_$version_windows_arm64.tar.gz" }

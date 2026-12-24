@@ -1,0 +1,19 @@
+name = "brave"
+version = "1.101.67"
+description = "Secure, Fast & Private Web Browser with Adblocker"
+homepage = "https://brave.com"
+license = "Freeware,BSD-3-Clause,GPL-3.0-only,..."
+kind = "app"
+bin = [{ name = "brave", path = "brave.exe", args = "--user-data-dir=\"$dir\\User Data\"" }]
+persist = ["User Data"]
+
+[source.x64]
+url = "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-v1.101.67-win32-x64.zip"
+sha256 = "2de16e60f531ef9179bb465809e444cfc97047dd220ec19767303233d607d4d0"
+
+[source.arm64]
+url = "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-v1.101.67-win32-arm64.zip"
+sha256 = "2300e516c97941a80180f95b0842b5bbb8a16855e6295e6257fcd09d04bd0baf"
+
+[autoupdate]
+checkver = { url = "https://brave-browser-downloads.s3.brave.com/latest/release-windows-x64.version", regex = "([\\d.]+)" }

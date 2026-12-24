@@ -1,0 +1,19 @@
+name = "conan"
+version = "2.36.0"
+description = "The open-source, decentralized C/C++ package manager"
+homepage = "https://conan.io"
+license = "MIT"
+kind = "app"
+bin = ["conan.exe"]
+
+[source.x64]
+url = "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64.zip"
+sha256 = "300fc4641bf6653647a8020be9bb16f24a3ea7d567dd80249b4de6f32a355b90"
+
+[source.arm64]
+url = "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-arm64.zip"
+sha256 = "0b2654315d2f428ebeff72c7371ceda2f38b199221b07bc8ac3627f3526ae28d"
+
+[autoupdate]
+checkver = { github = "conan-io/conan" }
+url_template = { x64 = "https://github.com/conan-io/conan/releases/download/$version/conan-$version-windows-x86_64.zip", arm64 = "https://github.com/conan-io/conan/releases/download/$version/conan-$version-windows-arm64.zip" }

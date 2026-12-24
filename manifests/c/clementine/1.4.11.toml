@@ -1,0 +1,16 @@
+name = "clementine"
+version = "1.4.11"
+description = "A modern music player and library organizer."
+homepage = "https://www.clementine-player.org/"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["clementine.exe"]
+shortcuts = [{ target = "clementine.exe", name = "Clementine" }]
+
+[source.x64]
+url = "https://github.com/clementine-player/Clementine/releases/download/1.4.11/ClementineSetup-1.4.11.exe#/dl.7z"
+sha256 = "0feffd55819144ce2c136784113ff78733a3d94872719fed20414f10e4fb8edf"
+
+[autoupdate]
+checkver = { github = "clementine-player/Clementine" }
+url_template = { x64 = "https://github.com/clementine-player/Clementine/releases/download/$version/ClementineSetup-$version.exe#/dl.7z" }

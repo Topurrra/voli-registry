@@ -1,0 +1,16 @@
+name = "perfetto"
+version = "60.0"
+description = "A production-grade open-source stack for performance instrumentation and trace analysis."
+homepage = "https://perfetto.dev/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "windows-amd64"
+bin = ["perfetto.exe", "trace_processor_shell.exe", "traceconv.exe", "traced.exe"]
+
+[source.x64]
+url = "https://github.com/google/perfetto/releases/download/v60.0/windows-amd64.zip"
+sha256 = "4c9d4e3180da2c6306d4e877ae55ff03877289724ba2f7bb0e87d07a74a8f177"
+
+[autoupdate]
+checkver = { github = "google/perfetto" }
+url_template = { x64 = "https://github.com/google/perfetto/releases/download/v$version/windows-amd64.zip" }

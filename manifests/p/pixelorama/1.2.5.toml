@@ -1,0 +1,17 @@
+name = "pixelorama"
+version = "1.2.5"
+description = "2D sprite editor designed for pixel art"
+homepage = "https://orama-interactive.itch.io/pixelorama"
+license = "MIT"
+kind = "app"
+extract_dir = "Pixelorama-Windows-64bit"
+bin = ["Pixelorama.exe"]
+shortcuts = [{ target = "Pixelorama.exe", name = "Pixelorama" }]
+
+[source.x64]
+url = "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Windows-64bit.zip"
+sha256 = "23b7a783ebd51e3ff939ccebb6713dec2c649943493bb7650202e138d25285a6"
+
+[autoupdate]
+checkver = { github = "Orama-Interactive/Pixelorama" }
+url_template = { x64 = "https://github.com/Orama-Interactive/Pixelorama/releases/download/v$version/Pixelorama-Windows-64bit.zip" }

@@ -1,0 +1,15 @@
+name = "protobuf"
+version = "37.1"
+description = "Protocol compiler used to compile .proto files."
+homepage = "https://github.com/protocolbuffers/protobuf"
+license = "BSD-3-Clause"
+kind = "app"
+bin = ["bin\\protoc.exe"]
+
+[source.x64]
+url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip"
+sha256 = "45c8ba4bd45cee831504da9a1bd410e5c50e3a48bf658553de5586071e7640c0"
+
+[autoupdate]
+checkver = { github = "protocolbuffers/protobuf" }
+url_template = { x64 = "https://github.com/protocolbuffers/protobuf/releases/download/v$version/protoc-$version-win64.zip" }

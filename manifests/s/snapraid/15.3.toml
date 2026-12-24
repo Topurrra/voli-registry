@@ -1,0 +1,15 @@
+name = "snapraid"
+version = "15.3"
+description = "A backup program for disk arrays"
+homepage = "https://www.snapraid.it"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["snapraid.exe"]
+
+[source.x64]
+url = "https://github.com/amadvance/snapraid/releases/download/v15.3/snapraid-15.3-windows-x64.zip"
+sha256 = "64ce0ee5c80fdea872b5991ce70efc32a33130d8908804dbbf93cce0338eeccf"
+
+[autoupdate]
+checkver = { github = "amadvance/snapraid" }
+url_template = { x64 = "https://github.com/amadvance/snapraid/releases/download/v$version/snapraid-$version-windows-x64.zip" }

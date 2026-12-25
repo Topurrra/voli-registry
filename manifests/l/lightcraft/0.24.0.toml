@@ -1,0 +1,22 @@
+name = "lightcraft"
+version = "0.24.0"
+description = "Photo library and raw development; an open-source, clean-room reimplementation of Adobe Lightroom, rebuilt in pure Rust"
+homepage = "https://getartcraft.com/apps/lightcraft"
+license = "MIT|Apache-2.0"
+kind = "app"
+bin = ["lightcraft-cli.exe"]
+shortcuts = [{ target = "lightcraft.exe", name = "LightCraft" }]
+
+[source.x64]
+url = "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-x64-portable.zip"
+sha256 = "c5e574d2b5740d30c55ae7b29ebeb6f2adaf0d97d76cd411c7b24b4f3256158b"
+extract_dir = "lightcraft-0.24.0-windows-x64-portable"
+
+[source.arm64]
+url = "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-arm64-portable.zip"
+sha256 = "7fa17a50811e93c92546dfe3834a7413d5bd4dc76ce4fdfe34ccb174da32fdb6"
+extract_dir = "lightcraft-0.24.0-windows-arm64-portable"
+
+[autoupdate]
+checkver = { github = "storytold/lightcraft" }
+url_template = { x64 = "https://github.com/storytold/lightcraft/releases/download/v$version/lightcraft-$version-windows-x64-portable.zip", arm64 = "https://github.com/storytold/lightcraft/releases/download/v$version/lightcraft-$version-windows-arm64-portable.zip" }

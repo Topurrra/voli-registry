@@ -1,0 +1,16 @@
+name = "karing"
+version = "1.2.29.3212"
+description = "A proxy utility with routing rule support for clash/sing-box."
+homepage = "https://karing.app/en/"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "karing.exe", name = "karing" }]
+persist = ["profiles"]
+
+[source.x64]
+url = "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.zip"
+sha256 = "b7575866254c7064a39a8d3f85e9249a557eed7ef21dd95b6decf38d6de4245d"
+
+[autoupdate]
+checkver = { github = "KaringX/karing" }
+url_template = { x64 = "https://github.com/KaringX/karing/releases/download/v$version/karing_$version_windows_x64.zip" }

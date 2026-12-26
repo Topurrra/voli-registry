@@ -1,0 +1,16 @@
+name = "dvc"
+version = "3.68.0"
+description = "Data & models versioning for ML projects, make them shareable and reproducible"
+homepage = "https://dvc.org"
+license = "Apache-2.0"
+kind = "app"
+bin = ["dvc.exe"]
+
+[source.x64]
+url = "https://downloads.dvc.org/exe/dvc-3.68.0.exe"
+sha256 = "8705b3f3d2f9463d3de2c185016435553004e84220ced7922887ec818581027e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "treeverse/dvc" }
+url_template = { x64 = "https://downloads.dvc.org/exe/dvc-$version.exe" }

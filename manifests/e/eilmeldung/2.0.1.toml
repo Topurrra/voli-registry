@@ -1,0 +1,16 @@
+name = "eilmeldung"
+version = "2.0.1"
+description = "eilmeldung is a TUI RSS reader based on the awesome news-flash library."
+homepage = "https://github.com/christo-auer/eilmeldung"
+license = "GPL-3.0-only"
+kind = "app"
+extract_dir = "eilmeldung"
+bin = ["eilmeldung.exe"]
+
+[source.x64]
+url = "https://github.com/christo-auer/eilmeldung/releases/download/2.0.1/eilmeldung-x86_64-pc-windows-msvc-2.0.1.tar.gz"
+sha256 = "3dfdf50e5e7cfdb30ce8bd5f603bbbdd42767d05de23c1f258916ec020c28fd3"
+
+[autoupdate]
+checkver = { github = "christo-auer/eilmeldung" }
+url_template = { x64 = "https://github.com/christo-auer/eilmeldung/releases/download/$version/eilmeldung-x86_64-pc-windows-msvc-$version.tar.gz" }

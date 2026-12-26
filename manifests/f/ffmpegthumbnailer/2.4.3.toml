@@ -1,0 +1,15 @@
+name = "ffmpegthumbnailer"
+version = "2.4.3"
+description = "Lightweight video thumbnailer that can be used by file managers to create thumbnails for video files."
+homepage = "https://github.com/dirkvdb/ffmpegthumbnailer"
+license = "GPL-2.0-or-later"
+kind = "app"
+bin = ["ffmpegthumbnailer.exe"]
+
+[source.x64]
+url = "https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v2.4.3/ffmpegthumbnailer-windows-mingw64.zip"
+sha256 = "f01b8f5a3167dc00ab36c67ab863fda8d191d4c9ba7a08ceb2fb3cbd92dd5738"
+
+[autoupdate]
+checkver = { github = "dirkvdb/ffmpegthumbnailer" }
+url_template = { x64 = "https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v$version/ffmpegthumbnailer-windows-mingw64.zip" }

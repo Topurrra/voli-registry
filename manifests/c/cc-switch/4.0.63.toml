@@ -1,0 +1,19 @@
+name = "cc-switch"
+version = "4.0.63"
+description = "A desktop all-in-one assistant tool for AI coding agents."
+homepage = "https://ccswitch.io"
+license = "MIT"
+kind = "app"
+shortcuts = [{ target = "cc-switch.exe", name = "CC-Switch" }]
+
+[source.x64]
+url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Windows-Portable.zip"
+sha256 = "06501ced0b365002e19933a8a8039155892ef12a46c29347edd3ac42fd49b6aa"
+
+[source.arm64]
+url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Windows-arm64-Portable.zip"
+sha256 = "fec8e4298688a78523883860d4ba7bc701a383ccb161b01bec9fa80220da5711"
+
+[autoupdate]
+checkver = { github = "farion1231/cc-switch" }
+url_template = { x64 = "https://github.com/farion1231/cc-switch/releases/download/v$version/CC-Switch-v$version-Windows-Portable.zip", arm64 = "https://github.com/farion1231/cc-switch/releases/download/v$version/CC-Switch-v$version-Windows-arm64-Portable.zip" }

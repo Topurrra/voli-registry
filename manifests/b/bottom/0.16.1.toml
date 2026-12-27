@@ -1,0 +1,35 @@
+name = "bottom"
+version = "0.16.1"
+description = "Graphical process/system monitor"
+homepage = "https://clementtsang.github.io/bottom/"
+license = "MIT"
+kind = "app"
+bin = ["btm.exe"]
+
+[source.x64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-msvc.zip"
+sha256 = "f6cdb5cff471340a28ed4e9b0b770b3bcda0940a579b6dc5b8e42b49b454d0f9"
+
+[source.arm64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-pc-windows-msvc.zip"
+sha256 = "a3cdb68d5dc82ed83275201e298958a791794fbb564b6de9d31c6a6fca4a477b"
+
+[source.linux-x64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-musl.tar.gz"
+sha256 = "fcb1170a90dd45e267eba4f6c886153439280dba60dbc6f5fdff289d887f2cb1"
+
+[source.linux-arm64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-musl.tar.gz"
+sha256 = "acd6f7ffcc717c5b1d701c64cfd07069998def4fc424b7213e242869c7ce1c56"
+
+[source.macos-x64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-apple-darwin.tar.gz"
+sha256 = "ba0f9b0b8322ea5fe0163c5007a1b267a42ad5d0b7f272513c4069a174ed5a2b"
+
+[source.macos-arm64]
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-apple-darwin.tar.gz"
+sha256 = "9bd941113c315444957d1b672214841ec5b28f7ce1929f7d515e33f051ae3580"
+
+[autoupdate]
+checkver = { github = "ClementTsang/bottom" }
+url_template = { x64 = "https://github.com/ClementTsang/bottom/releases/download/$version/bottom_x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/ClementTsang/bottom/releases/download/$version/bottom_aarch64-pc-windows-msvc.zip" }

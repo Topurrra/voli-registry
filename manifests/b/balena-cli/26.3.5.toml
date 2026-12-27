@@ -1,0 +1,16 @@
+name = "balena-cli"
+version = "26.3.5"
+description = "Official balena CLI for interacting with balenaCloud and balena API."
+homepage = "https://github.com/balena-io/balena-cli"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "balena"
+bin = ["bin/balena.cmd"]
+
+[source.x64]
+url = "https://github.com/balena-io/balena-cli/releases/download/v26.3.5/balena-cli-v26.3.5-windows-x64-standalone.tar.gz"
+sha256 = "649ff111bd13e14e87f60231232005538c80ef8a460fc18ded84cbe8c62db224"
+
+[autoupdate]
+checkver = { github = "balena-io/balena-cli" }
+url_template = { x64 = "https://github.com/balena-io/balena-cli/releases/download/v$version/balena-cli-v$version-windows-x64-standalone.tar.gz" }

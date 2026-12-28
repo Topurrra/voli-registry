@@ -1,0 +1,16 @@
+name = "avspmod"
+version = "2.8.0.0"
+description = "An enhanced version of AvsP for editing and previewing AviSynth scripts"
+homepage = "https://github.com/gispos/AvsPmod"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "AvsPmod_64"
+shortcuts = [{ target = "AvsPmod.exe", name = "AvsPmod" }]
+
+[source.x64]
+url = "https://github.com/gispos/AvsPmod/releases/download/2.8.0.0/AvsPmod_v2.8.0.0_.Windows_x86-64.zip"
+sha256 = "f46e90d60059113fc10b6a40806d66776624a70a1c3db30a18cc759bafb4f555"
+
+[autoupdate]
+checkver = { github = "gispos/AvsPmod" }
+url_template = { x64 = "https://github.com/gispos/AvsPmod/releases/download/$version/AvsPmod_v$version_.Windows_x86-64.zip" }

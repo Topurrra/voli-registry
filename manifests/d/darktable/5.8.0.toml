@@ -1,0 +1,22 @@
+name = "darktable"
+version = "5.8.0"
+description = "Photography workflow application and raw developer. A virtual lighttable and darkroom for photographers."
+homepage = "https://www.darktable.org"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["bin\\darktable.exe"]
+shortcuts = [{ target = "bin\\darktable.exe", name = "darktable" }]
+
+[source.x64]
+url = "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe"
+sha256 = "0ae2931bd4b073a044d310b8d3e4b9499f772ab93b0c9b40fa7275ea6d0a5b89"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe"
+sha256 = "55a95767c55f264ef8eb2166589a0f172ea790ff549f2ae6fdf90ad6e6f05f66"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "darktable-org/darktable" }
+url_template = { x64 = "https://github.com/darktable-org/darktable/releases/download/release-$matchHead/darktable-$version-win64.exe", arm64 = "https://github.com/darktable-org/darktable/releases/download/release-$matchHead/darktable-$version-woa64.exe" }

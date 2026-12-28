@@ -1,0 +1,16 @@
+name = "blender-launcher"
+version = "2.9.0"
+description = "Standalone client for managing official builds of Blender 3D"
+homepage = "https://github.com/Victor-IX/Blender-Launcher"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = [{ name = "blender-launcher", path = "Blender Launcher.exe" }]
+shortcuts = [{ target = "Blender Launcher.exe", name = "Blender Launcher" }]
+
+[source.x64]
+url = "https://github.com/Victor-IX/Blender-Launcher/releases/download/v2.9.0/Blender_Launcher_v2.9.0_Windows_x64.zip"
+sha256 = "2fbba6b559e042b379f35eb702df9167f0f88d6c1f28a67be97c01980a221b1c"
+
+[autoupdate]
+checkver = { github = "Victor-IX/Blender-Launcher" }
+url_template = { x64 = "https://github.com/Victor-IX/Blender-Launcher/releases/download/v$version/Blender_Launcher_v$version_Windows_x64.zip" }

@@ -1,0 +1,16 @@
+name = "ludusavi"
+version = "0.32.2"
+description = "PC video game save data backup tool"
+homepage = "https://github.com/mtkennerly/ludusavi"
+license = "MIT"
+kind = "app"
+bin = ["ludusavi.exe"]
+shortcuts = [{ target = "ludusavi.exe", name = "Ludusavi" }]
+
+[source.x64]
+url = "https://github.com/mtkennerly/ludusavi/releases/download/v0.32.2/ludusavi-v0.32.2-win64.zip"
+sha256 = "75bcbfa61330b3b4b730e4bacaa67a226a7ae5416d890e45490ea597fcf4ba54"
+
+[autoupdate]
+checkver = { github = "mtkennerly/ludusavi" }
+url_template = { x64 = "https://github.com/mtkennerly/ludusavi/releases/download/v$version/ludusavi-v$version-win64.zip" }

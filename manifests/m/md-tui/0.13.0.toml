@@ -1,0 +1,15 @@
+name = "md-tui"
+version = "0.13.0"
+description = "Markdown renderer in the terminal."
+homepage = "https://github.com/henriklovhaug/md-tui"
+license = "AGPL-3.0-or-later"
+kind = "app"
+bin = ["mdt.exe"]
+
+[source.x64]
+url = "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.0/md-tui-x86_64-pc-windows-msvc.zip"
+sha256 = "b43bc840e5279264f58d72c1c99c01295669ec93d65a36a5d8d274750285ed34"
+
+[autoupdate]
+checkver = { github = "henriklovhaug/md-tui" }
+url_template = { x64 = "https://github.com/henriklovhaug/md-tui/releases/download/v$version/md-tui-x86_64-pc-windows-msvc.zip" }

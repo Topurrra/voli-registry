@@ -1,0 +1,20 @@
+name = "gui-for-singbox"
+version = "1.30.0"
+description = "A GUI program for SingBox developed by vue3 + wails."
+homepage = "https://github.com/GUI-for-Cores/GUI.for.SingBox"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "GUI.for.SingBox.exe", name = "GUI.for.SingBox" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-amd64.zip"
+sha256 = "bfd67102827ea73a2e9c3a4654494f0fdf70d2eb8a79ae2e9141f4b01f62419e"
+
+[source.arm64]
+url = "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-arm64.zip"
+sha256 = "aa0604323cfa2d0bd4578f7acc894748521722d5a3a3d23a6888ef9180ee0981"
+
+[autoupdate]
+checkver = { github = "GUI-for-Cores/GUI.for.SingBox" }
+url_template = { x64 = "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v$version/GUI.for.SingBox-windows-amd64.zip", arm64 = "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v$version/GUI.for.SingBox-windows-arm64.zip" }

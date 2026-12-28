@@ -1,0 +1,16 @@
+name = "mindwtr"
+version = "1.4.1"
+description = "A free GTD to-do app."
+homepage = "https://mindwtr.app"
+license = "AGPL-3.0-only"
+kind = "app"
+shortcuts = [{ target = "mindwtr.exe", name = "Mindwtr" }]
+persist = ["profile"]
+
+[source.x64]
+url = "https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.1/mindwtr_1.4.1_windows_x64_portable.zip"
+sha256 = "36ef12fff779ef508cfc340ac711a8c8c1b81329cc2bc1901599e5f257fd7d2a"
+
+[autoupdate]
+checkver = { github = "dongdongbh/Mindwtr" }
+url_template = { x64 = "https://github.com/dongdongbh/Mindwtr/releases/download/v$version/mindwtr_$version_windows_x64_portable.zip" }

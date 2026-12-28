@@ -1,0 +1,19 @@
+name = "deja-vu"
+version = "0.26.3"
+description = "Persistent memory for coding agents"
+homepage = "https://vshulcz.github.io/deja-vu/"
+license = "MIT"
+kind = "app"
+bin = ["deja.exe"]
+
+[source.x64]
+url = "https://github.com/vshulcz/deja-vu/releases/download/v0.26.3/deja-vu_0.26.3_windows_amd64.zip"
+sha256 = "89ea5434f2c1bb622261a8cf9b20d4e13bb0f129f1c33610dbedc90976546110"
+
+[source.arm64]
+url = "https://github.com/vshulcz/deja-vu/releases/download/v0.26.3/deja-vu_0.26.3_windows_arm64.zip"
+sha256 = "653cb2604b70b2ec696ec5d50c8435e076a045b31e3c9523b7325d1709f88df6"
+
+[autoupdate]
+checkver = { github = "vshulcz/deja-vu" }
+url_template = { x64 = "https://github.com/vshulcz/deja-vu/releases/download/v$version/deja-vu_$version_windows_amd64.zip", arm64 = "https://github.com/vshulcz/deja-vu/releases/download/v$version/deja-vu_$version_windows_arm64.zip" }

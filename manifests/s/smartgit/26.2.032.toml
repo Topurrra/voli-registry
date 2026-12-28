@@ -1,0 +1,17 @@
+name = "smartgit"
+version = "26.2.032"
+description = "A graphical Git client with support for SVN and Pull Requests for GitHub and Bitbucket."
+homepage = "https://www.smartgit.dev/"
+license = "Proprietary"
+kind = "app"
+extract_dir = "SmartGit"
+bin = ["bin\\smartgitc.exe", { name = "smartgit", path = "bin\\smartgitc.exe" }]
+shortcuts = [{ target = "bin\\smartgit.exe", name = "SmartGit" }]
+persist = [".settings"]
+
+[source.x64]
+url = "https://download.smartgit.dev/smartgit/smartgit-26_2_032-win-portable.7z"
+sha256 = "1155d087663afef184dac3d9c698cca4ef94fad0f09fdfbb690e0fc84ffead67"
+
+[autoupdate]
+checkver = { url = "https://www.smartgit.dev/download/", regex = ">Version ([\\d.]+)<" }

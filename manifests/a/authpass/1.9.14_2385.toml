@@ -1,0 +1,16 @@
+name = "authpass"
+version = "1.9.14_2385"
+description = "Open-source password manager compatible with KeePass"
+homepage = "https://authpass.app/"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "authpass.exe", name = "AuthPass" }]
+
+[source.x64]
+url = "https://github.com/authpass/authpass/releases/download/v1.9.14/AuthPass-setup-1.9.14_2385.exe"
+sha256 = "046cf754d9ae6806b14101c567c6a66874804417eefbfd751b88123b13a2fa50"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "authpass/authpass" }
+url_template = { x64 = "https://github.com/authpass/authpass/releases/download/v$matchHead/AuthPass-setup-$version.exe" }

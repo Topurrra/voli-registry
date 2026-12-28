@@ -1,0 +1,17 @@
+name = "snowshot"
+version = "1.9.8"
+description = "A screenshot utility for capturing, annotating, pinning, and recognizing screen content."
+homepage = "https://snowshot.top"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = [{ name = "snowshot", path = "bin\\snow_shot.exe" }]
+shortcuts = [{ target = "bin\\snow_shot.exe", name = "Snow Shot" }]
+persist = ["bin\\portable"]
+
+[source.x64]
+url = "https://github.com/mg-chao/snow-shot/releases/download/v1.9.8_snow-shot/snow-shot-1.9.8-windows-x64-portable.zip"
+sha256 = "83a885b70464f9a7526dacb97aabed3cc2e54bfcb807ed9ea62b18bee5c87615"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/mg-chao/snow-shot/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"v?(\\\\d+(?:\\\\.\\\\d+)+)_snow-shot\\\"\"}"
+url_template = { x64 = "https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-x64-portable.zip" }

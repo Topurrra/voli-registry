@@ -1,0 +1,19 @@
+name = "rustscan"
+version = "4.0.1"
+description = "Extremely fast port scanner powered by Rust with automatic Nmap integration."
+homepage = "https://github.com/bee-san/RustScan"
+license = "GPL-3.0-or-later"
+kind = "app"
+bin = ["rustscan.exe"]
+
+[source.x64]
+url = "https://github.com/bee-san/RustScan/releases/download/4.0.1/x86_64-windows-rustscan.zip"
+sha256 = "1ed964316435aeb04b2ff18f29bacc819762103ee2b2e88ded048cbc103201af"
+
+[source.arm64]
+url = "https://github.com/bee-san/RustScan/releases/download/4.0.1/aarch64-windows-rustscan.zip"
+sha256 = "0927e3a8da35007eccc46e0aa5ace07fadc0bb868b5caa60b7ff0b9c61d064ca"
+
+[autoupdate]
+checkver = { github = "bee-san/RustScan" }
+url_template = { x64 = "https://github.com/bee-san/RustScan/releases/download/$version/x86_64-windows-rustscan.zip", arm64 = "https://github.com/bee-san/RustScan/releases/download/$version/aarch64-windows-rustscan.zip" }

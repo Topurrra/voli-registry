@@ -1,0 +1,19 @@
+name = "tenv"
+version = "4.17.0"
+description = "OpenTofu, Terraform, Terragrunt, and Atmos version manager, written in Go."
+homepage = "https://tofuutils.github.io/tenv/"
+license = "Apache-2.0"
+kind = "app"
+bin = ["atmos.exe", "tenv.exe", "terraform.exe", "terragrunt.exe", "tf.exe", "tofu.exe"]
+
+[source.x64]
+url = "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_x86_64.zip"
+sha256 = "622ac271bdf4f7cfc09a8011ccdbb44f7a35884d44f9e5efbbf39ac81ada365e"
+
+[source.arm64]
+url = "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_arm64.zip"
+sha256 = "d012c4a5bf2dbc663f9450652c043141d987d6afcca03d6fe892f5bb8be28294"
+
+[autoupdate]
+checkver = { github = "tofuutils/tenv" }
+url_template = { x64 = "https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_x86_64.zip", arm64 = "https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_arm64.zip" }

@@ -1,0 +1,19 @@
+name = "vtm"
+version = "2026.12.27"
+description = "Text-based desktop environment"
+homepage = "https://github.com/directvt/vtm"
+license = "MIT"
+kind = "app"
+bin = ["vtm.exe"]
+
+[source.x64]
+url = "https://github.com/directvt/vtm/releases/download/v2026.12.27/vtm_windows_x86_64.7z"
+sha256 = "d0c49dffe738e40cf2f189b2feaeba967a6e35f9702657ed1528948a6e46a0c9"
+
+[source.arm64]
+url = "https://github.com/directvt/vtm/releases/download/v2026.12.27/vtm_windows_arm64.7z"
+sha256 = "15eba16e30065417dabed50b214c222948a95044b3d2f947e42c21936781e156"
+
+[autoupdate]
+checkver = { github = "directvt/vtm" }
+url_template = { x64 = "https://github.com/directvt/vtm/releases/download/v$version/vtm_windows_x86_64.7z", arm64 = "https://github.com/directvt/vtm/releases/download/v$version/vtm_windows_arm64.7z" }

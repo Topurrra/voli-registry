@@ -1,0 +1,19 @@
+name = "quien"
+version = "0.13.0"
+description = "A better whois and domain intelligence toolkit."
+homepage = "https://benword.com/quien-a-better-whois-and-domain-intelligence-toolkit"
+license = "MIT"
+kind = "app"
+bin = ["quien.exe"]
+
+[source.x64]
+url = "https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_amd64.zip"
+sha256 = "29bdf4eb395cb199dcab1598486046fa637262d6152bc808f01eedef8482baa1"
+
+[source.arm64]
+url = "https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_arm64.zip"
+sha256 = "4d75ea339ac8aff8f2a99cc2e2cb9d59f29efa437b1d242366f686e055659ec0"
+
+[autoupdate]
+checkver = { github = "retlehs/quien" }
+url_template = { x64 = "https://github.com/retlehs/quien/releases/download/v$version/quien_windows_amd64.zip", arm64 = "https://github.com/retlehs/quien/releases/download/v$version/quien_windows_arm64.zip" }

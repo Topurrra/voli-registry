@@ -1,0 +1,17 @@
+name = "filebot"
+version = "5.3.1"
+description = "Movies, TV Shows and Anime files organizer and renamer"
+homepage = "https://www.filebot.net/"
+license = "Proprietary"
+kind = "app"
+bin = ["filebot.exe"]
+shortcuts = [{ target = "filebot.launcher.exe", name = "FileBot" }]
+persist = ["data"]
+
+[source.x64]
+url = "https://get.filebot.net/filebot/FileBot_5.3.1/FileBot_5.3.1-portable.zip"
+sha256 = "15b615c740d744b033c885e790bf6f85a895374c44e17a20006bc8f1cccf1c3b"
+
+[autoupdate]
+checkver = { url = "https://app.filebot.net/update.xml", regex = "([\\d.]+)" }
+url_template = "https://get.filebot.net/filebot/FileBot_$version/FileBot_$version-portable.zip"

@@ -1,0 +1,21 @@
+name = "rclip"
+version = "5.1.6"
+description = "grep for images – local, offline image search for the terminal"
+homepage = "https://github.com/yurijmikhalevich/rclip"
+license = "MIT"
+kind = "app"
+bin = ["rclip.exe"]
+
+[source.x64]
+url = "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.6/rclip-x86_64-pc-windows-msvc.zip"
+sha256 = "a54616a665dbb2ead3591fd12d1b8713d742a1ae6d0d7f80b6fb2d1e579bc52d"
+extract_dir = "rclip-x86_64-pc-windows-msvc"
+
+[source.arm64]
+url = "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.6/rclip-aarch64-pc-windows-msvc.zip"
+sha256 = "eefd41df3290a976278f85b66f74d505dcee7487d05d3c27b5ce2114e2e8a034"
+extract_dir = "rclip-aarch64-pc-windows-msvc"
+
+[autoupdate]
+checkver = { github = "yurijmikhalevich/rclip" }
+url_template = { x64 = "https://github.com/yurijmikhalevich/rclip/releases/download/v$version/rclip-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/yurijmikhalevich/rclip/releases/download/v$version/rclip-aarch64-pc-windows-msvc.zip" }

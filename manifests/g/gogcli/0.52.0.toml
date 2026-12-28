@@ -1,0 +1,19 @@
+name = "gogcli"
+version = "0.52.0"
+description = "Fast, script-friendly CLI for Gmail, Drive, Calendar, and other Google Workspace apps."
+homepage = "https://gogcli.sh"
+license = "MIT"
+kind = "app"
+bin = ["gog.exe"]
+
+[source.x64]
+url = "https://github.com/openclaw/gogcli/releases/download/v0.52.0/gogcli_0.52.0_windows_amd64.zip"
+sha256 = "fb2c96ceeee2a706d03a2e1f45b8133526c148a5950627d07b0ab4786e2e4def"
+
+[source.arm64]
+url = "https://github.com/openclaw/gogcli/releases/download/v0.52.0/gogcli_0.52.0_windows_arm64.zip"
+sha256 = "fd4a3b01d4ea73befe80fdf8552992f26dc1776e0128b5d4b99c5f54e076297f"
+
+[autoupdate]
+checkver = { github = "openclaw/gogcli" }
+url_template = { x64 = "https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_amd64.zip", arm64 = "https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_arm64.zip" }

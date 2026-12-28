@@ -1,0 +1,15 @@
+name = "hledger"
+version = "2.0.3"
+description = "Lightweight, portable and dependable accounting tools"
+homepage = "https://hledger.org"
+license = "GPL-3.0-only"
+kind = "app"
+bin = ["hledger.exe", "hledger-web.exe", "hledger-ui.exe"]
+
+[source.x64]
+url = "https://github.com/hledgerorg/hledger/releases/download/2.0.3/hledger-windows-x64.zip"
+sha256 = "52027e42250b90948889a3458b6e679e3eb050b466f5a6cab78a449f3ac60fef"
+
+[autoupdate]
+checkver = { github = "hledgerorg/hledger" }
+url_template = { x64 = "https://github.com/hledgerorg/hledger/releases/download/$version/hledger-windows-x64.zip" }

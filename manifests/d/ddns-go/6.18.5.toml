@@ -1,0 +1,19 @@
+name = "ddns-go"
+version = "6.18.5"
+description = "Simple and easy to use DDNS. Support Aliyun, Tencent Cloud, Dnspod, Cloudflare, Callback, Huawei Cloud, Baidu Cloud, Porkbun, GoDaddy, Namecheap, NameSilo, Dynadot"
+homepage = "https://github.com/jeessy2/ddns-go"
+license = "MIT"
+kind = "app"
+bin = ["ddns-go.exe"]
+
+[source.x64]
+url = "https://github.com/jeessy2/ddns-go/releases/download/v6.18.5/ddns-go_6.18.5_windows_x86_64.zip"
+sha256 = "fcd27b2c8d7a36079a1e87f1a7b471a3004decb7caaaba41e442b1fab26b222c"
+
+[source.arm64]
+url = "https://github.com/jeessy2/ddns-go/releases/download/v6.18.5/ddns-go_6.18.5_windows_arm64.zip"
+sha256 = "221d3ded96347f5340d1e00ce31e977eaefa3df16230a7e0a1a8f57b55817518"
+
+[autoupdate]
+checkver = { github = "jeessy2/ddns-go" }
+url_template = { x64 = "https://github.com/jeessy2/ddns-go/releases/download/v$version/ddns-go_$version_windows_x86_64.zip", arm64 = "https://github.com/jeessy2/ddns-go/releases/download/v$version/ddns-go_$version_windows_arm64.zip" }

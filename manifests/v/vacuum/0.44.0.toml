@@ -1,0 +1,19 @@
+name = "vacuum"
+version = "0.44.0"
+description = "The worlds fastest OpenAPI 3, OpenAPI 2 / Swagger linter and quality analysis tool."
+homepage = "https://quobix.com/vacuum/"
+license = "MIT"
+kind = "app"
+bin = ["vacuum.exe"]
+
+[source.x64]
+url = "https://github.com/daveshanley/vacuum/releases/download/v0.44.0/vacuum_0.44.0_windows_x86_64.tar.gz"
+sha256 = "3f7942da7761a8a7fa6fe4016b975e1fec7b6d459f559cbefc1d208b40eb3e1c"
+
+[source.arm64]
+url = "https://github.com/daveshanley/vacuum/releases/download/v0.44.0/vacuum_0.44.0_windows_arm64.tar.gz"
+sha256 = "081434eb5bba4f67b52d2df585b863136684e8454c9a073147e4ffca9b895283"
+
+[autoupdate]
+checkver = { github = "daveshanley/vacuum" }
+url_template = { x64 = "https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_x86_64.tar.gz", arm64 = "https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_arm64.tar.gz" }

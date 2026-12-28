@@ -1,0 +1,21 @@
+name = "watchexec"
+version = "2.10.0"
+description = "Execute commands in response to file modifications"
+homepage = "https://watchexec.github.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["watchexec.exe"]
+
+[source.x64]
+url = "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip"
+sha256 = "a76a5823c06197e0703d4f72e912e20e77ddff8968b9a9cb26c16dff4679c3aa"
+extract_dir = "watchexec-2.10.0-x86_64-pc-windows-msvc"
+
+[source.arm64]
+url = "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip"
+sha256 = "6d38d34b0359a1a313c2227f0a999216ff5a34c670cb537b164e21fc492a8e71"
+extract_dir = "watchexec-2.10.0-aarch64-pc-windows-msvc"
+
+[autoupdate]
+checkver = { github = "watchexec/watchexec" }
+url_template = { x64 = "https://github.com/watchexec/watchexec/releases/download/v$version/watchexec-$version-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/watchexec/watchexec/releases/download/v$version/watchexec-$version-aarch64-pc-windows-msvc.zip" }

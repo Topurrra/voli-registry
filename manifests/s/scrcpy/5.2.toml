@@ -1,0 +1,17 @@
+name = "scrcpy"
+version = "5.2"
+description = "Display and control your Android device"
+homepage = "https://github.com/Genymobile/scrcpy"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "scrcpy-win64-v5.2"
+bin = ["scrcpy.exe"]
+shortcuts = [{ target = "scrcpy-noconsole.vbs", name = "scrcpy" }]
+
+[source.x64]
+url = "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip"
+sha256 = "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
+
+[autoupdate]
+checkver = { github = "Genymobile/scrcpy" }
+url_template = { x64 = "https://github.com/Genymobile/scrcpy/releases/download/v$version/scrcpy-win64-v$version.zip" }

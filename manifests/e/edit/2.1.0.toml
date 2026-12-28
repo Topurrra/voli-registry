@@ -1,0 +1,21 @@
+name = "edit"
+version = "2.1.0"
+description = "Microsoft Edit is an accessible editor that even users largely unfamiliar with terminals can easily use or simple needs."
+homepage = "https://github.com/microsoft/edit/"
+license = "MIT"
+kind = "app"
+bin = ["edit.exe"]
+
+[source.x64]
+url = "https://github.com/microsoft/edit/releases/download/v2.1.0/edit-2.1.0-x86_64-windows.zip"
+sha256 = "2e3b14025766ca920d4cc88525002bcb451b97746a41d652a5fa2868abc35b9a"
+extract_dir = "edit-2.1.0-x86_64-windows"
+
+[source.arm64]
+url = "https://github.com/microsoft/edit/releases/download/v2.1.0/edit-2.1.0-aarch64-windows.zip"
+sha256 = "0213a8eac7a7b84a77e83a1c1d8adf0b42d0b41edb5a4f2b3040e5945b5319f0"
+extract_dir = "edit-2.1.0-aarch64-windows"
+
+[autoupdate]
+checkver = { github = "microsoft/edit" }
+url_template = { x64 = "https://github.com/microsoft/edit/releases/download/v$version/edit-$version-x86_64-windows.zip", arm64 = "https://github.com/microsoft/edit/releases/download/v$version/edit-$version-aarch64-windows.zip" }

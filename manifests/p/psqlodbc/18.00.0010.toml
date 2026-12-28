@@ -1,0 +1,18 @@
+name = "psqlodbc"
+version = "18.00.0010"
+description = "The official PostgreSQL ODBC Driver"
+homepage = "https://odbc.postgresql.org/"
+license = "LGPL-2.0-or-later"
+kind = "app"
+extract_dir = "PFiles64\\psqlODBC\\1800"
+
+[source.x64]
+url = "https://ftp.postgresql.org/pub/odbc/releases/REL-18_00_0010/psqlodbc_x64.msi"
+sha256 = "b6a666cc0df092054d0078e7b5f4b5d2faf89724a53b5f990a03d84ca1ddf80e"
+kind = "installer-archive"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { url = "https://www.postgresql.org/ftp/odbc/releases/", regex = "REL-(?<major>\\d+)_(?<minor>\\d+)_(?<patch>\\d+)" }

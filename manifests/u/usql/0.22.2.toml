@@ -1,0 +1,15 @@
+name = "usql"
+version = "0.22.2"
+description = "Universal command-line interface for SQL databases"
+homepage = "https://github.com/xo/usql"
+license = "MIT"
+kind = "app"
+bin = ["usql.exe"]
+
+[source.x64]
+url = "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-windows-amd64.zip"
+sha256 = "133f065d7cac3f94a86f27ed4ed4a3969cfcc4dea6ba5c292e5cf601fd749284"
+
+[autoupdate]
+checkver = { github = "xo/usql" }
+url_template = { x64 = "https://github.com/xo/usql/releases/download/v$version/usql-$version-windows-amd64.zip" }

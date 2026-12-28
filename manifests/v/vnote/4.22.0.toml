@@ -1,0 +1,18 @@
+name = "vnote"
+version = "4.22.0"
+description = "A pleasant note-taking platform"
+homepage = "https://docs.vnote.fun"
+license = "LGPL-3.0-only"
+kind = "app"
+extract_dir = "VNote-4.22.0-win64"
+bin = ["vnote.exe"]
+shortcuts = [{ target = "vnote.exe", name = "VNote" }]
+persist = ["config"]
+
+[source.x64]
+url = "https://github.com/vnotex/vnote/releases/download/v4.22.0/VNote-4.22.0-win64.zip"
+sha256 = "3a7046648b3b4d9fc3c5d4299e841cf4a73d2d62eb9e2d28f1c4f8e5b731a2ae"
+
+[autoupdate]
+checkver = { github = "vnotex/vnote" }
+url_template = { x64 = "https://github.com/vnotex/vnote/releases/download/v$version/VNote-$version-win64.zip" }

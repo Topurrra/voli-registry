@@ -1,0 +1,21 @@
+name = "tssh"
+version = "0.1.30"
+description = "A highly OpenSSH-compatible client with extended features."
+homepage = "https://trzsz.github.io/tssh"
+license = "MIT"
+kind = "app"
+bin = ["tssh.exe"]
+
+[source.x64]
+url = "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_windows_x86_64.zip"
+sha256 = "cf183eabe6c402c1ce2aa734d4d4a7abe9d50a287c505a757f41b577eeaa8e39"
+extract_dir = "tssh_0.1.30_windows_x86_64"
+
+[source.arm64]
+url = "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_windows_aarch64.zip"
+sha256 = "a262338bd75d2f01f49e57fbe61141e1ae4e498b2f44dd081267c8eaa400c379"
+extract_dir = "tssh_0.1.30_windows_aarch64"
+
+[autoupdate]
+checkver = { github = "trzsz/trzsz-ssh" }
+url_template = { x64 = "https://github.com/trzsz/trzsz-ssh/releases/download/v$version/tssh_$version_windows_x86_64.zip", arm64 = "https://github.com/trzsz/trzsz-ssh/releases/download/v$version/tssh_$version_windows_aarch64.zip" }

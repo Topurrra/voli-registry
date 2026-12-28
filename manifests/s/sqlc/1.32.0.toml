@@ -1,0 +1,19 @@
+name = "sqlc"
+version = "1.32.0"
+description = "A CLI tool to generate type-safe code from SQL."
+homepage = "https://sqlc.dev"
+license = "MIT"
+kind = "app"
+bin = ["sqlc.exe"]
+
+[source.x64]
+url = "https://github.com/sqlc-dev/sqlc/releases/download/v1.32.0/sqlc_1.32.0_windows_amd64.tar.gz"
+sha256 = "a40783859c4841481b200640a29694da1d3dba5d98f4026e16674f50f6cf9b14"
+
+[source.arm64]
+url = "https://github.com/sqlc-dev/sqlc/releases/download/v1.32.0/sqlc_1.32.0_windows_arm64.tar.gz"
+sha256 = "4b0a0cfcad19b418f000f3640a498abf0e0b976c4069b2276092a253632c44e7"
+
+[autoupdate]
+checkver = { github = "sqlc-dev/sqlc" }
+url_template = { x64 = "https://github.com/sqlc-dev/sqlc/releases/download/v$version/sqlc_$version_windows_amd64.tar.gz", arm64 = "https://github.com/sqlc-dev/sqlc/releases/download/v$version/sqlc_$version_windows_arm64.tar.gz" }

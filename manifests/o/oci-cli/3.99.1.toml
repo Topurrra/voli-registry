@@ -1,0 +1,16 @@
+name = "oci-cli"
+version = "3.99.1"
+description = "Command line interface for Oracle Cloud Infrastructure"
+homepage = "https://cloud.oracle.com/cloud-infrastructure"
+license = "UPL-1.0"
+kind = "app"
+bin = ["oci.exe"]
+
+[source.x64]
+url = "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Windows-Server-Installer.msi"
+sha256 = "adf0ae29f3caff752af48a327ef515c74cd4346a36df4138b4d2acf2dbbc0c28"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/oracle/oci-cli/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].assets[?(@.name =~ /^oci-cli-[\\\\d.]+-Windows-Server-Installer\\\\.msi$/)].browser_download_url\",\"regex\":\"download/v([\\\\d.]+)/\"}"
+url_template = { x64 = "https://github.com/oracle/oci-cli/releases/download/v$version/oci-cli-$version-Windows-Server-Installer.msi" }

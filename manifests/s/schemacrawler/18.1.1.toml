@@ -1,0 +1,17 @@
+name = "schemacrawler"
+version = "18.1.1"
+description = "Free database schema discovery and comprehension tool"
+homepage = "https://www.schemacrawler.com/"
+license = "EPL-2.0"
+kind = "app"
+extract_dir = "SchemaCrawler"
+bin = ["SchemaCrawler.exe"]
+
+[source.x64]
+url = "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.1.1/SchemaCrawler-18.1.1.msi"
+sha256 = "1d60f079924c2ef89ab262bc0d79f0ebc1f353fc06ab4493ac2bff7e54a11cdb"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = { github = "schemacrawler/SchemaCrawler-Installers" }
+url_template = { x64 = "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v$version/SchemaCrawler-$version.msi" }

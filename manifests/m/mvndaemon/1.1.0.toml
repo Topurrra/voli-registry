@@ -1,0 +1,18 @@
+name = "mvndaemon"
+version = "1.1.0"
+description = "The Maven (mvn) Daemon is based on GraalVM and allows for faster Maven builds."
+homepage = "https://maven.apache.org/"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "maven-mvnd-1.1.0-windows-amd64"
+
+[source.x64]
+url = "https://dist.apache.org/repos/dist/release/maven/mvnd/1.1.0/maven-mvnd-1.1.0-windows-amd64.zip"
+sha256 = "b6a102a37de1224bc9ec6dcac0784ac1357311152da48b54a6f32aaf9b7691cf"
+
+[env]
+PATH = "{dir}\\bin"
+
+[autoupdate]
+checkver = { url = "https://dist.apache.org/repos/dist/release/maven/mvnd/", regex = ">([\\d.\\-m]+)/" }
+url_template = { x64 = "https://dist.apache.org/repos/dist/release/maven/mvnd/$version/maven-mvnd-$version-windows-amd64.zip" }

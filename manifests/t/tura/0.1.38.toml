@@ -1,0 +1,17 @@
+name = "tura"
+version = "0.1.38"
+description = "A local, open-source coding agent designed to reduce token waste and model round trips."
+homepage = "https://turaai.net"
+license = "AGPL-3.0-or-later"
+kind = "app"
+extract_dir = "target\\release"
+bin = [{ name = "Tura", path = "tura_exec.exe" }]
+shortcuts = [{ target = "tura.exe", name = "Tura" }]
+
+[source.x64]
+url = "https://github.com/Tura-AI/tura/releases/download/v0.1.38/tura-v0.1.38-windows-x64.zip"
+sha256 = "372734d6a99b82a368706a224d626a9ddfc917ad75169585fe34d07f94fdbb4b"
+
+[autoupdate]
+checkver = { github = "Tura-AI/tura" }
+url_template = { x64 = "https://github.com/Tura-AI/tura/releases/download/v$version/tura-v$version-windows-x64.zip" }

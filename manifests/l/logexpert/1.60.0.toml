@@ -1,0 +1,16 @@
+name = "logexpert"
+version = "1.60.0"
+description = "Windows tail program and log file analyzer."
+homepage = "https://github.com/LogExperts/LogExpert"
+license = "MIT"
+kind = "app"
+bin = ["LogExpert.exe"]
+shortcuts = [{ target = "LogExpert.exe", name = "LogExpert" }]
+
+[source.x64]
+url = "https://github.com/LogExperts/LogExpert/releases/download/v1.60.0/LogExpert.1.60.0.zip"
+sha256 = "96da330fe690c31935565dd7484aca346c42b1d395af21333711937f97a670c4"
+
+[autoupdate]
+checkver = { github = "LogExperts/LogExpert" }
+url_template = { x64 = "https://github.com/LogExperts/LogExpert/releases/download/v$matchTag/LogExpert.$version.zip" }

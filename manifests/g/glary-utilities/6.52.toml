@@ -9,7 +9,7 @@ persist = ["Portable\\data", "Portable\\skins"]
 
 [source.x64]
 url = "https://download.glarysoft.com/guportable.zip"
-sha256 = "6e6273e7fc940b1e133c7135ff00bc092d54da3d435bc90e4691da9d692a586d"
+sha256 = "eab460c210dbdbbf23d03590b120cab56cc2fd9044d943831ebdf44c5d3052a8"
 
 [autoupdate]
 checkver = "([\\d.-]+)</span> for Windows"

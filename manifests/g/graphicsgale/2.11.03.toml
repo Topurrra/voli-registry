@@ -1,0 +1,15 @@
+name = "graphicsgale"
+version = "2.11.03"
+description = "Animation graphic editor easy to use, powerful tool for spriting and pixel art."
+homepage = "https://graphicsgale.com/us/"
+license = "Unknown"
+kind = "app"
+shortcuts = [{ target = "gale.exe", name = "GraphicsGale" }, { target = "GaleBrowse.exe", name = "GraphicsGale Browser" }]
+persist = ["config"]
+
+[source.x64]
+url = "https://graphicsgale.com/files/GalePortable21103.zip"
+sha256 = "13b24da925f85bd9147159bf8d682f13b24c64db128a6bcc6b7ff2afc94acaf1"
+
+[autoupdate]
+checkver = { url = "https://graphicsgale.com/files/historyEN.txt", regex = "ver\\.([\\d.]+)" }

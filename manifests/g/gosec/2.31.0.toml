@@ -1,0 +1,19 @@
+name = "gosec"
+version = "2.31.0"
+description = "Inspects source code for security problems by scanning the Go AST."
+homepage = "https://securego.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["gosec.exe"]
+
+[source.x64]
+url = "https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_windows_amd64.tar.gz"
+sha256 = "1361d3587702ae62709432e29258198e74802f104aca568de3f85e89e8344f32"
+
+[source.arm64]
+url = "https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_windows_arm64.tar.gz"
+sha256 = "262301705f3cf75a08ce6fa87f0997b6ffd993902b5516df4d793b954ca3d204"
+
+[autoupdate]
+checkver = { github = "securego/gosec" }
+url_template = { x64 = "https://github.com/securego/gosec/releases/download/v$version/gosec_$version_windows_amd64.tar.gz", arm64 = "https://github.com/securego/gosec/releases/download/v$version/gosec_$version_windows_arm64.tar.gz" }

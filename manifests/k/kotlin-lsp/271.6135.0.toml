@@ -1,0 +1,19 @@
+name = "kotlin-lsp"
+version = "271.6135.0"
+description = "Official Kotlin language server based on IntelliJ IDEA."
+homepage = "https://github.com/Kotlin/kotlin-lsp"
+license = "Apache-2.0"
+kind = "app"
+bin = [{ name = "kotlin-lsp", path = "bin\\intellij-server.exe" }]
+
+[source.x64]
+url = "https://download.jetbrains.com/language-server/kotlin-server/271.6135.0/kotlin-server-271.6135.0.win.zip"
+sha256 = "2f64aa45b87fc5defde63ca67c1bd63eda582a4b2c352f39901201ebc6316e0f"
+
+[source.arm64]
+url = "https://download.jetbrains.com/language-server/kotlin-server/271.6135.0/kotlin-server-271.6135.0-aarch64.win.zip"
+sha256 = "22b2c3b8dd9138a012c5ffdf252f8d867dd0e08d4e3c9b36f04f2a5a7be13f9b"
+
+[autoupdate]
+checkver = { github = "Kotlin/kotlin-lsp" }
+url_template = { x64 = "https://download.jetbrains.com/language-server/kotlin-server/$version/kotlin-server-$version.win.zip", arm64 = "https://download.jetbrains.com/language-server/kotlin-server/$version/kotlin-server-$version-aarch64.win.zip" }

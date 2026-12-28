@@ -1,0 +1,22 @@
+name = "rust"
+version = "1.101.0"
+description = "A language empowering everyone to build reliable and efficient software. (MSVC toolchain)"
+homepage = "https://www.rust-lang.org"
+license = "MIT|Apache-2.0"
+kind = "app"
+extract_dir = "Rust"
+bin = ["bin\\rustc.exe", "bin\\rustdoc.exe", "bin\\cargo.exe"]
+
+[source.x64]
+url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-pc-windows-msvc.msi"
+sha256 = "6f79f97182dadf47ab3a17759853bbe45fbff6225a82156f99a645115275da92"
+kind = "installer-archive"
+
+[source.arm64]
+url = "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-pc-windows-msvc.msi"
+sha256 = "7b9a2fa213495aa431c7cd9787d265fd229402d22a273570a3b075abe7e5be66"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "Version ([\\d.]+)"
+url_template = { x64 = "https://static.rust-lang.org/dist/rust-$version-x86_64-pc-windows-msvc.msi", arm64 = "https://static.rust-lang.org/dist/rust-$version-aarch64-pc-windows-msvc.msi" }

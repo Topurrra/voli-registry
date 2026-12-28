@@ -1,0 +1,15 @@
+name = "quarto"
+version = "1.11.10"
+description = "Open-source scientific and technical publishing system built on Pandoc"
+homepage = "https://quarto.org"
+license = "GPL-2.0-only"
+kind = "app"
+bin = ["bin\\quarto.exe"]
+
+[source.x64]
+url = "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-win.zip"
+sha256 = "05675463bafefb53e0b7f8f1bf2ea52afe3231d77d966b5dc67bf9754ac4a1d8"
+
+[autoupdate]
+checkver = { github = "quarto-dev/quarto-cli" }
+url_template = { x64 = "https://github.com/quarto-dev/quarto-cli/releases/download/v$version/quarto-$version-win.zip" }

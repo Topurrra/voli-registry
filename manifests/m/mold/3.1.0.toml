@@ -1,0 +1,15 @@
+name = "mold"
+version = "3.1.0"
+description = "A high-performance drop-in replacement for existing Unix linkers, designed to speed up builds."
+homepage = "https://github.com/rui314/mold"
+license = "MIT"
+kind = "app"
+bin = ["bin\\mold.exe", "bin\\mold-link.exe", "bin\\mold-lib.exe"]
+
+[source.x64]
+url = "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-x86_64-windows.zip"
+sha256 = "7809959a179e9d8f466e840656c92db50d6b7ad31fc02db66bb747d058c8ca82"
+
+[autoupdate]
+checkver = { github = "rui314/mold" }
+url_template = { x64 = "https://github.com/rui314/mold/releases/download/v$version/mold-$version-x86_64-windows.zip" }

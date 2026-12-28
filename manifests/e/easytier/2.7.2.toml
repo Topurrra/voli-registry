@@ -1,0 +1,21 @@
+name = "easytier"
+version = "2.7.2"
+description = "A simple, decentralized mesh VPN with WireGuard support. (CLI version)"
+homepage = "https://github.com/EasyTier/EasyTier"
+license = "LGPL-3.0-only"
+kind = "app"
+bin = ["easytier-cli.exe", "easytier-core.exe"]
+
+[source.x64]
+url = "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-windows-x86_64-v2.7.2.zip"
+sha256 = "db80fa6721df18cd2a11df9a9ee5061fc39d6ce2ffca005f213eb2b5d9c8bc95"
+extract_dir = "easytier-windows-x86_64"
+
+[source.arm64]
+url = "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-windows-arm64-v2.7.2.zip"
+sha256 = "f6e7ccc25da79bcf8ee187625016cd0683795f06ee29c47231cc40a4e1ef6370"
+extract_dir = "easytier-windows-arm64"
+
+[autoupdate]
+checkver = { github = "EasyTier/EasyTier" }
+url_template = { x64 = "https://github.com/EasyTier/EasyTier/releases/download/v$version/easytier-windows-x86_64-v$version.zip", arm64 = "https://github.com/EasyTier/EasyTier/releases/download/v$version/easytier-windows-arm64-v$version.zip" }

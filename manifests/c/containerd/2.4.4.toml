@@ -1,0 +1,15 @@
+name = "containerd"
+version = "2.4.4"
+description = "An open and reliable container runtime"
+homepage = "https://containerd.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["bin\\containerd.exe", "bin\\containerd-shim-runhcs-v1.exe", "bin\\ctr.exe"]
+
+[source.x64]
+url = "https://github.com/containerd/containerd/releases/download/v2.4.4/containerd-2.4.4-windows-amd64.tar.gz"
+sha256 = "be874d11ee46a19f2e839dc73f5b49c6acc19a7674964226e6ca91ce7c8a247b"
+
+[autoupdate]
+checkver = { github = "containerd/containerd" }
+url_template = { x64 = "https://github.com/containerd/containerd/releases/download/v$version/containerd-$version-windows-amd64.tar.gz" }

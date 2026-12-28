@@ -1,0 +1,15 @@
+name = "tsukimi"
+version = "27.1.1"
+description = "A simple third-party Jellyfin client."
+homepage = "https://github.com/tsukinaha/tsukimi"
+license = "GPL-3.0-or-later"
+kind = "app"
+shortcuts = [{ target = "bin\\tsukimi.exe", name = "Tsukimi" }]
+
+[source.x64]
+url = "https://github.com/tsukinaha/tsukimi/releases/download/v27.1.1/tsukimi-ucrt64-x86_64-windows-gnu.7z"
+sha256 = "173c669688913de523a36c1ee5cfe3eae6936affe10292731f500e07211038ae"
+
+[autoupdate]
+checkver = { github = "tsukinaha/tsukimi" }
+url_template = { x64 = "https://github.com/tsukinaha/tsukimi/releases/download/v$version/tsukimi-ucrt64-x86_64-windows-gnu.7z" }

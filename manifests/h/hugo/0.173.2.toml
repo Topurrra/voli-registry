@@ -1,0 +1,19 @@
+name = "hugo"
+version = "0.173.2"
+description = "Speedy and flexible static site generator (without Sass/SCSS support)"
+homepage = "https://gohugo.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["hugo.exe"]
+
+[source.x64]
+url = "https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_windows-amd64.zip"
+sha256 = "21358ce6fb3f55c34d029aab1be4b25026438f5bf370a6edff2f1f7ee7165052"
+
+[source.arm64]
+url = "https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_windows-arm64.zip"
+sha256 = "b2c7d6807c83230df2541a537fb4601d851723856b874249d6dfcb21cdfc4e12"
+
+[autoupdate]
+checkver = { github = "gohugoio/hugo" }
+url_template = { x64 = "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_$version_windows-amd64.zip", arm64 = "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_$version_windows-arm64.zip" }

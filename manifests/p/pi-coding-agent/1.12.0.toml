@@ -1,0 +1,19 @@
+name = "pi-coding-agent"
+version = "1.12.0"
+description = "Minimal terminal coding harness"
+homepage = "https://pi.dev"
+license = "MIT"
+kind = "app"
+bin = ["pi.exe"]
+
+[source.x64]
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-x64.zip"
+sha256 = "e5a6085dabaeb534bf3893efab2976c56513dc14b61434e8e70c62af624950ee"
+
+[source.arm64]
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-arm64.zip"
+sha256 = "db7358c9f332f7e722cc9fc5a28c399e9943cecac97562cb0a96e956890a29c1"
+
+[autoupdate]
+checkver = { github = "earendil-works/pi" }
+url_template = { x64 = "https://github.com/earendil-works/pi/releases/download/v$version/pi-windows-x64.zip", arm64 = "https://github.com/earendil-works/pi/releases/download/v$version/pi-windows-arm64.zip" }

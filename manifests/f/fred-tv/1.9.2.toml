@@ -1,0 +1,23 @@
+name = "fred-tv"
+version = "1.9.2"
+description = "Ultra-fast, simple and open-source IPTV app"
+homepage = "https://github.com/Fredolx/open-tv"
+license = "GPL-2.0-only"
+kind = "app"
+extract_dir = "PFiles\\Fred TV"
+bin = ["open_tv.exe"]
+shortcuts = [{ target = "open_tv.exe", name = "Fred TV" }]
+
+[source.x64]
+url = "https://github.com/Fredolx/open-tv/releases/download/v1.9.2/Fred.TV_1.9.2_x64_en-US.msi"
+sha256 = "dd8574f992d7b5bc1195d69d037e56f47526e6814a1c2f240324e9a338350700"
+kind = "installer-archive"
+
+[depends]
+ffmpeg = "*"
+mpv = "*"
+yt-dlp = "*"
+
+[autoupdate]
+checkver = { github = "Fredolx/open-tv" }
+url_template = { x64 = "https://github.com/Fredolx/open-tv/releases/download/v$version/Fred.TV_$version_x64_en-US.msi" }

@@ -1,0 +1,16 @@
+name = "stretchly"
+version = "1.23.0"
+description = "Break time reminder"
+homepage = "https://hovancik.net/stretchly/"
+license = "BSD-2-Clause"
+kind = "app"
+bin = ["stretchly.exe"]
+shortcuts = [{ target = "stretchly.exe", name = "Stretchly" }]
+
+[source.x64]
+url = "https://github.com/hovancik/stretchly/releases/download/v1.23.0/stretchly-1.23.0-win.7z"
+sha256 = "57e6a44899f32bbcc088c3ad9ec3415fe1222435cf5ce36571b65e93ad41a586"
+
+[autoupdate]
+checkver = { github = "hovancik/stretchly" }
+url_template = { x64 = "https://github.com/hovancik/stretchly/releases/download/v$version/stretchly-$version-win.7z" }

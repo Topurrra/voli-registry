@@ -1,0 +1,19 @@
+name = "vale-ls"
+version = "0.6.2"
+description = "The Vale Language Server (vale-ls) is an implementation of the Language Server Protocol (LSP) for Vale."
+homepage = "https://github.com/vale-cli/vale-ls"
+license = "MIT"
+kind = "app"
+bin = ["vale-ls.exe"]
+
+[source.x64]
+url = "https://github.com/vale-cli/vale-ls/releases/download/v0.6.2/vale-ls-x86_64-pc-windows-gnu.zip"
+sha256 = "fc08b0aafe4e09661f2222a4474afa2b053cc98eef3ca1c3632c64a0098063f2"
+
+[source.arm64]
+url = "https://github.com/vale-cli/vale-ls/releases/download/v0.6.2/vale-ls-aarch64-pc-windows-msvc.zip"
+sha256 = "240f5f17c53337a2e8e105c8bc51847ace5dcd8f5308f1d1635dd02c0e43eaa2"
+
+[autoupdate]
+checkver = { github = "vale-cli/vale-ls" }
+url_template = { x64 = "https://github.com/vale-cli/vale-ls/releases/download/v$version/vale-ls-x86_64-pc-windows-gnu.zip", arm64 = "https://github.com/vale-cli/vale-ls/releases/download/v$version/vale-ls-aarch64-pc-windows-msvc.zip" }

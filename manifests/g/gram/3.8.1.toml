@@ -1,0 +1,18 @@
+name = "gram"
+version = "3.8.1"
+description = "A code editor for humanoid apes and grumpy toads."
+homepage = "https://gram-editor.com/"
+license = "GPL-3.0-or-later"
+kind = "app"
+extract_dir = "Programs\\Gram"
+bin = ["bin\\gram.exe"]
+shortcuts = [{ target = "Gram.exe", name = "Gram" }]
+
+[source.x64]
+url = "https://codeberg.org/GramEditor/gram/releases/download/3.8.1/Gram-x86_64-User.msi"
+sha256 = "d14adfc67457b01d7669e2fbda9de10acd12712b138a2f6f15e0b7d84b15b02e"
+kind = "installer-archive"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$.tag_name\",\"url\":\"https://codeberg.org/api/v1/repos/GramEditor/gram/releases/latest\"}"
+url_template = { x64 = "https://codeberg.org/GramEditor/gram/releases/download/$version/Gram-x86_64-User.msi" }

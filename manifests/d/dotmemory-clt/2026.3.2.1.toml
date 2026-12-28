@@ -1,0 +1,19 @@
+name = "dotmemory-clt"
+version = "2026.3.2.1"
+description = "JetBrains dotMemory Command Line Tools for profiling .NET memory usage from the command line."
+homepage = "https://www.jetbrains.com/dotmemory/download/#section=commandline"
+license = "Freeware"
+kind = "app"
+bin = ["dotMemory.exe"]
+
+[source.x64]
+url = "https://download.jetbrains.com/resharper/dotUltimate.2026.3.2.1/JetBrains.dotMemory.Console.windows-x64.2026.3.2.1.zip"
+sha256 = "6776f53de9bbcfa3a8d2997dcd6421648e4d81f20dc60d2f244e3dfdb3d386db"
+
+[source.arm64]
+url = "https://download.jetbrains.com/resharper/dotUltimate.2026.3.2.1/JetBrains.dotMemory.Console.windows-arm64.2026.3.2.1.zip"
+sha256 = "f8aeb89a47f15b94df6fe9fb686d22a3ec946f6e6640c0aaac2f2f9c4af047b8"
+
+[autoupdate]
+checkver = "{\"jsonpath\":\"$..version\",\"url\":\"https://data.services.jetbrains.com/products/releases?code=DMCLP&latest=true&platform=zip&type=release\"}"
+url_template = { x64 = "https://download.jetbrains.com/resharper/dotUltimate.$version/JetBrains.dotMemory.Console.windows-x64.$version.zip", arm64 = "https://download.jetbrains.com/resharper/dotUltimate.$version/JetBrains.dotMemory.Console.windows-arm64.$version.zip" }

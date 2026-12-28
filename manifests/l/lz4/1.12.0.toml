@@ -1,0 +1,15 @@
+name = "lz4"
+version = "1.12.0"
+description = "Fast LZ compression algorithm library and tool"
+homepage = "https://www.lz4.org"
+license = "GPL-2.0-or-later"
+kind = "app"
+bin = ["lz4.exe"]
+
+[source.x64]
+url = "https://github.com/lz4/lz4/releases/download/v1.12.0/lz4_win64_v1_12_0.zip"
+sha256 = "afd1c07c5ee0affedcd5b5e91f77b896797daaaac259480205bdbb7199179496"
+
+[autoupdate]
+checkver = { github = "lz4/lz4" }
+url_template = { x64 = "https://github.com/lz4/lz4/releases/download/v$version/lz4_win64_v$underscoreVersion.zip" }

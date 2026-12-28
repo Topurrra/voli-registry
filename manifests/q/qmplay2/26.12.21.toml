@@ -1,0 +1,16 @@
+name = "qmplay2"
+version = "26.12.21"
+description = "A video and audio player which can play most formats and codecs."
+homepage = "https://github.com/zaps166/QMPlay2"
+license = "LGPL-3.0-only"
+kind = "app"
+bin = ["QMPlay2.exe"]
+shortcuts = [{ target = "QMPlay2.exe", name = "QMPlay2" }]
+
+[source.x64]
+url = "https://github.com/zaps166/QMPlay2/releases/download/26.12.21/QMPlay2-Win64-26.12.21.exe#/dl.7z"
+sha256 = "addc3f5330aa9fef0cff3b372fbaad8f1c914f7ffca215bcbc30d14fc490ca0a"
+
+[autoupdate]
+checkver = { github = "zaps166/QMPlay2" }
+url_template = { x64 = "https://github.com/zaps166/QMPlay2/releases/download/$version/QMPlay2-Win64-$version.exe#/dl.7z" }

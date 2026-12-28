@@ -1,0 +1,21 @@
+name = "mitos"
+version = "0.4.0"
+description = "A fast and minimal modal text editor."
+homepage = "https://mitos.computer/"
+license = "MPL-2.0"
+kind = "app"
+bin = ["ms.exe"]
+
+[source.x64]
+url = "https://github.com/mitos-editor/mitos/releases/download/v0.4.0/mitos-v0.4.0-x86_64-windows.zip"
+sha256 = "bac7aa144d812e4a57394dc674bc6cbe93fa684017ecd3a864ab08bbbf26e980"
+extract_dir = "mitos-v0.4.0-x86_64-windows"
+
+[source.arm64]
+url = "https://github.com/mitos-editor/mitos/releases/download/v0.4.0/mitos-v0.4.0-aarch64-windows.zip"
+sha256 = "8bed387c92b10cf93cc94275ba735717dadbe621c70666b85fd42cbb788ead2c"
+extract_dir = "mitos-v0.4.0-aarch64-windows"
+
+[autoupdate]
+checkver = { github = "mitos-editor/mitos" }
+url_template = { x64 = "https://github.com/mitos-editor/mitos/releases/download/v$version/mitos-v$version-x86_64-windows.zip", arm64 = "https://github.com/mitos-editor/mitos/releases/download/v$version/mitos-v$version-aarch64-windows.zip" }

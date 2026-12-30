@@ -1,0 +1,17 @@
+name = "obs-studio"
+version = "33.1.0"
+description = "Live streaming and screen recording studio."
+homepage = "https://obsproject.com/"
+license = "GPL-2.0-or-later"
+kind = "app"
+gui = true
+bin = [{ name = "obs", path = "bin\\64bit\\obs64.exe" }]
+shortcuts = [{ target = "bin\\64bit\\obs64.exe", name = "OBS Studio" }]
+
+[source.x64]
+url = "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip"
+sha256 = "1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824"
+
+[autoupdate]
+checkver = { github = "obsproject/obs-studio" }
+url_template = { x64 = "https://github.com/obsproject/obs-studio/releases/download/$version/OBS-Studio-$version-Windows-x64.zip" }

@@ -1,0 +1,19 @@
+name = "mr-boxington"
+version = "2.7.1"
+description = "A shared cache for Cargo builds that reuses compiler work across projects, worktrees, and CI."
+homepage = "https://mr-boxington.jdx.dev"
+license = "MIT"
+kind = "app"
+bin = ["mbx.exe"]
+
+[source.x64]
+url = "https://github.com/jdx/mr-boxington/releases/download/v2.7.1/mbx-x86_64-pc-windows-msvc.zip"
+sha256 = "0c170cf13ea80208bd209e47c514e695d0ec537db2e3c0098bb1bac8abd7cf38"
+
+[source.arm64]
+url = "https://github.com/jdx/mr-boxington/releases/download/v2.7.1/mbx-aarch64-pc-windows-msvc.zip"
+sha256 = "95538cff23c5ee113ce41bab8494c87de3c86dc820f5f2ffec9c080e928e7ff1"
+
+[autoupdate]
+checkver = { github = "jdx/mr-boxington" }
+url_template = { x64 = "https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-x86_64-pc-windows-msvc.zip", arm64 = "https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-aarch64-pc-windows-msvc.zip" }

@@ -1,0 +1,21 @@
+name = "motty"
+version = "0.5.20"
+description = "SSH client with terminal, SFTP, port forwarding and an AI assistant"
+homepage = "https://motty.page"
+license = "Apache-2.0"
+kind = "app"
+bin = ["motty.exe"]
+shortcuts = [{ target = "motty.exe", name = "Motty" }]
+persist = ["motty-data"]
+
+[source.x64]
+url = "https://github.com/t8y2/motty/releases/download/v0.5.20/motty-0.5.20-windows-amd64.zip"
+sha256 = "527296a38d540b36547396a8942447df5ae43b61b6c4bbc4458a64a9174885b2"
+
+[source.arm64]
+url = "https://github.com/t8y2/motty/releases/download/v0.5.20/motty-0.5.20-windows-arm64.zip"
+sha256 = "d22e997e24f6415610ff3a760170fcd769cf54271a3f45914fd046433989a6bc"
+
+[autoupdate]
+checkver = { github = "t8y2/motty" }
+url_template = { x64 = "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-amd64.zip", arm64 = "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-arm64.zip" }

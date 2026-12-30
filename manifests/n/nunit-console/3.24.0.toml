@@ -1,0 +1,16 @@
+name = "nunit-console"
+version = "3.24.0"
+description = "NUnit Console runner for NUnit, the most popular and widely used unit testing framework for .NET"
+homepage = "https://nunit.org/"
+license = "MIT"
+kind = "app"
+extract_dir = "tools"
+bin = ["nunit3-console.exe"]
+
+[source.x64]
+url = "https://github.com/nunit/nunit-console/releases/download/3.24.0/nunit-console-runner.3.24.0.nupkg"
+sha256 = "53186413cd6b0a8fc7c844130987afbe36b530270ad916cf06b1b51a352ce07f"
+
+[autoupdate]
+checkver = "{\"github\":\"https://api.github.com/repos/nunit/nunit-console/releases\",\"jsonpath\":\"$[?(@.prerelease == false)].tag_name\",\"regex\":\"\\\"(?:v|V)?([\\\\d.]+)\\\"\"}"
+url_template = "https://github.com/nunit/nunit-console/releases/download/$version/nunit-console-runner.$version.nupkg"

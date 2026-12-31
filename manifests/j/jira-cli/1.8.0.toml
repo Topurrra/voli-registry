@@ -1,0 +1,16 @@
+name = "jira-cli"
+version = "1.8.0"
+description = "Feature-rich Interactive Jira Command Line"
+homepage = "https://github.com/ankitpokhrel/jira-cli"
+license = "MIT"
+kind = "app"
+extract_dir = "bin"
+bin = ["jira.exe"]
+
+[source.x64]
+url = "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_windows_x86_64.zip"
+sha256 = "4ccda65d34e196163c6d8370434330fba1fa4d100d825b2ae13afcf350fc1ad4"
+
+[autoupdate]
+checkver = { github = "ankitpokhrel/jira-cli" }
+url_template = { x64 = "https://github.com/ankitpokhrel/jira-cli/releases/download/v$version/jira_$version_windows_x86_64.zip" }

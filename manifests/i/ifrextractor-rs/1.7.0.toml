@@ -1,0 +1,15 @@
+name = "ifrextractor-rs"
+version = "1.7.0"
+description = "Rust utility to extract UEFI IFR data into human-readable text"
+homepage = "https://github.com/LongSoft/IFRExtractor-RS"
+license = "BSD-2-Clause"
+kind = "app"
+bin = ["ifrextractor.exe"]
+
+[source.x64]
+url = "https://github.com/LongSoft/IFRExtractor-RS/releases/download/v1.7.0/ifrextractor_1.7.0_windows.zip"
+sha256 = "5a59f45e7b4a2a47db725df718b525f58adbc8d2945b5d643412ebfcb3d82430"
+
+[autoupdate]
+checkver = { github = "LongSoft/IFRExtractor-RS" }
+url_template = { x64 = "https://github.com/LongSoft/IFRExtractor-RS/releases/download/v$version/ifrextractor_$version_windows.zip" }

@@ -1,0 +1,15 @@
+name = "hugo-extended"
+version = "0.173.2"
+description = "Speedy and flexible static site generator. (with Sass/SCSS support)"
+homepage = "https://gohugo.io"
+license = "Apache-2.0"
+kind = "app"
+bin = ["hugo.exe"]
+
+[source.x64]
+url = "https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_extended_0.173.2_windows-amd64.zip"
+sha256 = "21358ce6fb3f55c34d029aab1be4b25026438f5bf370a6edff2f1f7ee7165052"
+
+[autoupdate]
+checkver = { github = "gohugoio/hugo" }
+url_template = { x64 = "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_extended_$version_windows-amd64.zip" }

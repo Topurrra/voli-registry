@@ -1,0 +1,17 @@
+name = "activemq"
+version = "6.4.1"
+description = "Multi-protocol and Java-based message broker"
+homepage = "https://activemq.apache.org"
+license = "Apache-2.0"
+kind = "app"
+extract_dir = "apache-activemq-6.4.1"
+bin = ["bin\\activemq.bat", "bin\\activemq-admin.bat"]
+persist = ["conf", "data"]
+
+[source.x64]
+url = "https://downloads.apache.org/activemq/6.4.1/apache-activemq-6.4.1-bin.zip"
+sha512 = "572a2c59945d3272cded2a10d3b8813d8d6564db67fa372b2c1f998a7abfd150ead232b2e035c903650d591d82369c481375673e2451faaac1cf1ab672a4fa30"
+
+[autoupdate]
+checkver = { url = "https://activemq.apache.org/components/classic/download", regex = "apache-activemq-([\\d.]+)-bin\\.zip" }
+url_template = "https://downloads.apache.org/activemq/$version/apache-activemq-$version-bin.zip"

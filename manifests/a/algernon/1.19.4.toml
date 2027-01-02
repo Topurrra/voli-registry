@@ -1,0 +1,16 @@
+name = "algernon"
+version = "1.19.4"
+description = "Small self-contained pure-Go web server with Lua, Markdown, HTTP/2, QUIC, Redis and PostgreSQL support"
+homepage = "https://algernon.roboticoverlords.org"
+license = "MIT"
+kind = "app"
+extract_dir = "algernon-1.19.4-windows_x86_64_static"
+bin = ["algernon.exe"]
+
+[source.x64]
+url = "https://github.com/xyproto/algernon/releases/download/v1.19.4/algernon-1.19.4-windows_x86_64_static.zip"
+sha256 = "f91ad2824c90d453babd082ac1a222cf88abaa0c9cbdcedecb5525ecc0f48ff0"
+
+[autoupdate]
+checkver = { github = "xyproto/algernon" }
+url_template = { x64 = "https://github.com/xyproto/algernon/releases/download/v$version/algernon-$version-windows_x86_64_static.zip" }

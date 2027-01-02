@@ -1,0 +1,19 @@
+name = "aqua"
+version = "2.66.7"
+description = "Declarative CLI version manager written in Go"
+homepage = "https://aquaproj.github.io/"
+license = "MIT"
+kind = "app"
+bin = ["aqua.exe"]
+
+[source.x64]
+url = "https://github.com/aquaproj/aqua/releases/download/v2.66.7/aqua_windows_amd64.zip"
+sha256 = "fa6ed3646448dba1444757d64e6a9a002e587d20baacf896b8a06b6d66030a9d"
+
+[source.arm64]
+url = "https://github.com/aquaproj/aqua/releases/download/v2.66.7/aqua_windows_arm64.zip"
+sha256 = "9c73b12ea6c102a6bb09844a670a55b769dbd984d57ceba52ad5a42d215ac107"
+
+[autoupdate]
+checkver = { github = "aquaproj/aqua" }
+url_template = { x64 = "https://github.com/aquaproj/aqua/releases/download/v$version/aqua_windows_amd64.zip", arm64 = "https://github.com/aquaproj/aqua/releases/download/v$version/aqua_windows_arm64.zip" }

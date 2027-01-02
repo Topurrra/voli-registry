@@ -1,0 +1,15 @@
+name = "aws-nuke"
+version = "3.70.0"
+description = "Allows deleting all resources of an AWS account."
+homepage = "https://aws-nuke.ekristen.dev/"
+license = "MIT"
+kind = "app"
+bin = ["aws-nuke.exe"]
+
+[source.x64]
+url = "https://github.com/ekristen/aws-nuke/releases/download/v3.70.0/aws-nuke-v3.70.0-windows-amd64.zip"
+sha256 = "56fbb5a46bb1af3ff223afc163eb834eb53cf5f6fd0149b823c167d09ff636f5"
+
+[autoupdate]
+checkver = { github = "ekristen/aws-nuke" }
+url_template = { x64 = "https://github.com/ekristen/aws-nuke/releases/download/v$version/aws-nuke-v$version-windows-amd64.zip" }
